@@ -1,0 +1,123 @@
+{
+  "n_per_condition": 400,
+  "seed": 20260419,
+
+  "dvs": {
+    "Behavioral_Intentions": {
+      "items": ["Reapply", "Recommend"],
+      "means": {"Control": 3.913, "TreatmentA": 3.632, "TreatmentB": 4.289},
+      "sigma_comp": 1.379,
+      "alpha": 0.83,
+      "sigma_t_skeleton": 1.00,
+      "sigma_e": 0.80,
+      "beta_female": -0.32,
+      "beta_AI_Usage_Freq": -0.04,
+      "beta_Tech_Attitude": -0.03
+    },
+    "Trust": {
+      "items": ["Trust_Fair", "Trust_Intentions", "Trust_Integrity"],
+      "means": {"Control": 4.203, "TreatmentA": 3.825, "TreatmentB": 4.070},
+      "sigma_comp": 1.221,
+      "alpha": 0.82,
+      "sigma_t_skeleton": 0.90,
+      "sigma_e": 0.75,
+      "beta_female": -0.05,
+      "beta_AI_Usage_Freq": 0.00,
+      "beta_Tech_Attitude": -0.03
+    },
+    "Perceived_Fairness": {
+      "items": ["Fair_Communication", "Fair_Respectful", "Fair_Consideration"],
+      "means": {"Control": 4.304, "TreatmentA": 3.842, "TreatmentB": 4.368},
+      "sigma_comp": 1.306,
+      "alpha": 0.83,
+      "sigma_t_skeleton": 0.95,
+      "sigma_e": 0.78,
+      "beta_female": 0.06,
+      "beta_AI_Usage_Freq": 0.08,
+      "beta_Tech_Attitude": -0.13
+    },
+    "Perceived_Care": {
+      "items": ["Care_Effort", "Care_Values"],
+      "means": {"Control": 3.522, "TreatmentA": 3.579, "TreatmentB": 3.921},
+      "sigma_comp": 1.683,
+      "alpha": 0.84,
+      "sigma_t_skeleton": 1.30,
+      "sigma_e": 0.90,
+      "beta_female": -0.13,
+      "beta_AI_Usage_Freq": 0.02,
+      "beta_Tech_Attitude": -0.17
+    }
+  },
+
+  "demographics": {
+    "Gender": {
+      "Male": 0.525,
+      "Female": 0.459,
+      "Refuse to say": 0.016
+    },
+    "Field_of_Study": {
+      "Computer Science": 0.377,
+      "Other": 0.197,
+      "Engineering": 0.148,
+      "Business": 0.148,
+      "Social Sciences": 0.082,
+      "Arts & Humanities": 0.033,
+      "Natural Sciences": 0.016
+    },
+    "Job_Search_Status": {
+      "Actively searching for a job": 0.443,
+      "Not currently searching": 0.328,
+      "Planning to search within the next 6 months": 0.230
+    },
+    "AI_Usage_Freq": {
+      "5": 0.574,
+      "4": 0.230,
+      "3": 0.148,
+      "2": 0.049,
+      "1": 0.0
+    }
+  },
+
+  "ai_usage_center": 4.33,
+  "tech_attitude_center": 5.00,
+
+  "tech_attitude": {
+    "items": ["Tech_Early_Adopter", "Tech_AI_Comfort", "Tech_AI_Quality"],
+    "means": {
+      "Tech_Early_Adopter": 5.07,
+      "Tech_AI_Comfort": 4.75,
+      "Tech_AI_Quality": 5.20
+    },
+    "sigma_t": 1.00,
+    "sigma_e": 0.90
+  },
+
+  "pass_rates": {
+    "manip_pass": {
+      "Control": 0.79,
+      "TreatmentA": 0.30,
+      "TreatmentB": 0.17
+    },
+    "attn_pass": {
+      "Control": 1.00,
+      "TreatmentA": 0.89,
+      "TreatmentB": 1.00
+    }
+  },
+
+  "response_style_probs": {
+    "extreme": 0.15,
+    "moderate": 0.40,
+    "mixed": 0.30,
+    "consistent": 0.15
+  },
+
+  "validation": {
+    "condition_mean_tolerance": 0.15,
+    "sd_tolerance_pct": 0.15,
+    "alpha_min": 0.78,
+    "min_item_correlation": 0.40,
+    "pass_rate_tolerance": 0.05,
+    "per_respondent_composite_tolerance": 0.5
+  }
+}

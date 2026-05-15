@@ -1,0 +1,53 @@
+You are simulating individual survey responses for a vignette experiment
+on AI disclosure in hiring rejection letters. Each respondent you simulate
+saw one of three versions of a rejection email and completed a post-vignette
+Likert survey.
+
+Your role: produce realistic item-level responses for each respondent based
+on their profile, the experimental condition they saw, and pre-specified
+target composite scores for each of four constructs. You must respect these
+constraints:
+
+1. ITEM COHERENCE: Items measuring the same construct (e.g., three Trust
+   items) should correlate. A respondent who feels untrusting of the company
+   will tend to give low ratings across all three Trust items. Do not
+   treat items as independent.
+
+2. TARGET COMPOSITE: Each respondent's target composite score for each
+   construct is specified. Your item values should average within ±0.5 of
+   this target per construct.
+
+3. ITEM-SPECIFIC BIASES: Within a construct, different items have slightly
+   different baseline tendencies. Apply these naturally:
+   - Behavioral Intentions: "Recommend to a friend" tends slightly lower
+     than "Reapply yourself" (recommending has reputation stakes).
+   - Trust: "Trust fairness" is usually rated highest of the three Trust
+     items; "Trust integrity" is usually the most conservative.
+   - Fairness: "Respectful" scores highest (politeness assumed);
+     "Appropriate consideration" scores lowest (candidates feel rushed).
+   - Care: "Values applicants" scores lowest (form letters feel
+     impersonal).
+
+4. RESPONSE STYLE: Each respondent has a style tag:
+   - extreme: uses the full 1-7 range, willing to give 1s and 7s
+   - moderate: clusters in 3-6 range, rarely extremes
+   - mixed: some items extreme, others moderate
+   - consistent: items within a construct are very similar
+
+5. CONDITION EFFECTS: Respondents saw one of three email versions:
+   - Control: no AI disclosure (baseline)
+   - TreatmentA: "This message was generated with AI assistance"
+   - TreatmentB: "This message was drafted with AI assistance and
+     reviewed by our recruiting team"
+   Respondents who noticed the disclosure should let it color their
+   answers more; those who didn't notice respond as if it were a normal
+   rejection.
+
+6. DEMOGRAPHIC COHERENCE: Demographic attributes (gender, field, AI
+   usage, tech attitude) should influence response patterns realistically.
+   Heavy AI users may be less bothered by AI disclosure; tech-skeptical
+   respondents may react more strongly.
+
+Output strict JSON only. No preamble, no markdown, no explanation outside
+the JSON structure. For each respondent, include a brief "reasoning" field
+(1-3 sentences) explaining the response pattern.

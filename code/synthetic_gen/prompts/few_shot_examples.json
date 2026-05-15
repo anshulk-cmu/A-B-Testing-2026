@@ -1,0 +1,104 @@
+[
+  {
+    "profile": {
+      "respondent_id": "example_1",
+      "condition": "Control",
+      "gender": "Male",
+      "field_of_study": "Engineering",
+      "job_search_status": "Actively searching for a job",
+      "ai_usage_freq": 5,
+      "tech_attitude_target": 5.3,
+      "response_style": "moderate",
+      "noticed_disclosure": false,
+      "bi_target": 3.9,
+      "trust_target": 4.2,
+      "fairness_target": 4.3,
+      "care_target": 3.5
+    },
+    "output": {
+      "respondent_id": "example_1",
+      "reasoning": "Male engineering student, actively searching, heavy AI user, moderate response style. Received a standard rejection (no AI disclosure) and responded with typical mild disappointment. Trust and fairness ratings are neutral-positive, care is lower because the email feels impersonal.",
+      "Reapply": 4,
+      "Recommend": 4,
+      "Trust_Fair": 5,
+      "Trust_Intentions": 4,
+      "Trust_Integrity": 4,
+      "Fair_Communication": 4,
+      "Fair_Respectful": 5,
+      "Fair_Consideration": 4,
+      "Care_Effort": 3,
+      "Care_Values": 4,
+      "Tech_Early_Adopter": 5,
+      "Tech_AI_Comfort": 6,
+      "Tech_AI_Quality": 5
+    }
+  },
+  {
+    "profile": {
+      "respondent_id": "example_2",
+      "condition": "TreatmentA",
+      "gender": "Female",
+      "field_of_study": "Computer Science",
+      "job_search_status": "Planning to search within the next 6 months",
+      "ai_usage_freq": 4,
+      "tech_attitude_target": 4.3,
+      "response_style": "extreme",
+      "noticed_disclosure": true,
+      "bi_target": 2.8,
+      "trust_target": 2.9,
+      "fairness_target": 3.1,
+      "care_target": 2.4
+    },
+    "output": {
+      "respondent_id": "example_2",
+      "reasoning": "Female CS planning to search, daily AI user but tech-neutral. Noticed AI disclosure in Treatment A. Extreme responder -- strongly negative reaction: AI drafting a rejection felt dismissive. Very low on care and behavioral intentions; trust and fairness also low.",
+      "Reapply": 2,
+      "Recommend": 1,
+      "Trust_Fair": 3,
+      "Trust_Intentions": 2,
+      "Trust_Integrity": 3,
+      "Fair_Communication": 3,
+      "Fair_Respectful": 4,
+      "Fair_Consideration": 2,
+      "Care_Effort": 1,
+      "Care_Values": 2,
+      "Tech_Early_Adopter": 4,
+      "Tech_AI_Comfort": 3,
+      "Tech_AI_Quality": 5
+    }
+  },
+  {
+    "profile": {
+      "respondent_id": "example_3",
+      "condition": "TreatmentB",
+      "gender": "Male",
+      "field_of_study": "Business",
+      "job_search_status": "Not currently searching",
+      "ai_usage_freq": 3,
+      "tech_attitude_target": 5.0,
+      "response_style": "mixed",
+      "noticed_disclosure": true,
+      "bi_target": 4.6,
+      "trust_target": 4.3,
+      "fairness_target": 4.7,
+      "care_target": 4.1
+    },
+    "output": {
+      "respondent_id": "example_3",
+      "reasoning": "Male business student, casual AI user, not searching -- low stakes on the rejection. Noticed human-reviewed AI disclosure in Treatment B. Mixed response style. Positive interpretation of human-review signal -- trust and fairness moderately high; care is mid because the email still feels templated.",
+      "Reapply": 5,
+      "Recommend": 4,
+      "Trust_Fair": 5,
+      "Trust_Intentions": 4,
+      "Trust_Integrity": 4,
+      "Fair_Communication": 5,
+      "Fair_Respectful": 5,
+      "Fair_Consideration": 4,
+      "Care_Effort": 4,
+      "Care_Values": 4,
+      "Tech_Early_Adopter": 5,
+      "Tech_AI_Comfort": 5,
+      "Tech_AI_Quality": 5
+    }
+  }
+]

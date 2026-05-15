@@ -1,0 +1,1201 @@
+respondent_id,condition,gender,field_of_study,job_search_status,ai_usage_freq,tech_early_adopter_target,tech_ai_comfort_target,tech_ai_quality_target,tech_attitude_target,bi_target,trust_target,fairness_target,care_target,response_style,manip_pass,attn_pass,noticed_disclosure
+syn_0001,TreatmentB,Female,Computer Science,Not currently searching,5,7,7,7,7.0,5.192,5.939,5.886,5.674,mixed,0,1,0
+syn_0002,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,6,5,5.333,2.615,3.282,2.975,2.988,moderate,0,1,0
+syn_0003,TreatmentA,Female,Engineering,Planning to search within the next 6 months,5,6,7,6,6.333,4.351,3.681,4.579,3.019,mixed,0,1,0
+syn_0004,TreatmentB,Female,Other,Not currently searching,5,5,5,4,4.667,3.535,4.015,4.584,4.519,moderate,0,1,0
+syn_0005,Control,Male,Computer Science,Actively searching for a job,5,6,6,5,5.667,3.58,3.238,1.725,2.691,mixed,1,1,1
+syn_0006,TreatmentB,Male,Other,Not currently searching,5,6,5,6,5.667,3.184,4.611,3.611,4.521,moderate,0,1,0
+syn_0007,TreatmentA,Male,Computer Science,Not currently searching,5,5,6,5,5.333,4.521,3.137,3.238,4.037,mixed,1,1,1
+syn_0008,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,5,5,5,5.0,4.081,4.04,3.621,3.101,mixed,0,0,0
+syn_0009,Control,Male,Business,Actively searching for a job,5,5,5,4,4.667,3.177,3.1,3.889,5.132,moderate,1,1,1
+syn_0010,TreatmentB,Male,Engineering,Actively searching for a job,4,4,4,4,4.0,4.295,3.537,4.65,4.538,mixed,0,1,0
+syn_0011,TreatmentA,Female,Computer Science,Actively searching for a job,5,4,3,4,3.667,3.664,1.576,4.014,5.449,extreme,0,1,0
+syn_0012,TreatmentB,Male,Business,Actively searching for a job,4,6,6,5,5.667,3.424,2.158,4.302,1.079,consistent,0,1,0
+syn_0013,TreatmentA,Male,Social Sciences,Actively searching for a job,5,5,6,5,5.333,5.386,5.419,2.662,1.121,mixed,0,1,0
+syn_0014,TreatmentB,Male,Other,Planning to search within the next 6 months,5,6,4,6,5.333,5.973,3.898,3.148,3.933,consistent,0,1,0
+syn_0015,TreatmentB,Male,Business,Not currently searching,3,5,6,5,5.333,3.399,5.238,4.96,2.32,consistent,0,1,0
+syn_0016,Control,Male,Computer Science,Not currently searching,5,6,4,4,4.667,4.95,5.231,4.048,3.333,extreme,1,1,1
+syn_0017,Control,Male,Arts & Humanities,Actively searching for a job,5,5,5,6,5.333,3.898,3.645,2.964,4.322,consistent,1,1,1
+syn_0018,TreatmentB,Female,Other,Actively searching for a job,5,5,4,5,4.667,5.128,3.805,2.868,5.528,mixed,0,1,0
+syn_0019,TreatmentB,Male,Engineering,Not currently searching,4,5,4,5,4.667,3.491,2.383,4.855,2.822,consistent,0,1,0
+syn_0020,Control,Refuse to say,Computer Science,Not currently searching,2,5,4,5,4.667,4.69,3.62,3.401,2.71,moderate,1,1,1
+syn_0021,Control,Male,Engineering,Actively searching for a job,5,5,5,5,5.0,3.245,4.203,4.333,1.0,moderate,1,1,1
+syn_0022,Control,Male,Business,Actively searching for a job,3,4,7,6,5.667,4.558,4.181,4.908,3.189,extreme,1,1,1
+syn_0023,TreatmentB,Male,Business,Actively searching for a job,5,6,5,5,5.333,3.962,3.499,4.515,4.608,consistent,0,1,0
+syn_0024,TreatmentB,Female,Computer Science,Not currently searching,3,5,3,6,4.667,2.369,4.698,3.947,3.021,mixed,0,1,0
+syn_0025,TreatmentB,Male,Other,Not currently searching,3,5,6,5,5.333,4.069,3.247,4.47,1.0,extreme,0,1,0
+syn_0026,TreatmentA,Female,Other,Not currently searching,5,5,7,4,5.333,3.983,3.748,3.846,3.362,moderate,0,1,0
+syn_0027,Control,Male,Business,Actively searching for a job,5,4,5,4,4.333,5.249,6.091,4.003,4.792,moderate,1,1,1
+syn_0028,TreatmentB,Female,Other,Actively searching for a job,5,5,5,7,5.667,4.673,4.026,3.115,5.904,mixed,0,1,0
+syn_0029,TreatmentB,Female,Business,Not currently searching,5,6,4,6,5.333,3.382,4.7,4.472,2.454,moderate,1,1,1
+syn_0030,TreatmentA,Male,Other,Not currently searching,5,7,7,5,6.333,3.324,4.187,3.951,2.404,consistent,0,1,0
+syn_0031,Control,Female,Computer Science,Actively searching for a job,3,4,3,5,4.0,5.749,3.745,4.288,2.509,mixed,1,1,1
+syn_0032,Control,Male,Business,Not currently searching,4,6,5,7,6.0,3.008,4.894,3.6,2.461,mixed,1,1,1
+syn_0033,Control,Female,Other,Actively searching for a job,3,4,4,6,4.667,3.386,3.18,5.022,3.059,moderate,1,1,1
+syn_0034,TreatmentA,Male,Computer Science,Not currently searching,5,7,7,7,7.0,4.23,4.099,3.086,4.807,consistent,0,1,0
+syn_0035,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,3,3,5,3.667,2.716,5.446,3.611,4.243,moderate,1,1,1
+syn_0036,Control,Female,Computer Science,Actively searching for a job,3,5,5,6,5.333,2.684,4.648,3.838,2.863,mixed,1,1,1
+syn_0037,Control,Male,Computer Science,Actively searching for a job,5,3,3,1,2.333,5.008,4.861,3.245,4.949,mixed,1,1,1
+syn_0038,Control,Male,Engineering,Actively searching for a job,4,5,4,5,4.667,2.671,4.038,5.155,3.64,mixed,1,1,1
+syn_0039,Control,Male,Engineering,Actively searching for a job,4,5,5,6,5.333,3.346,4.816,4.857,2.58,mixed,1,1,1
+syn_0040,Control,Female,Business,Planning to search within the next 6 months,5,5,3,6,4.667,4.043,3.987,4.407,4.18,mixed,1,1,1
+syn_0041,TreatmentB,Female,Natural Sciences,Not currently searching,5,7,5,7,6.333,4.532,3.626,4.679,3.371,mixed,0,1,0
+syn_0042,TreatmentA,Female,Computer Science,Actively searching for a job,5,7,6,7,6.667,3.018,5.544,4.018,5.364,extreme,1,1,1
+syn_0043,TreatmentB,Male,Engineering,Actively searching for a job,4,4,5,7,5.333,5.064,3.667,7.0,5.007,consistent,1,1,1
+syn_0044,TreatmentB,Female,Computer Science,Actively searching for a job,3,5,6,6,5.667,4.505,4.222,3.382,3.506,consistent,0,1,0
+syn_0045,Control,Female,Other,Actively searching for a job,4,5,5,4,4.667,4.368,4.705,2.95,3.388,mixed,1,1,1
+syn_0046,Control,Male,Business,Not currently searching,3,6,5,7,6.0,3.786,3.879,5.126,3.801,mixed,1,1,1
+syn_0047,TreatmentB,Male,Natural Sciences,Not currently searching,5,4,4,5,4.333,4.515,3.752,2.551,3.32,moderate,0,1,0
+syn_0048,Control,Male,Engineering,Actively searching for a job,5,5,6,5,5.333,5.239,4.811,5.44,2.639,extreme,0,1,0
+syn_0049,TreatmentB,Male,Engineering,Actively searching for a job,3,5,4,5,4.667,5.41,4.209,3.537,3.668,moderate,0,1,0
+syn_0050,TreatmentA,Male,Other,Actively searching for a job,4,6,4,5,5.0,3.605,3.83,2.543,4.472,mixed,0,1,0
+syn_0051,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,4,7,7,7,7.0,2.09,4.018,1.922,3.48,moderate,0,1,0
+syn_0052,TreatmentB,Male,Engineering,Actively searching for a job,5,5,6,5,5.333,2.882,4.985,3.351,3.795,moderate,0,1,0
+syn_0053,TreatmentA,Male,Computer Science,Not currently searching,5,3,5,4,4.0,3.424,3.771,4.982,2.294,mixed,0,1,0
+syn_0054,Control,Female,Arts & Humanities,Not currently searching,5,4,5,6,5.0,4.86,4.626,4.338,4.007,mixed,1,1,1
+syn_0055,Control,Female,Computer Science,Not currently searching,5,6,7,7,6.667,3.723,4.335,4.557,3.621,moderate,1,1,1
+syn_0056,TreatmentA,Female,Engineering,Planning to search within the next 6 months,3,4,5,4,4.333,4.133,3.207,2.651,2.861,moderate,0,1,0
+syn_0057,TreatmentB,Male,Computer Science,Not currently searching,5,5,7,7,6.333,6.082,3.114,5.253,1.472,moderate,0,1,0
+syn_0058,TreatmentB,Female,Computer Science,Not currently searching,3,6,5,4,5.0,5.108,4.205,5.077,3.611,extreme,1,1,1
+syn_0059,TreatmentA,Female,Other,Planning to search within the next 6 months,5,4,3,3,3.333,3.689,3.712,1.855,3.438,extreme,0,0,0
+syn_0060,TreatmentB,Female,Computer Science,Actively searching for a job,4,5,6,5,5.333,3.51,3.051,3.591,3.59,moderate,1,1,1
+syn_0061,TreatmentA,Male,Other,Actively searching for a job,4,3,3,4,3.333,2.855,3.361,3.97,4.302,moderate,0,0,0
+syn_0062,TreatmentB,Female,Business,Actively searching for a job,5,4,2,5,3.667,4.471,5.053,4.758,3.723,moderate,0,1,0
+syn_0063,TreatmentA,Female,Engineering,Not currently searching,5,3,5,5,4.333,3.132,2.812,2.994,4.947,moderate,0,1,0
+syn_0064,TreatmentA,Male,Other,Planning to search within the next 6 months,5,5,3,4,4.0,4.015,4.088,3.171,3.081,moderate,1,1,1
+syn_0065,Control,Male,Social Sciences,Actively searching for a job,3,3,2,6,3.667,3.646,3.124,3.175,3.987,mixed,1,1,1
+syn_0066,TreatmentA,Female,Other,Planning to search within the next 6 months,5,6,4,6,5.333,2.529,3.887,4.088,4.028,moderate,0,1,0
+syn_0067,TreatmentA,Male,Other,Not currently searching,2,7,7,7,7.0,1.0,3.156,2.454,1.904,mixed,0,0,0
+syn_0068,TreatmentB,Male,Natural Sciences,Planning to search within the next 6 months,4,6,5,6,5.667,3.389,3.522,4.638,5.195,mixed,0,1,0
+syn_0069,TreatmentA,Female,Social Sciences,Actively searching for a job,5,4,5,4,4.333,3.093,4.744,2.8,6.291,moderate,0,1,0
+syn_0070,Control,Male,Engineering,Actively searching for a job,5,7,5,6,6.0,3.962,3.93,2.5,4.972,mixed,1,1,1
+syn_0071,TreatmentA,Male,Social Sciences,Actively searching for a job,5,7,7,7,7.0,2.445,4.335,4.207,6.278,moderate,0,1,0
+syn_0072,TreatmentB,Female,Social Sciences,Not currently searching,3,6,6,6,6.0,5.051,4.405,3.832,4.505,extreme,0,1,0
+syn_0073,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,3,4,7,4.667,4.214,2.199,4.775,3.999,consistent,0,1,0
+syn_0074,TreatmentA,Female,Engineering,Not currently searching,5,7,6,7,6.667,1.789,4.256,4.564,2.417,mixed,0,1,0
+syn_0075,Control,Female,Social Sciences,Actively searching for a job,4,5,5,4,4.667,3.677,3.034,4.337,2.94,extreme,0,1,0
+syn_0076,TreatmentB,Female,Engineering,Not currently searching,3,6,4,3,4.333,3.447,3.221,2.67,4.105,moderate,0,1,0
+syn_0077,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,5,4,4,4.333,2.888,4.089,2.813,1.773,mixed,1,1,1
+syn_0078,Control,Male,Computer Science,Not currently searching,5,4,4,5,4.333,2.473,4.303,4.775,3.959,consistent,0,1,0
+syn_0079,TreatmentA,Male,Social Sciences,Planning to search within the next 6 months,5,4,3,5,4.0,1.796,3.834,4.355,4.857,moderate,1,1,1
+syn_0080,TreatmentA,Male,Other,Planning to search within the next 6 months,5,7,6,6,6.333,1.216,3.208,2.925,1.96,mixed,1,1,1
+syn_0081,Control,Male,Computer Science,Not currently searching,4,4,4,4,4.0,4.286,4.53,3.111,3.583,consistent,1,1,1
+syn_0082,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,6,7,6,6.333,3.834,5.497,3.908,3.121,extreme,0,1,0
+syn_0083,Control,Female,Business,Actively searching for a job,4,7,7,6,6.667,3.843,2.863,4.182,4.761,mixed,1,1,1
+syn_0084,Control,Female,Computer Science,Planning to search within the next 6 months,4,3,5,5,4.333,4.656,5.197,6.039,4.118,moderate,1,1,1
+syn_0085,TreatmentA,Female,Computer Science,Not currently searching,3,7,6,6,6.333,2.549,3.966,3.195,2.515,consistent,0,1,0
+syn_0086,TreatmentB,Female,Other,Actively searching for a job,3,4,4,5,4.333,4.242,4.17,3.685,4.75,moderate,0,1,0
+syn_0087,TreatmentA,Male,Computer Science,Not currently searching,5,5,4,6,5.0,3.279,5.266,3.985,4.668,mixed,0,1,0
+syn_0088,Control,Female,Computer Science,Not currently searching,4,2,2,5,3.0,5.783,3.062,5.525,5.561,mixed,1,1,1
+syn_0089,TreatmentB,Female,Business,Not currently searching,5,6,6,7,6.333,4.39,4.764,5.315,2.58,mixed,0,1,0
+syn_0090,TreatmentA,Female,Computer Science,Not currently searching,5,5,5,6,5.333,3.259,2.426,2.968,3.395,mixed,0,1,0
+syn_0091,Control,Male,Natural Sciences,Not currently searching,5,4,4,4,4.0,3.662,4.493,4.431,3.43,consistent,1,1,1
+syn_0092,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,4,6,5,5,5.333,5.31,3.769,3.716,3.837,moderate,0,1,0
+syn_0093,Control,Male,Other,Not currently searching,3,6,5,5,5.333,5.902,4.274,3.194,4.206,extreme,1,1,1
+syn_0094,Control,Male,Business,Planning to search within the next 6 months,5,3,2,2,2.333,3.493,3.385,3.496,4.251,moderate,0,1,0
+syn_0095,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,3,6,4.667,4.015,4.765,5.359,1.969,mixed,0,1,0
+syn_0096,TreatmentA,Female,Social Sciences,Actively searching for a job,5,6,6,6,6.0,4.825,3.598,3.891,5.661,moderate,0,1,0
+syn_0097,TreatmentA,Female,Computer Science,Actively searching for a job,5,7,7,6,6.667,4.015,2.493,3.554,1.513,extreme,0,1,0
+syn_0098,TreatmentB,Female,Engineering,Actively searching for a job,3,6,7,6,6.333,4.381,3.123,5.973,3.293,moderate,0,1,0
+syn_0099,TreatmentB,Male,Other,Actively searching for a job,5,6,6,7,6.333,4.203,5.913,4.524,1.914,moderate,0,1,0
+syn_0100,TreatmentA,Male,Social Sciences,Actively searching for a job,3,4,2,3,3.0,4.025,3.105,4.852,6.245,mixed,0,1,0
+syn_0101,Control,Female,Engineering,Planning to search within the next 6 months,2,3,2,5,3.333,3.668,4.957,4.691,1.703,mixed,1,1,1
+syn_0102,Control,Male,Computer Science,Not currently searching,5,5,3,5,4.333,3.959,3.7,4.296,4.518,mixed,0,1,0
+syn_0103,TreatmentB,Male,Other,Actively searching for a job,4,4,2,3,3.0,4.871,4.623,4.016,4.697,moderate,0,1,0
+syn_0104,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,4,3,3,3.333,1.578,4.573,5.893,4.051,consistent,1,1,1
+syn_0105,Control,Male,Other,Not currently searching,4,7,7,7,7.0,3.176,3.917,3.309,1.598,mixed,1,1,1
+syn_0106,Control,Male,Business,Actively searching for a job,3,5,5,5,5.0,3.431,5.127,3.317,4.966,mixed,0,1,0
+syn_0107,Control,Female,Other,Not currently searching,2,4,2,4,3.333,3.036,4.49,3.339,1.673,mixed,1,1,1
+syn_0108,Control,Female,Business,Not currently searching,3,5,2,4,3.667,2.525,3.74,3.292,1.63,consistent,1,1,1
+syn_0109,TreatmentB,Female,Natural Sciences,Planning to search within the next 6 months,5,5,6,5,5.333,3.568,2.66,5.005,3.248,mixed,0,1,0
+syn_0110,TreatmentA,Female,Engineering,Actively searching for a job,5,4,5,3,4.0,5.346,5.086,3.547,4.05,consistent,1,1,1
+syn_0111,TreatmentA,Male,Other,Planning to search within the next 6 months,5,5,4,4,4.333,3.663,2.658,3.489,7.0,extreme,0,1,0
+syn_0112,TreatmentA,Male,Other,Planning to search within the next 6 months,4,5,5,4,4.667,4.565,3.44,3.232,4.174,moderate,0,1,0
+syn_0113,TreatmentA,Female,Other,Actively searching for a job,5,7,6,7,6.667,4.007,2.993,2.952,4.609,moderate,0,0,0
+syn_0114,TreatmentB,Male,Other,Planning to search within the next 6 months,5,6,7,7,6.667,3.637,4.09,3.273,3.524,mixed,0,1,0
+syn_0115,TreatmentB,Female,Computer Science,Actively searching for a job,5,6,5,7,6.0,3.968,5.167,5.135,3.644,moderate,0,1,0
+syn_0116,Control,Male,Engineering,Not currently searching,5,4,4,4,4.0,3.56,2.957,4.272,3.658,mixed,1,1,1
+syn_0117,TreatmentA,Female,Computer Science,Actively searching for a job,4,7,6,7,6.667,4.396,3.865,3.244,3.971,consistent,1,1,1
+syn_0118,TreatmentA,Male,Other,Planning to search within the next 6 months,5,4,3,5,4.0,4.574,3.936,4.267,3.563,mixed,0,1,0
+syn_0119,TreatmentB,Female,Computer Science,Actively searching for a job,5,4,5,5,4.667,2.94,5.226,3.843,6.663,mixed,0,1,0
+syn_0120,TreatmentA,Male,Social Sciences,Not currently searching,4,4,6,6,5.333,4.767,4.091,3.776,3.061,moderate,0,1,0
+syn_0121,Control,Male,Other,Planning to search within the next 6 months,5,7,7,5,6.333,4.81,4.666,5.078,2.949,extreme,1,1,1
+syn_0122,TreatmentA,Female,Business,Not currently searching,5,6,5,6,5.667,2.922,5.54,3.686,3.752,moderate,0,1,0
+syn_0123,TreatmentA,Male,Other,Actively searching for a job,5,5,4,4,4.333,4.959,5.046,4.035,2.198,mixed,0,1,0
+syn_0124,Control,Female,Computer Science,Actively searching for a job,5,6,6,7,6.333,4.551,3.475,3.586,4.718,extreme,1,1,1
+syn_0125,Control,Male,Other,Actively searching for a job,5,3,3,4,3.333,3.852,4.425,5.157,2.308,mixed,1,1,1
+syn_0126,TreatmentB,Male,Computer Science,Not currently searching,4,5,4,4,4.333,4.661,2.864,4.461,5.202,mixed,0,1,0
+syn_0127,TreatmentB,Male,Other,Not currently searching,4,4,3,3,3.333,3.541,4.995,4.649,6.229,mixed,0,1,0
+syn_0128,Control,Female,Natural Sciences,Not currently searching,5,4,4,5,4.333,3.309,5.172,4.455,5.331,mixed,1,1,1
+syn_0129,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,7,7,7,7.0,3.936,5.313,4.618,4.844,moderate,1,1,1
+syn_0130,TreatmentB,Female,Other,Not currently searching,4,4,5,3,4.0,3.55,4.435,4.331,5.745,moderate,0,1,0
+syn_0131,TreatmentA,Male,Other,Planning to search within the next 6 months,5,5,7,5,5.667,2.838,4.458,4.581,4.393,mixed,1,1,1
+syn_0132,Control,Female,Computer Science,Actively searching for a job,5,2,4,3,3.0,4.406,4.455,4.848,1.0,moderate,1,1,1
+syn_0133,TreatmentA,Male,Other,Actively searching for a job,5,6,5,4,5.0,4.219,3.767,6.191,7.0,consistent,1,1,1
+syn_0134,TreatmentA,Female,Other,Not currently searching,5,5,3,3,3.667,2.769,4.097,4.564,5.392,consistent,0,1,0
+syn_0135,TreatmentB,Female,Other,Not currently searching,5,7,6,6,6.333,5.129,3.246,4.02,4.115,moderate,0,1,0
+syn_0136,TreatmentA,Female,Engineering,Not currently searching,5,3,5,5,4.333,1.429,3.768,3.262,4.707,consistent,0,1,0
+syn_0137,Control,Male,Other,Planning to search within the next 6 months,5,4,3,4,3.667,3.278,5.58,4.981,2.669,extreme,0,1,0
+syn_0138,TreatmentB,Female,Computer Science,Not currently searching,5,6,4,4,4.667,3.812,3.341,3.269,4.325,extreme,0,1,0
+syn_0139,Control,Female,Other,Planning to search within the next 6 months,5,3,4,6,4.333,4.991,2.702,4.886,3.227,consistent,1,1,1
+syn_0140,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,6,7,6.0,3.85,3.763,3.079,4.821,moderate,0,1,0
+syn_0141,TreatmentB,Male,Engineering,Planning to search within the next 6 months,4,6,5,5,5.333,5.787,3.935,3.959,2.312,mixed,0,1,0
+syn_0142,TreatmentA,Female,Other,Actively searching for a job,4,5,5,7,5.667,1.823,5.156,3.024,5.156,moderate,0,1,0
+syn_0143,TreatmentA,Female,Computer Science,Not currently searching,5,4,3,5,4.0,3.113,2.797,4.621,4.141,consistent,0,1,0
+syn_0144,TreatmentB,Female,Social Sciences,Actively searching for a job,5,5,5,4,4.667,3.608,3.447,3.648,4.546,moderate,1,1,1
+syn_0145,TreatmentA,Male,Computer Science,Not currently searching,5,6,6,6,6.0,2.858,4.537,2.619,2.73,consistent,0,1,0
+syn_0146,Control,Male,Social Sciences,Not currently searching,3,6,4,6,5.333,4.764,4.393,2.002,3.299,mixed,1,1,1
+syn_0147,TreatmentB,Female,Computer Science,Actively searching for a job,5,2,2,2,2.0,3.312,3.282,4.014,3.493,moderate,0,1,0
+syn_0148,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,4,3,5,4.0,3.444,5.001,4.905,5.32,consistent,1,1,1
+syn_0149,TreatmentA,Female,Other,Planning to search within the next 6 months,4,6,7,5,6.0,3.492,3.234,4.734,2.593,extreme,0,0,0
+syn_0150,Control,Male,Other,Planning to search within the next 6 months,5,6,5,5,5.333,5.162,3.198,4.584,2.785,moderate,1,1,1
+syn_0151,TreatmentA,Female,Computer Science,Not currently searching,5,7,5,6,6.0,4.04,3.243,5.12,2.204,moderate,0,1,0
+syn_0152,Control,Male,Computer Science,Not currently searching,4,3,3,5,3.667,2.409,4.674,3.193,4.084,mixed,1,1,1
+syn_0153,TreatmentA,Male,Engineering,Planning to search within the next 6 months,4,6,5,7,6.0,3.331,4.385,2.435,4.187,extreme,1,1,1
+syn_0154,TreatmentB,Male,Engineering,Planning to search within the next 6 months,4,4,4,4,4.0,5.145,4.245,2.826,4.919,moderate,0,1,0
+syn_0155,TreatmentA,Female,Engineering,Not currently searching,4,3,4,5,4.0,4.63,4.142,4.091,4.361,consistent,0,1,0
+syn_0156,Control,Male,Engineering,Planning to search within the next 6 months,4,7,5,7,6.333,4.285,5.006,2.509,4.81,mixed,1,1,1
+syn_0157,TreatmentB,Female,Natural Sciences,Not currently searching,3,6,7,7,6.667,5.513,3.246,4.406,5.006,moderate,1,1,1
+syn_0158,Control,Female,Computer Science,Not currently searching,5,5,6,5,5.333,4.07,4.52,3.994,2.982,extreme,1,1,1
+syn_0159,TreatmentA,Male,Other,Actively searching for a job,5,6,5,4,5.0,3.53,3.868,4.401,3.107,consistent,0,1,0
+syn_0160,TreatmentB,Female,Business,Not currently searching,4,4,3,4,3.667,4.304,5.981,4.408,3.367,moderate,1,1,1
+syn_0161,TreatmentA,Female,Arts & Humanities,Not currently searching,3,5,3,5,4.333,2.897,3.67,5.006,2.611,extreme,0,1,0
+syn_0162,TreatmentA,Female,Engineering,Actively searching for a job,4,6,5,7,6.0,3.206,4.474,2.859,3.121,consistent,0,1,0
+syn_0163,TreatmentA,Male,Business,Actively searching for a job,4,6,4,3,4.333,2.807,4.381,4.352,5.241,moderate,1,1,1
+syn_0164,TreatmentA,Female,Computer Science,Not currently searching,5,3,2,5,3.333,2.487,3.152,4.401,4.364,mixed,0,1,0
+syn_0165,TreatmentB,Male,Engineering,Actively searching for a job,5,5,5,6,5.333,5.348,3.52,4.15,4.027,mixed,0,1,0
+syn_0166,Control,Female,Engineering,Actively searching for a job,5,2,3,3,2.667,3.198,4.426,4.828,4.368,consistent,0,1,0
+syn_0167,TreatmentB,Female,Other,Not currently searching,4,5,5,4,4.667,2.378,3.941,4.313,2.762,mixed,1,1,1
+syn_0168,Control,Male,Other,Actively searching for a job,5,6,7,7,6.667,4.706,6.105,3.82,3.711,moderate,1,1,1
+syn_0169,Control,Female,Computer Science,Planning to search within the next 6 months,5,7,6,7,6.667,4.272,4.283,5.834,4.324,moderate,0,1,0
+syn_0170,Control,Male,Engineering,Not currently searching,5,4,4,5,4.333,4.595,3.621,4.832,2.923,consistent,0,1,0
+syn_0171,Control,Male,Engineering,Actively searching for a job,5,3,2,5,3.333,3.872,4.653,5.13,4.634,mixed,1,1,1
+syn_0172,TreatmentA,Female,Business,Actively searching for a job,5,5,5,5,5.0,5.141,3.419,3.261,3.396,moderate,0,1,0
+syn_0173,TreatmentA,Female,Computer Science,Not currently searching,5,7,4,5,5.333,3.805,4.866,3.016,4.72,mixed,1,1,1
+syn_0174,TreatmentB,Male,Computer Science,Not currently searching,5,7,6,7,6.667,3.848,3.291,3.51,3.277,extreme,1,1,1
+syn_0175,Control,Female,Business,Actively searching for a job,5,3,4,3,3.333,3.625,4.145,4.176,6.641,consistent,1,1,1
+syn_0176,TreatmentA,Female,Social Sciences,Actively searching for a job,4,7,7,4,6.0,2.366,4.781,2.801,4.217,extreme,0,1,0
+syn_0177,TreatmentB,Female,Other,Planning to search within the next 6 months,5,7,7,7,7.0,3.086,4.28,4.074,3.957,mixed,0,1,0
+syn_0178,TreatmentA,Male,Other,Planning to search within the next 6 months,4,3,4,4,3.667,3.326,3.022,1.932,2.221,mixed,1,1,1
+syn_0179,TreatmentB,Male,Social Sciences,Planning to search within the next 6 months,3,7,4,6,5.667,3.27,5.098,4.276,2.675,moderate,1,1,1
+syn_0180,Control,Refuse to say,Other,Actively searching for a job,3,3,4,4,3.667,5.821,5.57,4.682,1.896,mixed,1,1,1
+syn_0181,TreatmentA,Male,Other,Actively searching for a job,4,5,5,6,5.333,5.975,5.65,2.098,6.311,moderate,1,0,1
+syn_0182,Control,Female,Computer Science,Not currently searching,5,3,2,4,3.0,4.209,5.92,4.552,1.665,consistent,0,1,0
+syn_0183,TreatmentA,Female,Engineering,Actively searching for a job,5,6,6,5,5.667,2.949,4.083,5.012,3.967,consistent,1,1,1
+syn_0184,TreatmentA,Female,Computer Science,Not currently searching,5,5,3,5,4.333,4.787,4.713,3.626,5.695,consistent,0,1,0
+syn_0185,TreatmentB,Male,Business,Not currently searching,5,4,4,4,4.0,3.543,4.772,5.628,4.146,mixed,0,1,0
+syn_0186,TreatmentA,Male,Computer Science,Not currently searching,4,5,5,5,5.0,2.875,3.186,2.934,2.603,moderate,0,1,0
+syn_0187,Control,Female,Other,Planning to search within the next 6 months,5,4,4,5,4.333,3.968,2.845,3.984,5.521,consistent,1,1,1
+syn_0188,Control,Female,Arts & Humanities,Not currently searching,2,3,2,4,3.0,3.049,4.154,3.311,5.164,consistent,1,1,1
+syn_0189,TreatmentB,Female,Engineering,Not currently searching,4,4,4,4,4.0,3.134,3.504,2.709,5.817,moderate,0,1,0
+syn_0190,Control,Female,Other,Planning to search within the next 6 months,3,3,6,4,4.333,3.469,2.941,5.355,4.321,moderate,1,1,1
+syn_0191,TreatmentA,Female,Business,Not currently searching,5,6,4,5,5.0,4.197,3.774,3.353,3.308,moderate,0,0,0
+syn_0192,TreatmentA,Male,Business,Not currently searching,5,4,3,5,4.0,4.392,3.997,5.147,2.921,mixed,1,1,1
+syn_0193,Control,Female,Engineering,Actively searching for a job,2,5,4,6,5.0,3.487,4.218,1.0,4.126,consistent,1,1,1
+syn_0194,Control,Male,Computer Science,Planning to search within the next 6 months,4,4,4,4,4.0,5.377,4.02,4.707,1.0,mixed,0,1,0
+syn_0195,TreatmentB,Male,Other,Planning to search within the next 6 months,4,5,2,4,3.667,3.167,4.644,4.314,6.027,consistent,1,1,1
+syn_0196,TreatmentB,Male,Business,Not currently searching,4,5,5,5,5.0,4.688,3.206,3.884,5.205,moderate,0,1,0
+syn_0197,Control,Male,Computer Science,Not currently searching,5,5,3,4,4.0,3.354,3.619,3.878,3.386,extreme,1,1,1
+syn_0198,TreatmentA,Refuse to say,Other,Not currently searching,5,6,5,6,5.667,3.513,3.576,4.303,2.444,mixed,0,1,0
+syn_0199,TreatmentA,Female,Computer Science,Actively searching for a job,5,5,5,6,5.333,2.637,3.439,3.73,2.784,moderate,0,1,0
+syn_0200,TreatmentB,Female,Computer Science,Not currently searching,5,6,6,5,5.667,5.221,3.315,5.314,4.735,moderate,0,1,0
+syn_0201,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,5,4,5,4.667,4.686,2.895,4.21,4.912,consistent,0,1,0
+syn_0202,Control,Male,Computer Science,Not currently searching,5,4,4,3,3.667,3.184,3.747,4.575,3.962,consistent,1,1,1
+syn_0203,TreatmentB,Female,Business,Planning to search within the next 6 months,5,6,7,7,6.667,4.231,3.535,5.543,3.575,mixed,0,1,0
+syn_0204,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,3,5,4.333,3.684,2.024,4.018,3.02,moderate,0,1,0
+syn_0205,Control,Female,Engineering,Actively searching for a job,3,7,5,4,5.333,3.007,3.756,3.412,5.972,mixed,1,1,1
+syn_0206,TreatmentB,Female,Natural Sciences,Actively searching for a job,4,7,7,7,7.0,5.314,2.821,1.719,3.008,moderate,0,1,0
+syn_0207,TreatmentB,Female,Social Sciences,Actively searching for a job,5,4,3,3,3.333,4.759,4.777,4.501,5.415,mixed,0,1,0
+syn_0208,TreatmentB,Female,Computer Science,Not currently searching,5,6,7,6,6.333,4.001,4.386,1.54,3.85,moderate,0,1,0
+syn_0209,Control,Male,Engineering,Not currently searching,5,6,6,5,5.667,4.985,6.0,3.742,1.881,mixed,1,1,1
+syn_0210,TreatmentB,Female,Social Sciences,Planning to search within the next 6 months,4,4,4,6,4.667,3.955,2.183,5.716,1.779,mixed,1,1,1
+syn_0211,TreatmentA,Female,Social Sciences,Actively searching for a job,5,4,3,5,4.0,2.316,3.852,4.171,3.211,moderate,1,1,1
+syn_0212,Control,Male,Arts & Humanities,Actively searching for a job,5,6,5,7,6.0,7.0,5.193,3.24,4.049,moderate,0,1,0
+syn_0213,TreatmentB,Male,Other,Planning to search within the next 6 months,5,5,4,7,5.333,4.787,2.652,3.951,3.308,mixed,0,1,0
+syn_0214,TreatmentA,Male,Business,Planning to search within the next 6 months,5,6,6,5,5.667,3.394,1.794,2.283,3.426,moderate,0,1,0
+syn_0215,TreatmentB,Male,Engineering,Not currently searching,3,7,6,7,6.667,3.669,4.745,4.452,2.746,mixed,0,1,0
+syn_0216,TreatmentA,Male,Engineering,Planning to search within the next 6 months,4,7,5,5,5.667,4.375,3.03,4.859,4.165,mixed,0,1,0
+syn_0217,Control,Female,Computer Science,Not currently searching,5,6,7,7,6.667,2.437,3.435,4.595,2.781,mixed,1,1,1
+syn_0218,TreatmentA,Female,Computer Science,Actively searching for a job,4,7,7,6,6.667,3.631,5.267,3.97,3.782,consistent,0,1,0
+syn_0219,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,4,4,3,4,3.667,6.809,5.043,4.734,1.239,moderate,1,1,1
+syn_0220,TreatmentB,Female,Computer Science,Not currently searching,5,5,5,6,5.333,4.436,3.503,5.18,3.636,consistent,0,1,0
+syn_0221,Control,Male,Other,Not currently searching,5,5,6,6,5.667,4.202,4.035,3.017,4.478,moderate,1,1,1
+syn_0222,TreatmentA,Male,Computer Science,Actively searching for a job,4,5,5,7,5.667,3.74,2.938,2.111,5.361,mixed,1,1,1
+syn_0223,TreatmentA,Female,Engineering,Not currently searching,5,6,6,5,5.667,4.057,3.681,4.179,1.394,moderate,0,1,0
+syn_0224,TreatmentB,Male,Engineering,Actively searching for a job,5,4,7,7,6.0,5.11,3.169,3.816,2.216,moderate,0,1,0
+syn_0225,TreatmentB,Male,Engineering,Not currently searching,4,7,6,6,6.333,3.771,3.959,2.767,6.059,mixed,0,1,0
+syn_0226,TreatmentA,Male,Computer Science,Actively searching for a job,5,7,7,7,7.0,3.688,1.88,3.586,5.528,consistent,0,1,0
+syn_0227,Control,Female,Business,Actively searching for a job,5,4,5,6,5.0,5.194,4.465,3.612,2.031,mixed,1,1,1
+syn_0228,TreatmentB,Female,Business,Not currently searching,4,5,4,3,4.0,5.469,1.7,5.628,6.673,extreme,0,1,0
+syn_0229,TreatmentB,Female,Social Sciences,Not currently searching,3,6,6,6,6.0,4.091,4.765,3.575,3.292,moderate,0,1,0
+syn_0230,Control,Female,Computer Science,Actively searching for a job,5,6,3,6,5.0,4.675,4.921,4.437,3.067,moderate,1,1,1
+syn_0231,TreatmentB,Female,Other,Planning to search within the next 6 months,5,6,5,5,5.333,4.743,3.89,4.696,2.458,mixed,0,1,0
+syn_0232,TreatmentA,Male,Other,Not currently searching,5,6,5,6,5.667,4.946,4.633,2.913,5.539,extreme,1,1,1
+syn_0233,Control,Female,Computer Science,Not currently searching,4,6,4,5,5.0,3.191,3.769,3.824,6.41,mixed,1,1,1
+syn_0234,Control,Male,Computer Science,Actively searching for a job,5,4,2,2,2.667,3.914,5.256,5.533,2.993,moderate,1,1,1
+syn_0235,Control,Male,Engineering,Planning to search within the next 6 months,2,4,5,5,4.667,4.744,4.127,5.391,2.645,mixed,1,1,1
+syn_0236,TreatmentA,Male,Other,Not currently searching,4,3,3,6,4.0,3.166,4.893,3.085,4.169,moderate,1,1,1
+syn_0237,TreatmentA,Female,Computer Science,Actively searching for a job,5,5,4,6,5.0,3.419,4.216,3.565,3.141,mixed,1,1,1
+syn_0238,TreatmentA,Female,Computer Science,Actively searching for a job,4,5,5,6,5.333,5.171,3.378,5.884,5.856,mixed,0,1,0
+syn_0239,TreatmentA,Male,Computer Science,Actively searching for a job,3,5,2,4,3.667,4.86,4.201,4.118,6.867,extreme,0,1,0
+syn_0240,Control,Female,Arts & Humanities,Actively searching for a job,3,6,4,5,5.0,3.23,3.059,3.695,5.121,moderate,1,1,1
+syn_0241,Control,Female,Engineering,Planning to search within the next 6 months,3,3,6,4,4.333,2.535,5.35,4.573,2.686,moderate,1,1,1
+syn_0242,TreatmentB,Female,Computer Science,Actively searching for a job,5,3,4,4,3.667,2.865,4.565,3.147,4.203,mixed,0,1,0
+syn_0243,TreatmentA,Female,Arts & Humanities,Planning to search within the next 6 months,4,7,4,6,5.667,2.14,4.072,4.45,1.27,mixed,0,1,0
+syn_0244,TreatmentA,Male,Other,Actively searching for a job,5,5,6,7,6.0,5.229,5.213,3.474,4.106,moderate,0,1,0
+syn_0245,TreatmentA,Male,Social Sciences,Actively searching for a job,4,5,5,6,5.333,3.815,4.289,3.392,2.971,mixed,1,0,1
+syn_0246,TreatmentB,Female,Other,Actively searching for a job,2,4,6,5,5.0,3.845,4.363,4.93,1.717,mixed,0,1,0
+syn_0247,Control,Male,Engineering,Planning to search within the next 6 months,5,7,5,6,6.0,4.678,3.872,5.311,4.248,moderate,1,1,1
+syn_0248,TreatmentB,Male,Computer Science,Actively searching for a job,5,5,4,7,5.333,3.818,3.706,5.08,3.116,moderate,0,1,0
+syn_0249,Control,Female,Other,Not currently searching,4,3,3,3,3.0,2.878,5.315,4.137,2.998,mixed,0,1,0
+syn_0250,Control,Female,Computer Science,Planning to search within the next 6 months,5,6,5,5,5.333,4.358,4.553,4.159,3.712,consistent,1,1,1
+syn_0251,TreatmentA,Female,Social Sciences,Not currently searching,3,3,5,7,5.0,3.317,4.434,1.518,4.74,moderate,1,1,1
+syn_0252,Control,Female,Business,Not currently searching,4,4,2,2,2.667,4.626,3.442,3.73,4.813,mixed,1,1,1
+syn_0253,TreatmentA,Male,Other,Planning to search within the next 6 months,5,4,6,6,5.333,4.051,3.46,3.404,3.782,moderate,1,1,1
+syn_0254,TreatmentA,Male,Computer Science,Not currently searching,4,5,4,6,5.0,3.992,5.669,4.806,3.993,moderate,0,1,0
+syn_0255,Control,Male,Business,Not currently searching,4,5,5,7,5.667,3.919,3.174,3.781,3.109,moderate,0,1,0
+syn_0256,Control,Female,Computer Science,Planning to search within the next 6 months,5,4,3,3,3.333,2.963,2.706,4.334,2.645,moderate,1,1,1
+syn_0257,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,4,4,4.333,3.974,5.235,4.306,4.193,consistent,0,1,0
+syn_0258,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,3,3,3,3.0,1.895,3.079,5.264,7.0,moderate,0,1,0
+syn_0259,TreatmentB,Female,Engineering,Actively searching for a job,5,6,5,4,5.0,5.129,2.61,4.069,3.673,extreme,0,1,0
+syn_0260,TreatmentA,Male,Engineering,Planning to search within the next 6 months,4,4,4,4,4.0,3.097,6.417,4.247,4.378,extreme,1,1,1
+syn_0261,TreatmentB,Male,Social Sciences,Planning to search within the next 6 months,5,5,5,7,5.667,4.869,5.92,2.923,1.453,extreme,0,1,0
+syn_0262,Control,Male,Computer Science,Not currently searching,5,7,7,6,6.667,3.143,2.269,2.04,1.95,consistent,0,1,0
+syn_0263,Control,Male,Computer Science,Planning to search within the next 6 months,5,6,5,3,4.667,3.51,4.378,5.023,1.236,moderate,1,1,1
+syn_0264,TreatmentA,Female,Business,Planning to search within the next 6 months,5,4,3,5,4.0,2.945,3.23,3.37,3.091,moderate,0,1,0
+syn_0265,TreatmentA,Male,Engineering,Planning to search within the next 6 months,3,7,5,7,6.333,3.994,4.114,2.699,5.066,consistent,0,1,0
+syn_0266,TreatmentA,Female,Other,Not currently searching,5,3,2,3,2.667,3.112,2.89,4.522,3.743,mixed,0,1,0
+syn_0267,TreatmentB,Female,Other,Planning to search within the next 6 months,3,7,7,7,7.0,5.078,2.711,3.002,6.895,consistent,0,1,0
+syn_0268,TreatmentA,Female,Engineering,Not currently searching,5,7,6,6,6.333,1.138,2.972,4.11,5.942,consistent,0,1,0
+syn_0269,TreatmentB,Female,Engineering,Actively searching for a job,2,4,4,6,4.667,2.916,4.472,5.303,2.805,moderate,0,1,0
+syn_0270,Control,Male,Computer Science,Actively searching for a job,5,4,4,5,4.333,3.724,4.033,2.868,1.471,moderate,1,1,1
+syn_0271,TreatmentA,Male,Other,Planning to search within the next 6 months,5,7,7,7,7.0,4.821,4.352,4.307,3.711,consistent,1,1,1
+syn_0272,Control,Male,Computer Science,Actively searching for a job,3,5,3,4,4.0,3.221,3.097,5.237,4.179,mixed,1,1,1
+syn_0273,Control,Female,Computer Science,Actively searching for a job,5,5,4,6,5.0,2.261,4.554,4.428,3.799,mixed,1,1,1
+syn_0274,TreatmentB,Male,Business,Actively searching for a job,4,7,7,6,6.667,4.746,3.705,4.66,2.818,mixed,0,1,0
+syn_0275,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,5,6,6,7,6.333,4.346,4.355,1.537,2.751,moderate,0,1,0
+syn_0276,Control,Refuse to say,Other,Planning to search within the next 6 months,5,5,6,7,6.0,4.339,4.809,5.813,5.876,moderate,1,1,1
+syn_0277,TreatmentB,Male,Business,Planning to search within the next 6 months,4,7,6,7,6.667,5.036,3.764,4.449,5.461,extreme,0,1,0
+syn_0278,TreatmentB,Female,Social Sciences,Not currently searching,3,2,3,3,2.667,6.344,5.239,3.229,5.135,mixed,0,1,0
+syn_0279,TreatmentB,Female,Computer Science,Actively searching for a job,5,3,4,4,3.667,6.343,5.731,3.46,2.591,mixed,0,1,0
+syn_0280,TreatmentB,Female,Other,Actively searching for a job,5,6,7,6,6.333,4.593,3.046,4.43,3.917,moderate,0,1,0
+syn_0281,TreatmentA,Female,Business,Not currently searching,5,6,4,5,5.0,3.566,3.934,4.168,3.613,consistent,0,1,0
+syn_0282,Control,Female,Computer Science,Not currently searching,5,5,6,6,5.667,4.879,4.231,5.818,3.464,extreme,1,1,1
+syn_0283,TreatmentB,Male,Social Sciences,Actively searching for a job,3,6,7,7,6.667,4.656,3.284,3.406,3.496,moderate,0,1,0
+syn_0284,TreatmentA,Male,Computer Science,Actively searching for a job,3,5,7,6,6.0,2.467,3.172,3.998,3.863,extreme,1,1,1
+syn_0285,TreatmentA,Male,Engineering,Not currently searching,4,4,6,5,5.0,3.738,2.789,4.477,4.213,mixed,0,1,0
+syn_0286,TreatmentA,Male,Arts & Humanities,Planning to search within the next 6 months,5,7,6,6,6.333,2.996,4.068,4.822,3.559,extreme,0,1,0
+syn_0287,Control,Male,Business,Planning to search within the next 6 months,5,4,3,4,3.667,3.788,3.239,3.254,4.317,moderate,1,1,1
+syn_0288,TreatmentB,Male,Other,Not currently searching,3,4,4,6,4.667,4.302,2.64,3.655,3.196,moderate,0,1,0
+syn_0289,TreatmentB,Female,Computer Science,Actively searching for a job,3,7,6,7,6.667,4.51,4.626,3.391,2.149,mixed,0,1,0
+syn_0290,TreatmentB,Female,Other,Actively searching for a job,5,5,5,7,5.667,4.637,3.451,4.164,3.077,moderate,0,1,0
+syn_0291,TreatmentA,Female,Business,Planning to search within the next 6 months,4,4,4,5,4.333,1.303,3.527,5.348,3.213,moderate,0,1,0
+syn_0292,TreatmentA,Male,Business,Not currently searching,5,6,5,6,5.667,2.29,5.181,3.419,3.075,extreme,0,1,0
+syn_0293,Control,Female,Engineering,Planning to search within the next 6 months,5,5,4,3,4.0,3.819,5.32,5.082,1.721,extreme,1,1,1
+syn_0294,Control,Male,Computer Science,Planning to search within the next 6 months,5,5,4,4,4.333,6.416,4.455,5.235,4.077,moderate,1,1,1
+syn_0295,Control,Male,Computer Science,Actively searching for a job,2,5,5,7,5.667,4.157,2.164,4.222,3.123,moderate,1,1,1
+syn_0296,Control,Female,Other,Actively searching for a job,5,4,3,4,3.667,2.848,4.216,3.386,3.931,mixed,1,1,1
+syn_0297,TreatmentB,Male,Computer Science,Not currently searching,4,6,5,5,5.333,5.08,4.496,4.342,5.781,mixed,0,1,0
+syn_0298,Control,Female,Other,Actively searching for a job,5,5,5,5,5.0,4.33,4.153,4.906,2.485,extreme,1,1,1
+syn_0299,TreatmentA,Male,Computer Science,Actively searching for a job,3,7,7,7,7.0,4.094,3.704,2.426,3.242,mixed,0,1,0
+syn_0300,Control,Female,Engineering,Actively searching for a job,5,7,7,7,7.0,2.719,3.697,4.356,3.868,moderate,1,1,1
+syn_0301,Control,Male,Arts & Humanities,Planning to search within the next 6 months,5,7,7,6,6.667,3.157,5.786,4.794,1.0,moderate,1,1,1
+syn_0302,TreatmentB,Female,Other,Actively searching for a job,3,6,6,5,5.667,2.417,4.5,4.546,1.887,extreme,0,1,0
+syn_0303,Control,Female,Computer Science,Not currently searching,4,7,7,7,7.0,4.313,3.089,4.14,2.74,mixed,1,1,1
+syn_0304,TreatmentB,Male,Business,Planning to search within the next 6 months,5,6,7,7,6.667,4.283,3.649,5.196,2.84,moderate,0,1,0
+syn_0305,TreatmentB,Female,Computer Science,Actively searching for a job,5,7,6,7,6.667,5.262,4.036,5.431,1.0,extreme,0,1,0
+syn_0306,TreatmentB,Female,Computer Science,Not currently searching,3,7,5,7,6.333,3.78,3.741,3.41,3.659,mixed,0,1,0
+syn_0307,TreatmentB,Female,Social Sciences,Planning to search within the next 6 months,5,3,3,4,3.333,4.769,3.995,4.665,2.278,mixed,1,1,1
+syn_0308,TreatmentB,Female,Social Sciences,Actively searching for a job,5,6,5,4,5.0,4.632,3.527,3.505,6.073,moderate,0,1,0
+syn_0309,TreatmentB,Male,Other,Actively searching for a job,5,4,3,4,3.667,6.384,3.624,4.525,4.286,mixed,0,1,0
+syn_0310,TreatmentA,Female,Social Sciences,Actively searching for a job,4,2,4,2,2.667,3.793,6.179,5.602,1.0,moderate,1,1,1
+syn_0311,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,4,3,3,5,3.667,4.788,4.501,3.316,3.737,consistent,0,1,0
+syn_0312,Control,Male,Other,Actively searching for a job,3,5,5,5,5.0,3.732,3.988,3.533,2.298,mixed,1,1,1
+syn_0313,TreatmentA,Male,Other,Actively searching for a job,5,4,4,4,4.0,3.022,3.386,4.954,2.033,extreme,1,1,1
+syn_0314,TreatmentA,Male,Business,Not currently searching,5,5,5,5,5.0,3.035,3.1,4.347,1.452,mixed,1,1,1
+syn_0315,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,3,4,4,3,3.667,1.902,3.924,2.792,4.31,mixed,0,1,0
+syn_0316,TreatmentB,Male,Computer Science,Not currently searching,4,5,7,7,6.333,6.699,5.715,2.82,3.607,mixed,0,1,0
+syn_0317,Control,Male,Computer Science,Planning to search within the next 6 months,3,7,6,7,6.667,3.726,3.996,2.947,2.685,mixed,1,1,1
+syn_0318,TreatmentA,Male,Computer Science,Actively searching for a job,4,6,3,4,4.333,3.906,3.361,4.128,3.706,extreme,0,1,0
+syn_0319,TreatmentA,Female,Business,Actively searching for a job,4,6,6,7,6.333,3.507,5.469,4.112,5.675,moderate,0,1,0
+syn_0320,TreatmentB,Male,Social Sciences,Actively searching for a job,5,3,3,1,2.333,3.826,6.814,6.008,4.137,mixed,0,1,0
+syn_0321,TreatmentA,Male,Computer Science,Not currently searching,3,4,7,6,5.667,3.676,3.438,1.919,3.736,consistent,0,1,0
+syn_0322,TreatmentA,Female,Engineering,Actively searching for a job,5,3,4,6,4.333,3.43,4.787,4.659,4.073,moderate,1,1,1
+syn_0323,TreatmentB,Male,Natural Sciences,Actively searching for a job,3,6,4,6,5.333,4.415,5.287,3.141,2.752,moderate,0,1,0
+syn_0324,TreatmentB,Female,Other,Actively searching for a job,5,5,4,4,4.333,3.641,4.05,5.322,3.014,moderate,0,1,0
+syn_0325,Control,Male,Computer Science,Not currently searching,5,5,5,7,5.667,3.801,5.088,3.289,4.1,mixed,1,1,1
+syn_0326,Control,Male,Other,Actively searching for a job,5,5,6,5,5.333,5.676,4.369,2.03,3.361,mixed,1,1,1
+syn_0327,TreatmentA,Male,Other,Actively searching for a job,4,6,5,6,5.667,4.637,2.713,3.393,3.268,extreme,0,1,0
+syn_0328,TreatmentB,Female,Business,Planning to search within the next 6 months,5,6,5,5,5.333,4.332,5.528,2.831,2.311,mixed,1,1,1
+syn_0329,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,4,3,5,4.0,5.968,2.933,5.607,3.498,moderate,0,1,0
+syn_0330,Control,Male,Business,Not currently searching,5,7,3,5,5.0,4.509,4.691,3.486,3.274,mixed,1,1,1
+syn_0331,TreatmentB,Female,Social Sciences,Not currently searching,3,7,6,7,6.667,5.691,4.965,3.689,3.512,mixed,1,1,1
+syn_0332,TreatmentA,Male,Arts & Humanities,Not currently searching,4,6,6,5,5.667,5.667,4.571,4.971,5.212,consistent,0,1,0
+syn_0333,TreatmentB,Female,Business,Not currently searching,4,6,7,7,6.667,1.748,4.339,3.031,2.712,moderate,1,1,1
+syn_0334,TreatmentA,Female,Computer Science,Not currently searching,5,7,7,7,7.0,2.323,3.915,5.471,3.745,consistent,1,1,1
+syn_0335,TreatmentA,Male,Social Sciences,Planning to search within the next 6 months,5,5,5,5,5.0,3.16,3.258,2.091,3.787,mixed,1,1,1
+syn_0336,TreatmentB,Male,Business,Actively searching for a job,5,5,3,4,4.0,4.568,3.983,5.894,3.408,mixed,0,1,0
+syn_0337,TreatmentB,Male,Engineering,Not currently searching,5,3,6,5,4.667,4.666,4.728,3.372,5.3,extreme,0,1,0
+syn_0338,Control,Female,Other,Planning to search within the next 6 months,2,6,5,5,5.333,2.593,4.415,3.551,4.372,consistent,1,1,1
+syn_0339,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,6,6,6,6.0,4.295,3.216,5.089,4.261,mixed,0,1,0
+syn_0340,TreatmentA,Male,Social Sciences,Not currently searching,2,5,3,4,4.0,4.605,3.11,5.696,4.058,consistent,0,1,0
+syn_0341,TreatmentB,Male,Other,Planning to search within the next 6 months,5,6,6,6,6.0,4.945,4.237,2.556,4.506,moderate,0,1,0
+syn_0342,TreatmentB,Female,Engineering,Actively searching for a job,5,5,5,7,5.667,3.498,3.774,4.286,4.171,consistent,0,1,0
+syn_0343,TreatmentB,Male,Computer Science,Not currently searching,5,7,5,7,6.333,5.067,2.489,3.876,3.48,moderate,1,1,1
+syn_0344,TreatmentA,Female,Social Sciences,Actively searching for a job,3,6,5,5,5.333,2.81,3.615,4.887,1.567,extreme,0,1,0
+syn_0345,TreatmentB,Male,Business,Not currently searching,2,5,5,6,5.333,4.081,3.65,5.12,5.282,extreme,0,1,0
+syn_0346,Control,Male,Computer Science,Not currently searching,5,7,6,5,6.0,4.49,3.839,4.933,2.686,moderate,1,1,1
+syn_0347,TreatmentA,Female,Engineering,Not currently searching,5,6,5,5,5.333,5.544,3.731,1.665,2.907,moderate,0,1,0
+syn_0348,Control,Female,Social Sciences,Actively searching for a job,4,3,6,5,4.667,3.818,3.654,3.958,4.924,extreme,1,1,1
+syn_0349,TreatmentA,Female,Computer Science,Actively searching for a job,5,6,4,5,5.0,3.029,2.728,3.744,4.109,consistent,0,1,0
+syn_0350,Control,Female,Social Sciences,Not currently searching,5,6,5,5,5.333,4.375,3.407,4.545,2.733,moderate,1,1,1
+syn_0351,Control,Male,Arts & Humanities,Actively searching for a job,3,6,5,4,5.0,2.787,4.341,3.014,2.133,mixed,1,1,1
+syn_0352,Control,Female,Engineering,Actively searching for a job,5,6,7,7,6.667,3.583,6.974,3.897,4.175,consistent,1,1,1
+syn_0353,Control,Male,Business,Actively searching for a job,3,4,3,3,3.333,4.561,2.611,4.394,3.086,moderate,1,1,1
+syn_0354,TreatmentA,Female,Other,Planning to search within the next 6 months,5,7,3,6,5.333,3.7,2.413,3.411,4.68,moderate,0,1,0
+syn_0355,Control,Female,Business,Not currently searching,5,3,3,3,3.0,2.623,3.193,5.346,3.357,extreme,1,1,1
+syn_0356,TreatmentA,Male,Other,Not currently searching,5,7,5,7,6.333,3.326,4.045,3.365,3.41,moderate,0,1,0
+syn_0357,TreatmentA,Female,Business,Actively searching for a job,4,6,4,6,5.333,2.999,2.999,4.276,1.358,moderate,0,1,0
+syn_0358,Control,Female,Other,Planning to search within the next 6 months,5,6,5,6,5.667,5.096,4.506,5.412,4.026,moderate,0,1,0
+syn_0359,TreatmentB,Female,Business,Actively searching for a job,5,4,4,5,4.333,4.248,4.666,4.601,3.94,moderate,1,1,1
+syn_0360,TreatmentB,Male,Other,Not currently searching,5,4,5,5,4.667,5.182,3.439,4.586,1.0,moderate,0,1,0
+syn_0361,Control,Female,Engineering,Actively searching for a job,5,4,6,4,4.667,4.009,3.716,5.528,3.05,extreme,1,1,1
+syn_0362,TreatmentB,Female,Social Sciences,Not currently searching,5,3,3,2,2.667,4.967,4.307,5.263,3.487,moderate,0,1,0
+syn_0363,TreatmentA,Male,Engineering,Not currently searching,5,3,4,5,4.0,4.697,2.533,3.871,1.021,mixed,0,1,0
+syn_0364,TreatmentB,Male,Social Sciences,Planning to search within the next 6 months,4,7,4,4,5.0,5.033,3.36,4.038,3.244,extreme,0,1,0
+syn_0365,TreatmentA,Female,Other,Actively searching for a job,4,7,5,6,6.0,4.78,4.73,3.457,2.906,moderate,0,1,0
+syn_0366,Control,Male,Computer Science,Not currently searching,3,7,6,5,6.0,2.648,3.644,3.461,3.925,mixed,1,1,1
+syn_0367,TreatmentB,Male,Other,Actively searching for a job,3,6,4,3,4.333,3.944,4.739,5.484,6.766,moderate,0,1,0
+syn_0368,TreatmentB,Male,Computer Science,Not currently searching,4,6,5,6,5.667,4.986,3.707,5.462,3.48,moderate,1,1,1
+syn_0369,TreatmentB,Male,Other,Planning to search within the next 6 months,2,5,5,5,5.0,3.99,4.783,5.902,2.669,consistent,0,1,0
+syn_0370,Control,Male,Social Sciences,Not currently searching,3,5,3,5,4.333,5.523,3.201,4.613,3.529,mixed,1,1,1
+syn_0371,TreatmentB,Female,Other,Not currently searching,4,5,5,5,5.0,2.417,3.515,4.548,4.093,mixed,0,1,0
+syn_0372,TreatmentA,Male,Business,Planning to search within the next 6 months,4,2,3,3,2.667,3.841,3.132,3.427,2.145,mixed,1,0,1
+syn_0373,TreatmentB,Male,Social Sciences,Not currently searching,5,4,4,6,4.667,4.83,5.216,4.247,4.817,mixed,1,1,1
+syn_0374,TreatmentB,Male,Computer Science,Actively searching for a job,3,7,5,3,5.0,3.887,2.561,4.263,6.321,moderate,0,1,0
+syn_0375,Control,Male,Other,Actively searching for a job,5,7,6,6,6.333,4.189,4.031,3.108,3.44,moderate,1,1,1
+syn_0376,Control,Female,Other,Not currently searching,5,5,3,4,4.0,3.785,3.746,3.808,2.624,consistent,0,1,0
+syn_0377,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,5,3,3,3.667,2.761,4.46,6.004,5.437,mixed,1,1,1
+syn_0378,TreatmentA,Male,Other,Not currently searching,5,4,5,5,4.667,3.547,3.474,3.768,4.925,moderate,0,0,0
+syn_0379,TreatmentA,Female,Engineering,Actively searching for a job,5,5,6,7,6.0,5.815,3.568,3.482,3.159,consistent,0,1,0
+syn_0380,TreatmentB,Female,Social Sciences,Not currently searching,5,4,6,5,5.0,3.167,3.356,4.835,1.947,mixed,0,1,0
+syn_0381,Control,Refuse to say,Business,Actively searching for a job,4,5,3,5,4.333,5.348,4.353,4.228,4.251,moderate,1,1,1
+syn_0382,TreatmentB,Male,Business,Actively searching for a job,4,5,4,6,5.0,5.259,4.273,4.246,4.205,mixed,0,1,0
+syn_0383,Control,Female,Computer Science,Not currently searching,5,5,5,7,5.667,2.985,4.864,5.68,4.2,extreme,1,1,1
+syn_0384,TreatmentA,Male,Computer Science,Actively searching for a job,5,6,4,4,4.667,2.836,2.826,3.011,5.053,extreme,0,1,0
+syn_0385,TreatmentB,Female,Other,Planning to search within the next 6 months,5,5,3,6,4.667,2.676,2.174,6.19,4.552,consistent,0,1,0
+syn_0386,TreatmentA,Female,Other,Not currently searching,4,5,6,5,5.333,2.869,5.082,2.883,3.639,moderate,0,0,0
+syn_0387,TreatmentB,Female,Computer Science,Actively searching for a job,5,6,4,5,5.0,4.458,3.846,5.505,1.367,consistent,0,1,0
+syn_0388,TreatmentB,Female,Social Sciences,Not currently searching,5,3,4,4,3.667,3.312,4.907,4.902,6.264,mixed,0,1,0
+syn_0389,Control,Female,Social Sciences,Actively searching for a job,5,5,3,4,4.0,2.701,3.105,2.806,3.949,consistent,1,1,1
+syn_0390,Control,Female,Other,Actively searching for a job,3,6,7,7,6.667,2.68,4.274,5.491,3.703,moderate,1,1,1
+syn_0391,TreatmentB,Refuse to say,Other,Not currently searching,4,3,5,3,3.667,3.248,3.905,4.839,3.959,moderate,0,1,0
+syn_0392,Control,Female,Business,Not currently searching,5,5,6,6,5.667,2.954,4.213,4.897,1.019,mixed,1,1,1
+syn_0393,Control,Male,Other,Actively searching for a job,5,4,4,6,4.667,4.416,4.869,5.717,3.589,consistent,1,1,1
+syn_0394,TreatmentA,Male,Engineering,Actively searching for a job,4,5,5,4,4.667,4.958,5.03,2.438,5.777,moderate,0,1,0
+syn_0395,TreatmentB,Male,Computer Science,Actively searching for a job,5,4,5,5,4.667,6.586,4.201,2.679,3.485,moderate,0,1,0
+syn_0396,Control,Female,Other,Not currently searching,3,6,6,5,5.667,4.129,5.23,6.95,4.722,extreme,1,1,1
+syn_0397,Control,Female,Business,Actively searching for a job,3,4,5,4,4.333,2.751,4.167,5.813,1.793,mixed,0,1,0
+syn_0398,Control,Female,Other,Planning to search within the next 6 months,2,3,3,4,3.333,5.049,3.048,3.466,1.021,mixed,1,1,1
+syn_0399,Control,Female,Computer Science,Actively searching for a job,4,5,4,5,4.667,3.96,3.08,3.446,4.424,consistent,1,1,1
+syn_0400,TreatmentA,Female,Business,Actively searching for a job,3,5,5,7,5.667,5.276,2.889,3.298,3.517,extreme,0,1,0
+syn_0401,Control,Male,Arts & Humanities,Actively searching for a job,5,5,5,6,5.333,3.554,4.745,2.253,3.046,mixed,1,1,1
+syn_0402,TreatmentB,Male,Natural Sciences,Planning to search within the next 6 months,5,6,6,6,6.0,3.588,4.389,4.277,4.592,mixed,0,1,0
+syn_0403,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,7,6,6.0,5.503,4.608,4.427,4.809,moderate,0,1,0
+syn_0404,TreatmentB,Female,Other,Actively searching for a job,4,7,5,6,6.0,4.863,3.364,2.626,2.254,moderate,0,1,0
+syn_0405,TreatmentA,Male,Computer Science,Not currently searching,3,3,4,3,3.333,2.038,4.359,3.053,3.006,consistent,1,0,1
+syn_0406,TreatmentB,Male,Computer Science,Actively searching for a job,5,6,6,7,6.333,4.906,3.632,2.534,4.326,moderate,0,1,0
+syn_0407,Control,Female,Engineering,Actively searching for a job,5,7,6,6,6.333,4.803,5.993,4.117,1.0,extreme,1,1,1
+syn_0408,TreatmentB,Female,Engineering,Actively searching for a job,5,6,3,6,5.0,4.759,3.886,3.012,2.465,mixed,0,1,0
+syn_0409,Control,Female,Business,Actively searching for a job,5,5,5,5,5.0,3.294,2.582,4.742,1.712,mixed,1,1,1
+syn_0410,TreatmentA,Male,Computer Science,Actively searching for a job,5,3,1,2,2.0,4.086,2.887,3.873,5.993,moderate,0,1,0
+syn_0411,Control,Female,Arts & Humanities,Actively searching for a job,5,7,6,5,6.0,2.104,3.511,5.055,3.129,consistent,1,1,1
+syn_0412,TreatmentB,Female,Social Sciences,Actively searching for a job,5,6,5,3,4.667,3.923,3.913,4.913,6.78,consistent,0,1,0
+syn_0413,TreatmentA,Female,Business,Actively searching for a job,4,5,5,6,5.333,3.764,5.21,4.06,2.612,mixed,0,1,0
+syn_0414,Control,Male,Business,Actively searching for a job,5,4,3,4,3.667,3.836,4.022,4.779,2.777,moderate,1,1,1
+syn_0415,TreatmentB,Male,Other,Actively searching for a job,5,5,5,6,5.333,3.975,2.357,4.778,3.085,moderate,0,1,0
+syn_0416,TreatmentA,Male,Business,Actively searching for a job,3,7,7,7,7.0,3.57,3.437,2.403,2.863,mixed,0,1,0
+syn_0417,TreatmentA,Female,Computer Science,Actively searching for a job,4,2,5,3,3.333,5.027,3.632,2.542,5.673,consistent,0,1,0
+syn_0418,TreatmentA,Male,Social Sciences,Actively searching for a job,3,3,3,5,3.667,4.193,4.189,2.306,3.748,moderate,1,1,1
+syn_0419,Control,Female,Business,Not currently searching,4,6,4,6,5.333,5.122,3.514,5.818,4.718,extreme,1,1,1
+syn_0420,TreatmentA,Female,Other,Not currently searching,4,7,4,3,4.667,3.744,4.513,4.686,1.764,consistent,1,1,1
+syn_0421,Control,Female,Business,Actively searching for a job,5,7,3,3,4.333,3.258,5.395,5.033,1.432,moderate,1,1,1
+syn_0422,TreatmentA,Male,Other,Not currently searching,4,6,5,5,5.333,4.791,3.488,4.574,3.965,moderate,0,1,0
+syn_0423,Control,Male,Engineering,Not currently searching,4,4,5,4,4.333,5.122,4.086,4.795,4.621,moderate,1,1,1
+syn_0424,Control,Female,Social Sciences,Not currently searching,5,4,6,5,5.0,3.09,3.191,4.405,3.515,moderate,1,1,1
+syn_0425,Control,Female,Other,Actively searching for a job,5,6,5,6,5.667,3.308,3.25,4.861,4.486,moderate,1,1,1
+syn_0426,TreatmentB,Female,Computer Science,Not currently searching,5,4,2,3,3.0,5.571,5.086,3.027,6.691,moderate,1,1,1
+syn_0427,TreatmentA,Female,Engineering,Not currently searching,2,5,5,5,5.0,3.197,3.7,4.269,5.815,consistent,0,1,0
+syn_0428,TreatmentA,Female,Social Sciences,Not currently searching,5,5,6,5,5.333,2.697,4.743,4.824,6.688,moderate,1,1,1
+syn_0429,TreatmentA,Male,Business,Actively searching for a job,3,5,6,7,6.0,2.771,4.85,1.172,4.2,mixed,0,1,0
+syn_0430,TreatmentA,Male,Computer Science,Not currently searching,4,2,4,3,3.0,2.271,2.556,3.607,1.0,mixed,1,1,1
+syn_0431,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,4,5,4.667,3.382,5.346,4.124,6.837,moderate,1,1,1
+syn_0432,TreatmentB,Female,Engineering,Not currently searching,5,4,3,4,3.667,3.364,3.747,5.185,4.213,moderate,0,1,0
+syn_0433,TreatmentB,Male,Business,Actively searching for a job,5,6,5,6,5.667,2.597,5.006,5.364,3.086,mixed,0,1,0
+syn_0434,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,6,6,5,5.667,2.743,4.067,4.69,2.623,mixed,0,1,0
+syn_0435,Control,Male,Computer Science,Actively searching for a job,5,5,6,6,5.667,4.527,3.105,4.742,3.713,moderate,1,1,1
+syn_0436,TreatmentB,Male,Computer Science,Not currently searching,5,4,3,4,3.667,2.974,4.764,5.697,2.333,moderate,0,1,0
+syn_0437,TreatmentA,Male,Computer Science,Actively searching for a job,3,4,1,2,2.333,2.577,5.129,3.278,4.463,mixed,0,1,0
+syn_0438,Control,Female,Computer Science,Not currently searching,5,7,6,6,6.333,3.574,3.663,4.563,4.546,moderate,0,1,0
+syn_0439,Control,Female,Computer Science,Planning to search within the next 6 months,5,2,3,3,2.667,2.244,5.396,5.56,4.98,moderate,1,1,1
+syn_0440,Control,Female,Computer Science,Not currently searching,5,4,5,5,4.667,3.456,4.271,2.702,1.684,consistent,1,1,1
+syn_0441,TreatmentA,Female,Engineering,Not currently searching,3,4,5,3,4.0,3.97,2.315,4.155,2.902,consistent,0,1,0
+syn_0442,TreatmentA,Female,Other,Not currently searching,5,5,5,5,5.0,3.46,5.016,4.194,4.735,moderate,0,1,0
+syn_0443,TreatmentB,Female,Engineering,Not currently searching,5,3,5,5,4.333,2.971,4.284,4.571,5.448,moderate,0,1,0
+syn_0444,TreatmentB,Male,Computer Science,Not currently searching,4,5,2,4,3.667,4.64,2.626,3.592,5.755,mixed,0,1,0
+syn_0445,TreatmentB,Female,Computer Science,Not currently searching,5,3,5,5,4.333,3.812,2.631,3.031,4.061,mixed,0,1,0
+syn_0446,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,4,6,5,6,5.667,3.626,3.312,4.446,3.1,consistent,0,1,0
+syn_0447,Control,Female,Business,Not currently searching,3,4,4,5,4.333,4.483,4.79,5.293,3.633,consistent,1,1,1
+syn_0448,Control,Male,Arts & Humanities,Planning to search within the next 6 months,5,4,3,6,4.333,3.652,2.007,5.157,4.383,moderate,1,1,1
+syn_0449,Control,Female,Computer Science,Not currently searching,4,3,3,3,3.0,4.313,4.106,4.761,1.0,moderate,1,1,1
+syn_0450,TreatmentA,Male,Computer Science,Actively searching for a job,5,6,7,6,6.333,4.872,4.828,3.478,2.968,consistent,0,1,0
+syn_0451,TreatmentB,Female,Engineering,Actively searching for a job,5,2,3,5,3.333,4.063,4.331,4.196,2.637,consistent,1,1,1
+syn_0452,Control,Male,Arts & Humanities,Not currently searching,5,5,6,5,5.333,5.171,5.057,5.379,3.746,mixed,0,1,0
+syn_0453,Control,Refuse to say,Other,Actively searching for a job,4,6,4,4,4.667,3.596,3.613,4.551,3.809,extreme,0,1,0
+syn_0454,TreatmentA,Female,Other,Planning to search within the next 6 months,5,4,5,6,5.0,3.116,3.649,3.23,1.724,mixed,0,1,0
+syn_0455,Control,Refuse to say,Computer Science,Not currently searching,5,7,7,7,7.0,3.888,3.552,5.298,3.718,mixed,1,1,1
+syn_0456,TreatmentA,Female,Computer Science,Actively searching for a job,5,7,7,5,6.333,3.683,3.801,4.733,2.673,moderate,1,1,1
+syn_0457,Control,Female,Other,Not currently searching,5,2,4,3,3.0,2.921,5.566,6.322,4.544,extreme,1,1,1
+syn_0458,TreatmentA,Male,Engineering,Actively searching for a job,4,6,5,7,6.0,4.179,3.44,2.744,5.023,consistent,1,1,1
+syn_0459,TreatmentA,Male,Other,Planning to search within the next 6 months,3,6,5,6,5.667,2.647,4.656,3.565,5.095,extreme,0,1,0
+syn_0460,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,5,6,4,5.0,2.806,4.173,3.084,4.984,consistent,0,1,0
+syn_0461,TreatmentA,Male,Social Sciences,Actively searching for a job,5,5,5,5,5.0,3.165,3.924,3.748,5.138,moderate,0,1,0
+syn_0462,TreatmentB,Male,Other,Planning to search within the next 6 months,5,7,6,6,6.333,3.242,4.683,5.044,5.814,extreme,0,1,0
+syn_0463,Control,Female,Computer Science,Actively searching for a job,3,7,4,6,5.667,3.925,6.576,4.859,2.776,moderate,0,1,0
+syn_0464,TreatmentB,Female,Computer Science,Not currently searching,3,4,4,4,4.0,4.923,3.452,4.03,2.708,consistent,0,1,0
+syn_0465,TreatmentB,Female,Computer Science,Actively searching for a job,3,5,5,3,4.333,4.468,4.487,4.492,3.876,moderate,0,1,0
+syn_0466,Control,Male,Other,Not currently searching,5,1,1,3,1.667,5.876,3.057,5.038,1.657,mixed,0,1,0
+syn_0467,TreatmentB,Male,Social Sciences,Actively searching for a job,5,7,6,5,6.0,3.437,5.48,5.373,2.309,extreme,0,1,0
+syn_0468,Control,Male,Computer Science,Not currently searching,4,4,5,6,5.0,2.804,4.579,3.706,5.949,moderate,0,1,0
+syn_0469,TreatmentB,Refuse to say,Computer Science,Actively searching for a job,4,3,4,4,3.667,4.032,5.425,3.547,5.52,extreme,0,1,0
+syn_0470,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,4,4,6,4,4.667,4.919,1.432,4.648,6.036,extreme,0,1,0
+syn_0471,Control,Male,Social Sciences,Not currently searching,5,5,4,4,4.333,3.411,4.175,4.764,2.725,moderate,1,1,1
+syn_0472,Control,Male,Computer Science,Actively searching for a job,3,5,6,5,5.333,4.498,3.529,4.683,1.296,extreme,1,1,1
+syn_0473,TreatmentB,Male,Social Sciences,Not currently searching,4,3,2,3,2.667,4.225,5.039,5.942,3.249,extreme,0,1,0
+syn_0474,TreatmentA,Female,Computer Science,Actively searching for a job,5,2,2,3,2.333,3.019,4.121,4.088,5.841,mixed,0,1,0
+syn_0475,TreatmentA,Female,Other,Planning to search within the next 6 months,2,4,3,5,4.0,2.006,3.24,4.97,3.588,moderate,0,1,0
+syn_0476,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,4,5,5,6,5.333,4.655,4.977,4.944,1.749,moderate,0,1,0
+syn_0477,TreatmentB,Female,Computer Science,Actively searching for a job,5,5,4,3,4.0,4.724,4.472,5.177,4.597,mixed,0,1,0
+syn_0478,TreatmentA,Female,Other,Actively searching for a job,5,6,6,6,6.0,3.656,3.874,2.419,1.08,mixed,0,1,0
+syn_0479,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,5,5,6,5.333,3.165,4.256,4.736,2.359,consistent,0,1,0
+syn_0480,Control,Male,Engineering,Actively searching for a job,5,5,3,4,4.0,5.094,5.709,3.852,1.848,extreme,0,1,0
+syn_0481,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,5,4,4.667,2.795,2.669,6.201,5.231,moderate,0,1,0
+syn_0482,Control,Female,Computer Science,Actively searching for a job,5,6,3,4,4.333,3.277,4.152,5.497,2.513,moderate,1,1,1
+syn_0483,Control,Male,Computer Science,Planning to search within the next 6 months,5,4,6,5,5.0,2.96,4.902,3.742,3.861,extreme,0,1,0
+syn_0484,TreatmentB,Female,Business,Actively searching for a job,5,5,4,6,5.0,5.2,3.144,3.798,5.127,moderate,0,1,0
+syn_0485,TreatmentA,Male,Other,Not currently searching,5,4,4,5,4.333,2.81,3.729,2.722,3.931,moderate,0,0,0
+syn_0486,TreatmentA,Male,Computer Science,Actively searching for a job,3,7,5,7,6.333,4.79,3.246,4.637,4.355,mixed,0,1,0
+syn_0487,TreatmentA,Male,Arts & Humanities,Actively searching for a job,4,5,5,7,5.667,4.316,3.772,2.021,2.438,moderate,1,1,1
+syn_0488,Control,Female,Engineering,Actively searching for a job,3,5,6,5,5.333,4.484,3.119,4.708,2.95,moderate,0,1,0
+syn_0489,TreatmentA,Male,Business,Planning to search within the next 6 months,5,6,6,5,5.667,2.207,3.014,4.257,3.237,moderate,0,1,0
+syn_0490,Control,Male,Computer Science,Actively searching for a job,5,6,4,7,5.667,4.693,4.636,5.342,5.991,moderate,1,1,1
+syn_0491,Control,Female,Computer Science,Not currently searching,5,5,4,5,4.667,3.66,5.926,4.578,2.678,mixed,0,1,0
+syn_0492,TreatmentB,Female,Engineering,Not currently searching,3,5,5,7,5.667,4.176,3.901,4.177,6.12,mixed,0,1,0
+syn_0493,Control,Female,Computer Science,Planning to search within the next 6 months,5,7,6,6,6.333,4.701,4.049,3.21,3.959,extreme,1,1,1
+syn_0494,Control,Female,Other,Actively searching for a job,4,5,6,5,5.333,5.619,4.297,5.421,2.538,moderate,0,1,0
+syn_0495,TreatmentA,Female,Computer Science,Not currently searching,5,4,4,4,4.0,4.328,2.286,3.986,3.647,mixed,0,1,0
+syn_0496,Control,Male,Computer Science,Not currently searching,5,7,7,7,7.0,4.505,3.709,3.246,3.652,mixed,1,1,1
+syn_0497,TreatmentB,Female,Business,Not currently searching,2,3,4,3,3.333,4.635,2.823,3.442,4.096,extreme,0,1,0
+syn_0498,Control,Male,Business,Actively searching for a job,5,5,6,4,5.0,1.869,4.413,3.509,2.794,mixed,1,1,1
+syn_0499,TreatmentA,Female,Engineering,Actively searching for a job,5,5,4,3,4.0,3.861,3.865,3.207,4.683,moderate,0,1,0
+syn_0500,Control,Female,Business,Actively searching for a job,5,6,5,5,5.333,5.241,3.025,4.988,3.023,moderate,1,1,1
+syn_0501,TreatmentB,Female,Computer Science,Not currently searching,5,5,6,7,6.0,3.345,2.598,3.638,1.0,mixed,0,1,0
+syn_0502,TreatmentB,Female,Computer Science,Actively searching for a job,4,4,3,5,4.0,5.164,4.3,4.158,2.447,moderate,1,1,1
+syn_0503,TreatmentB,Male,Social Sciences,Not currently searching,5,3,5,5,4.333,3.857,4.666,5.047,6.506,extreme,0,1,0
+syn_0504,TreatmentA,Male,Natural Sciences,Not currently searching,4,7,6,5,6.0,4.303,3.76,2.725,3.123,moderate,0,1,0
+syn_0505,TreatmentB,Male,Business,Not currently searching,5,7,7,7,7.0,5.664,4.508,3.057,2.901,moderate,0,1,0
+syn_0506,TreatmentA,Male,Other,Not currently searching,5,5,5,5,5.0,5.038,3.198,3.188,2.5,mixed,0,1,0
+syn_0507,Control,Female,Social Sciences,Actively searching for a job,5,6,4,5,5.0,2.815,4.227,4.194,3.351,consistent,1,1,1
+syn_0508,Control,Male,Business,Not currently searching,3,4,6,4,4.667,3.735,4.668,4.361,3.797,extreme,1,1,1
+syn_0509,Control,Male,Social Sciences,Actively searching for a job,5,3,4,4,3.667,5.367,4.317,4.64,5.438,consistent,1,1,1
+syn_0510,TreatmentB,Female,Computer Science,Actively searching for a job,4,4,4,5,4.333,3.646,5.027,4.57,3.027,extreme,1,1,1
+syn_0511,TreatmentA,Male,Business,Actively searching for a job,3,7,5,5,5.667,4.699,5.016,2.844,6.582,moderate,0,1,0
+syn_0512,TreatmentB,Female,Computer Science,Actively searching for a job,3,2,2,2,2.0,3.152,4.36,3.548,2.784,mixed,0,1,0
+syn_0513,Control,Female,Computer Science,Actively searching for a job,4,7,6,7,6.667,4.658,4.319,4.85,3.303,consistent,1,1,1
+syn_0514,TreatmentA,Female,Other,Planning to search within the next 6 months,5,6,4,6,5.333,3.942,4.459,3.808,1.954,moderate,0,1,0
+syn_0515,Control,Male,Computer Science,Planning to search within the next 6 months,4,5,6,6,5.667,3.962,4.739,3.277,4.479,extreme,1,1,1
+syn_0516,TreatmentA,Male,Computer Science,Not currently searching,4,3,4,6,4.333,4.401,4.947,5.092,2.536,mixed,0,1,0
+syn_0517,Control,Male,Computer Science,Not currently searching,5,6,5,4,5.0,2.468,5.109,3.489,2.907,mixed,0,1,0
+syn_0518,TreatmentB,Male,Other,Actively searching for a job,5,7,5,6,6.0,5.395,3.803,3.559,3.816,mixed,0,1,0
+syn_0519,TreatmentA,Male,Other,Not currently searching,3,6,6,7,6.333,3.459,2.019,3.593,6.215,consistent,1,0,1
+syn_0520,TreatmentB,Refuse to say,Computer Science,Planning to search within the next 6 months,5,5,4,6,5.0,5.629,4.533,3.45,6.808,mixed,1,1,1
+syn_0521,Control,Female,Other,Actively searching for a job,5,6,5,5,5.333,2.873,3.902,4.382,3.318,extreme,1,1,1
+syn_0522,Control,Female,Computer Science,Not currently searching,5,4,5,6,5.0,3.739,4.019,4.224,4.221,mixed,1,1,1
+syn_0523,Control,Male,Social Sciences,Not currently searching,3,5,6,7,6.0,4.398,3.684,3.435,3.445,extreme,1,1,1
+syn_0524,TreatmentA,Female,Arts & Humanities,Actively searching for a job,5,6,6,5,5.667,3.606,3.968,2.778,4.892,moderate,0,1,0
+syn_0525,TreatmentA,Female,Computer Science,Actively searching for a job,4,4,5,6,5.0,2.961,4.317,4.9,3.913,consistent,0,1,0
+syn_0526,TreatmentB,Male,Computer Science,Actively searching for a job,5,5,5,5,5.0,2.256,4.356,5.333,2.79,moderate,0,1,0
+syn_0527,TreatmentB,Male,Computer Science,Actively searching for a job,4,4,3,5,4.0,4.532,4.394,2.385,3.402,moderate,0,1,0
+syn_0528,Control,Male,Engineering,Not currently searching,5,4,6,4,4.667,4.872,3.22,3.942,3.432,mixed,1,1,1
+syn_0529,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,3,4,4,3.667,5.161,3.951,3.31,2.519,extreme,0,1,0
+syn_0530,Control,Male,Other,Not currently searching,3,6,3,4,4.333,4.736,3.81,4.653,5.116,moderate,1,1,1
+syn_0531,TreatmentA,Male,Business,Not currently searching,4,5,3,4,4.0,2.9,3.813,5.309,5.973,mixed,1,1,1
+syn_0532,Control,Female,Arts & Humanities,Not currently searching,3,3,4,4,3.667,3.621,2.326,3.623,2.732,mixed,1,1,1
+syn_0533,TreatmentA,Female,Arts & Humanities,Planning to search within the next 6 months,5,5,2,3,3.333,3.737,4.269,4.242,4.158,mixed,0,1,0
+syn_0534,Control,Male,Business,Actively searching for a job,4,7,7,7,7.0,3.406,4.426,2.859,4.139,consistent,0,1,0
+syn_0535,TreatmentB,Female,Computer Science,Not currently searching,4,5,3,4,4.0,4.285,1.94,5.738,4.901,moderate,1,1,1
+syn_0536,Control,Male,Other,Actively searching for a job,3,3,2,2,2.333,4.111,3.965,3.458,4.531,mixed,1,1,1
+syn_0537,TreatmentB,Male,Business,Not currently searching,5,3,3,7,4.333,4.163,3.16,5.24,5.405,consistent,0,1,0
+syn_0538,Control,Male,Social Sciences,Actively searching for a job,5,5,5,6,5.333,5.203,3.658,5.903,2.605,moderate,1,1,1
+syn_0539,TreatmentB,Male,Business,Planning to search within the next 6 months,5,4,5,5,4.667,5.633,3.148,4.571,3.317,mixed,0,1,0
+syn_0540,Control,Female,Business,Not currently searching,5,4,4,3,3.667,2.599,3.671,3.399,2.753,moderate,1,1,1
+syn_0541,TreatmentA,Female,Computer Science,Actively searching for a job,5,7,7,7,7.0,3.809,2.939,4.522,4.94,consistent,0,1,0
+syn_0542,Control,Female,Engineering,Planning to search within the next 6 months,4,5,5,7,5.667,3.936,4.191,4.792,3.087,extreme,1,1,1
+syn_0543,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,6,6,5.667,4.687,5.791,3.375,4.942,moderate,0,1,0
+syn_0544,TreatmentB,Male,Business,Actively searching for a job,3,3,3,5,3.667,3.097,5.016,4.149,6.09,mixed,0,1,0
+syn_0545,TreatmentA,Male,Computer Science,Not currently searching,5,5,5,5,5.0,3.279,2.651,2.807,3.04,mixed,1,1,1
+syn_0546,TreatmentA,Male,Computer Science,Actively searching for a job,4,6,4,6,5.333,3.983,4.222,3.773,1.521,moderate,1,1,1
+syn_0547,Control,Male,Social Sciences,Planning to search within the next 6 months,4,4,6,4,4.667,2.493,4.31,4.826,1.537,moderate,0,1,0
+syn_0548,Control,Female,Computer Science,Planning to search within the next 6 months,4,5,3,4,4.0,2.981,3.988,5.748,4.163,moderate,1,1,1
+syn_0549,TreatmentB,Female,Engineering,Planning to search within the next 6 months,3,4,3,5,4.0,3.915,5.048,4.159,6.349,moderate,0,1,0
+syn_0550,TreatmentA,Male,Engineering,Planning to search within the next 6 months,3,6,5,7,6.0,4.769,3.184,4.019,4.79,consistent,0,1,0
+syn_0551,Control,Female,Business,Planning to search within the next 6 months,5,3,3,4,3.333,5.088,5.723,5.732,4.997,moderate,1,1,1
+syn_0552,TreatmentB,Male,Engineering,Actively searching for a job,4,6,6,6,6.0,4.148,6.014,4.12,1.0,moderate,0,1,0
+syn_0553,TreatmentA,Female,Arts & Humanities,Not currently searching,5,4,4,6,4.667,1.132,3.425,3.96,2.434,moderate,0,1,0
+syn_0554,Control,Refuse to say,Engineering,Actively searching for a job,5,4,3,3,3.333,3.158,4.958,6.07,4.864,moderate,1,1,1
+syn_0555,TreatmentA,Female,Business,Actively searching for a job,5,4,3,3,3.333,3.191,4.729,3.038,6.227,moderate,0,1,0
+syn_0556,Control,Male,Business,Actively searching for a job,5,2,5,3,3.333,3.951,5.035,4.312,3.352,mixed,1,1,1
+syn_0557,TreatmentB,Male,Social Sciences,Planning to search within the next 6 months,3,3,3,4,3.333,2.789,4.663,4.147,3.915,moderate,0,1,0
+syn_0558,Control,Male,Computer Science,Actively searching for a job,3,6,7,5,6.0,5.229,2.526,4.151,4.358,moderate,0,1,0
+syn_0559,TreatmentB,Female,Computer Science,Actively searching for a job,5,5,7,7,6.333,2.667,4.816,4.354,5.165,mixed,0,1,0
+syn_0560,Control,Female,Computer Science,Not currently searching,4,5,5,4,4.667,5.165,4.17,4.232,3.723,extreme,1,1,1
+syn_0561,Control,Female,Other,Planning to search within the next 6 months,3,6,6,7,6.333,1.851,4.367,4.451,3.679,moderate,1,1,1
+syn_0562,Control,Male,Business,Actively searching for a job,5,4,5,5,4.667,3.962,4.539,4.877,4.795,moderate,1,1,1
+syn_0563,Control,Male,Engineering,Not currently searching,5,6,5,5,5.333,3.577,6.268,3.397,4.099,moderate,1,1,1
+syn_0564,TreatmentB,Male,Computer Science,Not currently searching,4,6,4,7,5.667,4.953,4.344,3.829,5.24,consistent,0,1,0
+syn_0565,TreatmentA,Female,Other,Actively searching for a job,5,7,7,7,7.0,4.592,4.353,3.657,2.992,moderate,0,1,0
+syn_0566,TreatmentB,Male,Other,Planning to search within the next 6 months,3,6,6,5,5.667,4.392,3.988,5.151,6.038,mixed,0,1,0
+syn_0567,Control,Female,Computer Science,Planning to search within the next 6 months,5,4,3,7,4.667,3.993,4.066,5.108,2.129,extreme,1,1,1
+syn_0568,TreatmentB,Female,Computer Science,Actively searching for a job,4,4,3,6,4.333,6.183,3.846,4.896,4.774,mixed,1,1,1
+syn_0569,TreatmentA,Male,Computer Science,Actively searching for a job,5,4,3,3,3.333,4.471,4.324,5.909,6.077,moderate,0,1,0
+syn_0570,TreatmentA,Male,Social Sciences,Actively searching for a job,5,2,3,3,2.667,3.516,3.197,4.894,2.972,moderate,0,1,0
+syn_0571,TreatmentA,Female,Social Sciences,Actively searching for a job,5,4,3,4,3.667,4.909,5.413,3.263,3.984,moderate,1,1,1
+syn_0572,TreatmentA,Male,Computer Science,Not currently searching,2,6,6,5,5.667,6.562,4.481,3.626,1.496,moderate,0,1,0
+syn_0573,Control,Male,Social Sciences,Planning to search within the next 6 months,5,7,6,7,6.667,2.592,3.204,5.517,3.769,moderate,1,1,1
+syn_0574,Control,Male,Social Sciences,Actively searching for a job,5,6,7,7,6.667,4.527,3.949,3.784,1.0,moderate,1,1,1
+syn_0575,TreatmentB,Female,Computer Science,Actively searching for a job,4,5,5,5,5.0,3.245,4.243,4.035,5.083,moderate,1,1,1
+syn_0576,TreatmentA,Female,Business,Not currently searching,5,5,6,6,5.667,4.54,4.177,3.739,2.152,moderate,0,0,0
+syn_0577,TreatmentA,Male,Other,Not currently searching,5,4,5,6,5.0,3.08,2.811,3.392,3.411,moderate,0,1,0
+syn_0578,TreatmentA,Female,Arts & Humanities,Actively searching for a job,5,4,4,2,3.333,4.39,6.109,4.853,2.452,moderate,0,1,0
+syn_0579,TreatmentA,Female,Business,Not currently searching,4,6,4,5,5.0,3.647,3.608,4.123,1.0,moderate,0,1,0
+syn_0580,TreatmentB,Male,Engineering,Actively searching for a job,4,4,6,5,5.0,4.256,3.916,3.863,3.205,extreme,1,1,1
+syn_0581,Control,Male,Social Sciences,Actively searching for a job,4,6,6,7,6.333,4.415,3.214,3.565,2.727,moderate,1,1,1
+syn_0582,TreatmentB,Male,Other,Actively searching for a job,5,6,6,5,5.667,6.396,3.495,4.936,3.702,mixed,0,1,0
+syn_0583,Control,Male,Engineering,Not currently searching,4,5,6,3,4.667,4.56,4.558,3.769,3.202,mixed,1,1,1
+syn_0584,TreatmentA,Male,Business,Actively searching for a job,3,7,6,6,6.333,5.092,3.723,4.581,5.084,mixed,1,1,1
+syn_0585,TreatmentB,Female,Computer Science,Actively searching for a job,5,4,5,4,4.333,2.998,4.749,2.595,2.834,mixed,0,1,0
+syn_0586,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,3,4,4,4,4.0,4.328,4.25,5.518,3.809,extreme,0,1,0
+syn_0587,TreatmentB,Male,Engineering,Actively searching for a job,5,7,6,6,6.333,5.96,5.488,5.181,4.641,consistent,0,1,0
+syn_0588,TreatmentB,Male,Computer Science,Not currently searching,3,3,4,3,3.333,4.882,2.664,3.38,2.085,moderate,0,1,0
+syn_0589,TreatmentA,Female,Other,Actively searching for a job,4,5,4,3,4.0,4.496,2.545,4.943,3.924,moderate,1,1,1
+syn_0590,Control,Female,Arts & Humanities,Not currently searching,4,6,6,7,6.333,4.633,4.756,4.857,4.822,mixed,1,1,1
+syn_0591,Control,Male,Other,Actively searching for a job,3,3,4,4,3.667,5.042,4.205,4.338,3.783,extreme,1,1,1
+syn_0592,TreatmentB,Male,Business,Actively searching for a job,5,7,5,7,6.333,5.107,4.083,5.443,3.332,mixed,0,1,0
+syn_0593,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,6,6,5.667,4.42,1.528,5.012,5.758,moderate,0,1,0
+syn_0594,TreatmentB,Male,Computer Science,Actively searching for a job,5,3,2,5,3.333,4.529,2.38,5.435,4.979,moderate,0,1,0
+syn_0595,TreatmentB,Female,Computer Science,Not currently searching,5,5,7,6,6.0,5.129,4.491,5.096,1.0,mixed,0,1,0
+syn_0596,TreatmentB,Female,Business,Actively searching for a job,5,5,4,5,4.667,5.36,4.719,4.513,4.532,moderate,0,1,0
+syn_0597,Control,Male,Arts & Humanities,Not currently searching,3,6,5,6,5.667,3.889,4.684,5.014,2.777,moderate,1,1,1
+syn_0598,Control,Male,Other,Actively searching for a job,5,5,4,5,4.667,4.577,4.94,5.563,4.115,consistent,1,1,1
+syn_0599,TreatmentB,Male,Computer Science,Not currently searching,5,5,4,5,4.667,4.605,4.113,5.83,3.297,moderate,1,1,1
+syn_0600,TreatmentA,Female,Engineering,Planning to search within the next 6 months,5,3,4,6,4.333,3.282,3.399,3.667,3.431,mixed,0,1,0
+syn_0601,TreatmentB,Male,Other,Actively searching for a job,5,4,5,5,4.667,4.766,3.931,4.706,5.785,moderate,0,1,0
+syn_0602,TreatmentA,Male,Computer Science,Not currently searching,5,5,4,5,4.667,1.762,2.938,4.498,2.772,mixed,0,1,0
+syn_0603,Control,Female,Computer Science,Not currently searching,5,7,7,6,6.667,2.949,4.305,5.496,4.344,moderate,0,1,0
+syn_0604,TreatmentB,Male,Arts & Humanities,Not currently searching,4,4,5,7,5.333,4.644,2.466,4.113,4.672,mixed,0,1,0
+syn_0605,TreatmentB,Female,Engineering,Planning to search within the next 6 months,2,4,3,3,3.333,4.839,4.745,4.841,3.195,moderate,0,1,0
+syn_0606,TreatmentA,Male,Computer Science,Actively searching for a job,5,7,6,7,6.667,4.204,4.487,4.869,3.588,consistent,0,1,0
+syn_0607,Control,Male,Computer Science,Not currently searching,5,6,5,4,5.0,3.882,5.999,4.491,3.698,mixed,1,1,1
+syn_0608,Control,Male,Engineering,Actively searching for a job,5,5,4,6,5.0,3.03,5.156,4.531,3.208,moderate,1,1,1
+syn_0609,TreatmentA,Male,Computer Science,Actively searching for a job,5,7,5,6,6.0,4.196,5.349,1.706,5.025,extreme,1,1,1
+syn_0610,TreatmentA,Male,Business,Planning to search within the next 6 months,5,6,7,7,6.667,1.38,3.274,3.998,3.171,moderate,1,1,1
+syn_0611,TreatmentB,Female,Business,Actively searching for a job,5,7,6,7,6.667,4.14,4.211,3.281,1.0,consistent,0,1,0
+syn_0612,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,4,3,2,5,3.333,1.146,4.401,4.83,4.033,mixed,1,1,1
+syn_0613,TreatmentA,Male,Business,Actively searching for a job,5,4,3,5,4.0,3.777,3.83,5.321,3.748,moderate,0,1,0
+syn_0614,TreatmentB,Male,Other,Planning to search within the next 6 months,3,6,5,5,5.333,2.929,5.522,2.56,4.102,consistent,0,1,0
+syn_0615,TreatmentA,Male,Business,Actively searching for a job,2,3,4,5,4.0,4.525,4.281,4.246,2.202,consistent,0,1,0
+syn_0616,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,3,6,5,7,6.0,3.709,5.159,5.85,4.122,extreme,1,1,1
+syn_0617,TreatmentA,Female,Engineering,Planning to search within the next 6 months,5,4,5,5,4.667,2.44,4.256,3.947,3.883,extreme,1,1,1
+syn_0618,Control,Male,Computer Science,Not currently searching,5,4,4,5,4.333,3.505,4.148,3.811,4.52,extreme,0,1,0
+syn_0619,TreatmentA,Female,Other,Not currently searching,5,5,4,6,5.0,3.68,2.645,3.716,3.597,moderate,0,0,0
+syn_0620,Control,Male,Computer Science,Planning to search within the next 6 months,2,5,7,6,6.0,4.393,4.53,3.722,2.513,moderate,1,1,1
+syn_0621,Control,Female,Other,Not currently searching,5,5,2,4,3.667,5.188,4.811,5.779,5.044,moderate,1,1,1
+syn_0622,TreatmentA,Male,Business,Actively searching for a job,5,3,4,4,3.667,2.232,4.116,3.749,1.715,extreme,1,1,1
+syn_0623,TreatmentA,Male,Computer Science,Actively searching for a job,3,6,6,5,5.667,3.74,2.467,3.931,2.515,consistent,0,1,0
+syn_0624,TreatmentB,Male,Business,Actively searching for a job,5,5,2,6,4.333,4.213,4.908,5.176,5.083,mixed,0,1,0
+syn_0625,TreatmentA,Female,Other,Actively searching for a job,3,6,5,7,6.0,4.498,4.788,3.252,7.0,consistent,0,1,0
+syn_0626,Control,Male,Other,Not currently searching,3,7,4,5,5.333,4.622,3.435,4.951,4.21,consistent,1,1,1
+syn_0627,TreatmentB,Female,Computer Science,Actively searching for a job,4,6,6,4,5.333,4.135,4.237,6.072,5.687,moderate,0,1,0
+syn_0628,Control,Female,Computer Science,Not currently searching,3,7,5,5,5.667,5.468,4.912,5.338,2.657,moderate,1,1,1
+syn_0629,Control,Male,Engineering,Actively searching for a job,4,3,2,5,3.333,4.414,3.817,3.51,4.403,mixed,1,1,1
+syn_0630,Control,Male,Social Sciences,Planning to search within the next 6 months,5,6,4,5,5.0,3.489,4.489,5.73,3.586,mixed,1,1,1
+syn_0631,Control,Male,Social Sciences,Planning to search within the next 6 months,3,4,3,5,4.0,4.097,4.297,4.679,4.388,mixed,0,1,0
+syn_0632,Control,Female,Business,Not currently searching,5,6,6,7,6.333,3.624,4.116,4.006,5.152,extreme,0,1,0
+syn_0633,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,6,6,5,5.667,2.069,5.184,3.818,5.31,consistent,1,1,1
+syn_0634,TreatmentB,Male,Other,Planning to search within the next 6 months,4,6,5,4,5.0,2.931,5.766,4.78,3.56,mixed,0,1,0
+syn_0635,TreatmentA,Female,Other,Actively searching for a job,5,3,2,6,3.667,1.472,3.058,3.64,2.627,consistent,0,1,0
+syn_0636,Control,Female,Engineering,Planning to search within the next 6 months,5,3,2,4,3.0,4.643,3.733,6.238,2.041,moderate,0,1,0
+syn_0637,TreatmentA,Male,Computer Science,Actively searching for a job,3,4,3,5,4.0,2.938,3.694,3.737,3.959,mixed,0,1,0
+syn_0638,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,3,4,3,5,4.0,1.159,2.21,3.938,4.33,moderate,0,1,0
+syn_0639,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,4,4,6,4.667,4.936,4.005,5.999,2.947,mixed,0,1,0
+syn_0640,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,7,5,7,6.333,6.28,2.381,2.267,1.595,moderate,0,1,0
+syn_0641,TreatmentA,Male,Computer Science,Not currently searching,3,4,4,3,3.667,4.911,3.386,1.951,4.334,consistent,0,1,0
+syn_0642,TreatmentB,Male,Computer Science,Actively searching for a job,5,5,5,6,5.333,3.581,4.69,3.583,4.264,mixed,1,1,1
+syn_0643,TreatmentB,Female,Other,Actively searching for a job,5,5,4,5,4.667,2.576,3.741,4.66,4.852,mixed,0,1,0
+syn_0644,Control,Male,Other,Actively searching for a job,3,4,5,3,4.0,3.843,4.878,3.252,2.421,extreme,1,1,1
+syn_0645,TreatmentA,Male,Social Sciences,Actively searching for a job,2,5,5,6,5.333,4.08,3.763,3.892,1.757,moderate,0,1,0
+syn_0646,Control,Female,Social Sciences,Planning to search within the next 6 months,2,5,6,5,5.333,4.034,2.796,4.413,1.212,moderate,1,1,1
+syn_0647,Control,Female,Engineering,Not currently searching,3,3,3,4,3.333,3.779,4.515,3.931,3.282,moderate,1,1,1
+syn_0648,TreatmentB,Female,Computer Science,Actively searching for a job,3,6,6,4,5.333,3.935,3.387,3.611,2.543,moderate,0,1,0
+syn_0649,TreatmentA,Female,Computer Science,Actively searching for a job,5,5,5,6,5.333,4.107,3.028,2.96,4.432,moderate,1,1,1
+syn_0650,TreatmentA,Male,Other,Actively searching for a job,2,6,6,5,5.667,3.843,4.672,3.484,4.657,moderate,0,1,0
+syn_0651,TreatmentA,Female,Computer Science,Actively searching for a job,5,6,6,6,6.0,3.538,5.802,4.084,3.524,moderate,1,0,1
+syn_0652,TreatmentA,Male,Computer Science,Not currently searching,2,6,4,4,4.667,5.74,2.284,2.966,3.819,moderate,0,1,0
+syn_0653,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,5,5,4,6,5.0,2.365,4.031,2.998,1.962,mixed,0,1,0
+syn_0654,TreatmentA,Female,Social Sciences,Actively searching for a job,5,5,5,5,5.0,3.063,4.485,4.753,5.299,moderate,1,1,1
+syn_0655,Control,Male,Computer Science,Planning to search within the next 6 months,5,6,6,6,6.0,2.559,4.057,4.729,2.152,moderate,1,1,1
+syn_0656,TreatmentA,Female,Computer Science,Actively searching for a job,4,5,5,5,5.0,4.107,2.75,4.371,3.689,moderate,1,1,1
+syn_0657,TreatmentB,Male,Social Sciences,Actively searching for a job,5,5,5,6,5.333,3.512,4.389,4.694,5.304,extreme,0,1,0
+syn_0658,Control,Male,Social Sciences,Planning to search within the next 6 months,5,6,5,7,6.0,4.221,4.039,4.672,3.737,extreme,1,1,1
+syn_0659,TreatmentA,Female,Engineering,Actively searching for a job,2,5,5,5,5.0,3.84,3.7,4.08,2.976,moderate,0,1,0
+syn_0660,TreatmentB,Female,Arts & Humanities,Not currently searching,5,5,6,6,5.667,3.546,3.901,3.967,3.826,moderate,0,1,0
+syn_0661,Control,Female,Business,Not currently searching,3,5,6,6,5.667,4.621,5.304,5.013,2.699,moderate,1,1,1
+syn_0662,TreatmentB,Male,Arts & Humanities,Planning to search within the next 6 months,3,4,5,5,4.667,3.772,5.623,5.294,1.209,mixed,0,1,0
+syn_0663,TreatmentB,Male,Social Sciences,Actively searching for a job,4,4,3,4,3.667,5.044,4.84,5.378,4.094,moderate,0,1,0
+syn_0664,TreatmentB,Male,Computer Science,Actively searching for a job,5,5,4,5,4.667,4.017,5.483,4.603,3.143,consistent,0,1,0
+syn_0665,TreatmentB,Female,Other,Actively searching for a job,5,7,7,6,6.667,3.323,3.394,2.999,5.526,moderate,0,1,0
+syn_0666,TreatmentA,Female,Engineering,Not currently searching,5,6,3,4,4.333,2.478,4.63,4.446,1.388,consistent,1,1,1
+syn_0667,TreatmentA,Male,Computer Science,Actively searching for a job,5,4,6,5,5.0,1.888,3.571,3.789,3.783,extreme,0,1,0
+syn_0668,TreatmentB,Female,Other,Actively searching for a job,5,5,5,6,5.333,4.479,3.881,4.785,4.569,consistent,0,1,0
+syn_0669,TreatmentA,Male,Computer Science,Not currently searching,5,2,4,5,3.667,3.637,3.122,4.061,2.255,extreme,0,1,0
+syn_0670,TreatmentB,Male,Computer Science,Not currently searching,5,6,7,6,6.333,3.033,4.454,3.604,3.133,moderate,0,1,0
+syn_0671,Control,Male,Other,Actively searching for a job,4,5,6,7,6.0,4.189,4.047,4.499,2.908,extreme,0,1,0
+syn_0672,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,4,5,6,5.0,4.139,3.903,3.931,4.468,mixed,1,1,1
+syn_0673,Control,Male,Computer Science,Actively searching for a job,5,5,6,4,5.0,6.591,5.292,3.334,4.302,moderate,1,1,1
+syn_0674,TreatmentA,Female,Business,Actively searching for a job,5,7,7,7,7.0,3.756,4.233,3.259,3.353,moderate,0,1,0
+syn_0675,TreatmentB,Female,Business,Actively searching for a job,5,4,5,7,5.333,5.449,4.628,4.075,4.118,mixed,0,1,0
+syn_0676,TreatmentA,Male,Other,Actively searching for a job,5,6,7,5,6.0,4.33,4.167,4.263,3.165,moderate,0,1,0
+syn_0677,Control,Male,Computer Science,Planning to search within the next 6 months,3,3,3,5,3.667,5.064,3.952,2.576,5.158,moderate,1,1,1
+syn_0678,TreatmentB,Female,Other,Actively searching for a job,5,4,2,2,2.667,3.957,4.276,4.294,4.802,mixed,0,1,0
+syn_0679,Control,Female,Engineering,Actively searching for a job,4,6,3,5,4.667,4.531,3.021,4.128,4.058,consistent,1,1,1
+syn_0680,TreatmentB,Male,Computer Science,Not currently searching,5,7,7,6,6.667,5.984,2.978,3.846,5.361,mixed,0,1,0
+syn_0681,TreatmentB,Male,Engineering,Actively searching for a job,5,7,5,5,5.667,6.144,3.791,3.932,4.584,extreme,0,1,0
+syn_0682,TreatmentB,Male,Computer Science,Not currently searching,5,5,6,5,5.333,2.827,5.084,5.675,1.733,mixed,0,1,0
+syn_0683,Control,Male,Engineering,Actively searching for a job,3,6,5,3,4.667,4.435,4.906,3.687,4.868,mixed,1,1,1
+syn_0684,TreatmentA,Male,Other,Planning to search within the next 6 months,5,6,7,7,6.667,2.249,4.279,4.305,2.658,moderate,0,0,0
+syn_0685,TreatmentA,Male,Computer Science,Not currently searching,5,4,5,5,4.667,4.433,3.985,4.535,6.036,moderate,1,1,1
+syn_0686,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,5,7,5.667,6.48,3.443,3.597,3.368,moderate,0,1,0
+syn_0687,TreatmentA,Female,Computer Science,Not currently searching,5,5,6,3,4.667,2.712,3.573,3.871,2.536,consistent,0,1,0
+syn_0688,Control,Female,Other,Actively searching for a job,4,4,4,6,4.667,4.283,4.363,4.093,3.285,mixed,1,1,1
+syn_0689,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,4,3,4,3.667,3.728,4.441,5.655,5.576,extreme,0,1,0
+syn_0690,Control,Male,Business,Actively searching for a job,3,7,6,4,5.667,6.155,1.716,2.981,2.642,mixed,1,1,1
+syn_0691,TreatmentB,Female,Other,Actively searching for a job,5,6,5,3,4.667,4.821,4.146,4.826,2.623,moderate,0,1,0
+syn_0692,TreatmentA,Male,Business,Actively searching for a job,5,7,7,7,7.0,2.363,5.058,4.566,3.691,consistent,1,1,1
+syn_0693,TreatmentB,Female,Computer Science,Not currently searching,3,4,6,7,5.667,2.584,4.307,4.013,4.619,extreme,0,1,0
+syn_0694,TreatmentB,Male,Other,Actively searching for a job,2,4,5,5,4.667,5.085,2.733,5.148,2.406,moderate,0,1,0
+syn_0695,TreatmentB,Female,Other,Not currently searching,5,7,7,6,6.667,6.092,4.295,6.486,3.102,mixed,0,1,0
+syn_0696,Control,Female,Social Sciences,Actively searching for a job,5,6,5,6,5.667,6.025,3.831,2.37,5.094,moderate,1,1,1
+syn_0697,TreatmentB,Female,Business,Actively searching for a job,5,3,3,6,4.0,3.223,4.056,4.329,2.33,moderate,0,1,0
+syn_0698,TreatmentA,Female,Business,Planning to search within the next 6 months,5,6,5,7,6.0,3.335,2.985,3.044,3.434,moderate,0,1,0
+syn_0699,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,6,5,7,6.0,3.42,3.741,3.114,2.588,mixed,0,0,0
+syn_0700,TreatmentB,Male,Arts & Humanities,Not currently searching,4,5,6,3,4.667,5.263,3.671,4.283,4.779,mixed,0,1,0
+syn_0701,Control,Male,Business,Not currently searching,4,5,7,5,5.667,3.729,3.662,3.319,5.179,moderate,0,1,0
+syn_0702,TreatmentB,Female,Computer Science,Not currently searching,4,4,4,4,4.0,5.179,1.677,3.621,2.105,consistent,0,1,0
+syn_0703,TreatmentA,Male,Computer Science,Actively searching for a job,4,4,5,3,4.0,3.839,4.708,5.317,3.532,mixed,1,0,1
+syn_0704,TreatmentA,Male,Other,Not currently searching,4,4,3,2,3.0,4.795,4.702,4.436,3.351,mixed,0,0,0
+syn_0705,TreatmentA,Female,Other,Actively searching for a job,5,3,6,5,4.667,3.889,3.666,3.686,2.221,consistent,0,1,0
+syn_0706,TreatmentA,Male,Engineering,Not currently searching,5,5,4,3,4.0,4.069,3.661,5.898,4.444,moderate,0,0,0
+syn_0707,TreatmentB,Female,Engineering,Actively searching for a job,4,2,1,3,2.0,4.655,2.803,4.869,4.068,moderate,0,1,0
+syn_0708,Control,Female,Computer Science,Actively searching for a job,5,6,5,6,5.667,3.129,3.675,5.387,2.352,moderate,1,1,1
+syn_0709,TreatmentB,Female,Natural Sciences,Actively searching for a job,5,6,5,6,5.667,5.425,6.434,2.153,6.304,moderate,0,1,0
+syn_0710,TreatmentB,Male,Computer Science,Not currently searching,4,3,4,3,3.333,5.719,4.046,4.999,4.376,consistent,0,1,0
+syn_0711,TreatmentB,Refuse to say,Social Sciences,Planning to search within the next 6 months,3,4,5,6,5.0,3.275,3.426,4.117,3.136,moderate,0,1,0
+syn_0712,TreatmentB,Male,Other,Planning to search within the next 6 months,5,5,3,4,4.0,3.091,5.426,4.528,4.906,mixed,0,1,0
+syn_0713,Control,Female,Computer Science,Actively searching for a job,5,4,4,3,3.667,4.941,4.033,4.837,2.668,consistent,1,1,1
+syn_0714,Control,Female,Business,Not currently searching,5,5,5,7,5.667,3.561,3.223,5.421,2.265,moderate,1,1,1
+syn_0715,Control,Male,Business,Actively searching for a job,5,5,3,2,3.333,2.506,5.687,3.222,5.631,moderate,1,1,1
+syn_0716,Control,Male,Computer Science,Planning to search within the next 6 months,5,5,5,5,5.0,5.321,3.731,5.058,2.537,moderate,1,1,1
+syn_0717,TreatmentB,Female,Computer Science,Not currently searching,5,6,6,6,6.0,5.306,3.153,4.705,3.757,moderate,0,1,0
+syn_0718,TreatmentB,Male,Other,Actively searching for a job,3,4,4,4,4.0,3.208,5.304,3.943,5.748,moderate,0,1,0
+syn_0719,TreatmentA,Male,Other,Actively searching for a job,5,5,7,5,5.667,3.177,4.948,4.369,3.306,mixed,1,1,1
+syn_0720,Control,Male,Natural Sciences,Actively searching for a job,5,4,5,5,4.667,5.834,5.509,3.494,3.349,moderate,0,1,0
+syn_0721,TreatmentA,Male,Arts & Humanities,Actively searching for a job,5,7,7,7,7.0,1.971,4.69,3.467,3.915,extreme,0,1,0
+syn_0722,Control,Male,Computer Science,Actively searching for a job,3,7,7,6,6.667,3.029,4.365,4.346,2.655,moderate,0,1,0
+syn_0723,Control,Female,Other,Not currently searching,5,7,5,5,5.667,4.767,4.188,6.703,3.385,extreme,1,1,1
+syn_0724,TreatmentA,Male,Business,Planning to search within the next 6 months,4,6,5,6,5.667,5.539,4.493,3.155,2.74,mixed,0,1,0
+syn_0725,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,5,3,4,7,4.667,4.524,2.875,3.541,5.599,mixed,0,0,0
+syn_0726,TreatmentB,Male,Computer Science,Not currently searching,5,4,4,6,4.667,5.629,3.272,3.388,4.427,extreme,0,1,0
+syn_0727,Control,Male,Business,Not currently searching,2,4,6,5,5.0,5.397,4.659,4.318,3.912,moderate,1,1,1
+syn_0728,Control,Male,Business,Actively searching for a job,4,5,4,5,4.667,2.639,3.329,5.374,2.951,extreme,1,1,1
+syn_0729,TreatmentB,Male,Other,Actively searching for a job,3,6,4,4,4.667,5.683,4.652,3.293,5.78,extreme,0,1,0
+syn_0730,TreatmentB,Male,Business,Actively searching for a job,4,2,3,3,2.667,4.693,4.318,3.522,3.272,consistent,0,1,0
+syn_0731,TreatmentB,Male,Computer Science,Actively searching for a job,4,7,6,7,6.667,3.378,4.825,5.272,4.965,mixed,0,1,0
+syn_0732,TreatmentB,Male,Computer Science,Not currently searching,5,4,5,5,4.667,5.74,4.275,4.671,3.206,mixed,0,1,0
+syn_0733,TreatmentB,Female,Other,Actively searching for a job,3,4,3,3,3.333,4.345,4.962,4.906,5.349,moderate,0,1,0
+syn_0734,Control,Male,Engineering,Not currently searching,5,6,5,6,5.667,3.783,4.67,3.178,3.841,extreme,1,1,1
+syn_0735,TreatmentA,Male,Business,Planning to search within the next 6 months,5,6,5,5,5.333,2.714,5.066,3.612,5.264,moderate,0,1,0
+syn_0736,Control,Male,Computer Science,Not currently searching,3,6,4,4,4.667,5.151,4.384,4.186,3.342,moderate,0,1,0
+syn_0737,Control,Female,Arts & Humanities,Not currently searching,4,6,4,5,5.0,5.452,5.18,3.421,5.035,mixed,1,1,1
+syn_0738,TreatmentB,Male,Engineering,Actively searching for a job,3,6,5,6,5.667,3.62,2.866,5.182,2.884,mixed,0,1,0
+syn_0739,TreatmentB,Female,Other,Actively searching for a job,4,4,3,2,3.0,2.617,2.068,4.666,2.914,moderate,0,1,0
+syn_0740,Control,Female,Engineering,Not currently searching,3,6,5,6,5.667,2.809,2.807,6.469,2.116,moderate,0,1,0
+syn_0741,TreatmentB,Male,Computer Science,Actively searching for a job,5,5,5,4,4.667,3.282,4.321,3.914,3.59,mixed,0,1,0
+syn_0742,TreatmentB,Female,Social Sciences,Planning to search within the next 6 months,3,7,7,6,6.667,2.837,4.515,3.389,4.58,mixed,0,1,0
+syn_0743,TreatmentA,Male,Computer Science,Actively searching for a job,5,2,4,3,3.0,3.352,4.652,4.719,5.007,mixed,0,0,0
+syn_0744,TreatmentA,Male,Social Sciences,Planning to search within the next 6 months,5,5,4,6,5.0,2.965,4.736,4.935,3.77,moderate,0,1,0
+syn_0745,Control,Male,Other,Actively searching for a job,4,7,5,5,5.667,4.551,5.194,3.362,3.202,moderate,1,1,1
+syn_0746,TreatmentA,Male,Other,Planning to search within the next 6 months,3,2,4,5,3.667,4.168,2.657,4.729,3.62,extreme,1,1,1
+syn_0747,Control,Female,Other,Actively searching for a job,4,5,4,6,5.0,4.13,4.722,3.771,2.979,extreme,0,1,0
+syn_0748,TreatmentA,Female,Other,Not currently searching,2,5,4,6,5.0,4.525,4.728,4.109,3.33,extreme,0,1,0
+syn_0749,TreatmentB,Female,Computer Science,Actively searching for a job,5,4,5,5,4.667,3.635,4.049,4.837,1.75,moderate,0,1,0
+syn_0750,TreatmentA,Male,Business,Actively searching for a job,5,6,4,5,5.0,3.309,4.813,3.222,3.649,mixed,1,1,1
+syn_0751,TreatmentB,Female,Computer Science,Actively searching for a job,5,3,4,4,3.667,3.356,3.719,4.172,1.018,mixed,0,1,0
+syn_0752,Control,Male,Engineering,Planning to search within the next 6 months,5,6,2,4,4.0,3.669,5.63,4.959,2.315,extreme,1,1,1
+syn_0753,Control,Female,Other,Actively searching for a job,5,2,3,2,2.333,5.378,5.467,5.528,3.441,mixed,1,1,1
+syn_0754,TreatmentB,Female,Social Sciences,Planning to search within the next 6 months,4,4,4,5,4.333,6.477,4.216,3.913,2.729,extreme,0,1,0
+syn_0755,TreatmentB,Male,Other,Actively searching for a job,5,2,2,3,2.333,4.046,4.401,3.812,7.0,moderate,1,1,1
+syn_0756,TreatmentA,Female,Business,Planning to search within the next 6 months,3,3,2,4,3.0,4.242,2.802,4.386,1.0,consistent,1,1,1
+syn_0757,TreatmentB,Female,Business,Actively searching for a job,5,5,3,6,4.667,3.933,4.57,4.072,4.53,extreme,0,1,0
+syn_0758,TreatmentB,Male,Other,Not currently searching,4,6,5,6,5.667,4.167,3.179,4.476,1.474,mixed,0,1,0
+syn_0759,Control,Male,Other,Actively searching for a job,5,4,4,5,4.333,5.959,4.399,3.911,3.95,consistent,1,1,1
+syn_0760,Control,Male,Computer Science,Not currently searching,5,5,4,5,4.667,3.739,4.288,4.816,2.352,moderate,0,1,0
+syn_0761,TreatmentB,Male,Other,Actively searching for a job,5,7,7,7,7.0,4.636,4.425,2.947,4.226,moderate,0,1,0
+syn_0762,TreatmentB,Female,Engineering,Actively searching for a job,5,4,5,4,4.333,3.674,3.002,4.297,4.647,mixed,0,1,0
+syn_0763,Control,Female,Business,Not currently searching,5,6,7,7,6.667,3.808,3.565,3.514,2.745,consistent,1,1,1
+syn_0764,Control,Female,Other,Actively searching for a job,5,6,5,4,5.0,5.116,4.532,6.437,1.831,extreme,1,1,1
+syn_0765,Control,Male,Computer Science,Planning to search within the next 6 months,5,4,5,4,4.333,3.516,5.091,3.867,3.638,moderate,1,1,1
+syn_0766,TreatmentB,Male,Computer Science,Not currently searching,5,6,6,5,5.667,5.059,2.577,4.456,3.672,extreme,0,1,0
+syn_0767,Control,Female,Computer Science,Actively searching for a job,4,4,5,6,5.0,2.424,5.073,4.894,2.166,mixed,1,1,1
+syn_0768,TreatmentB,Female,Engineering,Not currently searching,4,7,4,5,5.333,2.579,2.039,5.099,3.613,moderate,0,1,0
+syn_0769,Control,Male,Engineering,Actively searching for a job,5,5,5,6,5.333,3.792,4.82,4.691,3.52,mixed,1,1,1
+syn_0770,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,4,7,7,7,7.0,4.331,4.02,2.718,2.085,moderate,0,1,0
+syn_0771,TreatmentA,Male,Computer Science,Not currently searching,3,6,5,3,4.667,5.728,5.015,2.696,3.372,moderate,0,1,0
+syn_0772,TreatmentA,Female,Computer Science,Not currently searching,5,7,4,3,4.667,4.556,3.978,5.296,1.899,extreme,0,1,0
+syn_0773,TreatmentA,Male,Social Sciences,Actively searching for a job,4,4,3,4,3.667,2.973,3.747,3.471,3.972,moderate,0,1,0
+syn_0774,Control,Male,Computer Science,Planning to search within the next 6 months,2,7,5,4,5.333,5.301,3.874,3.34,4.154,extreme,1,1,1
+syn_0775,Control,Female,Business,Actively searching for a job,3,4,4,4,4.0,3.382,2.421,4.764,4.226,mixed,1,1,1
+syn_0776,TreatmentB,Male,Engineering,Not currently searching,4,5,3,5,4.333,4.107,5.74,3.839,2.518,mixed,0,1,0
+syn_0777,TreatmentA,Male,Other,Actively searching for a job,3,5,5,6,5.333,4.499,3.733,3.935,2.733,mixed,1,1,1
+syn_0778,TreatmentA,Male,Engineering,Planning to search within the next 6 months,5,5,5,5,5.0,4.182,3.737,4.826,3.584,moderate,1,1,1
+syn_0779,Control,Female,Computer Science,Actively searching for a job,5,7,6,6,6.333,4.184,4.354,4.798,3.471,moderate,1,1,1
+syn_0780,Control,Female,Computer Science,Planning to search within the next 6 months,4,6,5,5,5.333,3.997,4.898,3.828,2.387,mixed,1,1,1
+syn_0781,TreatmentB,Female,Business,Planning to search within the next 6 months,5,7,7,5,6.333,3.45,2.91,5.48,2.775,consistent,0,1,0
+syn_0782,TreatmentB,Refuse to say,Business,Planning to search within the next 6 months,4,6,7,7,6.667,2.834,2.937,3.39,3.303,mixed,1,1,1
+syn_0783,TreatmentA,Female,Other,Planning to search within the next 6 months,3,6,5,7,6.0,3.215,2.301,1.646,1.359,moderate,0,1,0
+syn_0784,Control,Female,Computer Science,Actively searching for a job,5,4,4,4,4.0,5.811,4.483,5.356,5.244,mixed,1,1,1
+syn_0785,Control,Male,Other,Planning to search within the next 6 months,3,3,2,3,2.667,3.468,4.54,3.482,3.213,consistent,1,1,1
+syn_0786,TreatmentB,Male,Arts & Humanities,Actively searching for a job,5,6,6,6,6.0,5.017,4.567,4.444,2.236,mixed,0,1,0
+syn_0787,TreatmentB,Male,Other,Not currently searching,2,5,4,5,4.667,5.345,4.085,4.729,3.663,consistent,0,1,0
+syn_0788,TreatmentB,Female,Computer Science,Not currently searching,5,6,7,7,6.667,3.798,4.272,4.746,2.45,mixed,1,1,1
+syn_0789,Control,Male,Other,Actively searching for a job,4,7,6,6,6.333,3.325,4.242,4.306,3.902,moderate,1,1,1
+syn_0790,Control,Male,Natural Sciences,Not currently searching,4,3,3,4,3.333,3.911,6.096,5.018,2.816,moderate,1,1,1
+syn_0791,TreatmentB,Female,Computer Science,Actively searching for a job,5,5,4,6,5.0,5.437,4.141,3.995,4.943,mixed,0,1,0
+syn_0792,Control,Male,Business,Actively searching for a job,3,5,5,7,5.667,3.201,4.726,3.654,5.077,moderate,1,1,1
+syn_0793,TreatmentB,Female,Computer Science,Not currently searching,5,2,4,4,3.333,3.354,4.012,4.876,4.156,mixed,0,1,0
+syn_0794,TreatmentB,Male,Business,Not currently searching,4,6,5,5,5.333,5.396,4.276,4.848,3.69,mixed,0,1,0
+syn_0795,TreatmentA,Female,Computer Science,Not currently searching,3,3,5,6,4.667,4.998,4.238,5.921,1.0,mixed,0,1,0
+syn_0796,TreatmentA,Female,Social Sciences,Not currently searching,5,4,3,5,4.0,4.079,2.958,3.007,7.0,moderate,0,1,0
+syn_0797,Control,Female,Other,Not currently searching,4,7,5,7,6.333,3.438,5.868,3.949,2.457,extreme,0,1,0
+syn_0798,Control,Male,Computer Science,Actively searching for a job,4,5,4,3,4.0,3.306,4.734,2.684,1.958,mixed,1,1,1
+syn_0799,TreatmentB,Female,Social Sciences,Planning to search within the next 6 months,5,4,3,5,4.0,4.818,5.186,4.421,5.048,extreme,0,1,0
+syn_0800,Control,Female,Computer Science,Not currently searching,5,4,5,5,4.667,3.827,5.062,6.103,3.064,moderate,1,1,1
+syn_0801,TreatmentB,Male,Arts & Humanities,Not currently searching,5,5,4,5,4.667,5.893,5.165,4.603,4.573,moderate,0,1,0
+syn_0802,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,5,5,5.0,6.194,3.184,4.438,4.366,extreme,0,1,0
+syn_0803,TreatmentA,Female,Computer Science,Actively searching for a job,4,6,6,6,6.0,4.304,3.975,2.983,3.017,moderate,0,1,0
+syn_0804,TreatmentA,Female,Other,Not currently searching,5,6,5,6,5.667,5.044,3.137,4.102,3.901,moderate,1,1,1
+syn_0805,Control,Male,Computer Science,Planning to search within the next 6 months,3,5,3,4,4.0,4.371,4.238,3.167,4.262,moderate,1,1,1
+syn_0806,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,5,4,4,4.333,2.745,4.113,4.332,2.775,extreme,1,1,1
+syn_0807,TreatmentB,Male,Engineering,Actively searching for a job,4,5,5,4,4.667,4.348,5.093,3.918,3.297,mixed,0,1,0
+syn_0808,TreatmentA,Male,Engineering,Planning to search within the next 6 months,4,7,6,6,6.333,3.102,3.697,1.837,5.581,consistent,0,1,0
+syn_0809,TreatmentA,Male,Business,Actively searching for a job,5,3,4,5,4.0,2.376,4.665,4.14,5.863,moderate,0,1,0
+syn_0810,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,7,5,5,5.667,5.639,5.492,4.748,5.22,mixed,0,1,0
+syn_0811,TreatmentA,Female,Business,Actively searching for a job,4,3,3,3,3.0,4.333,5.139,3.7,4.312,mixed,0,1,0
+syn_0812,Control,Female,Engineering,Actively searching for a job,5,3,2,4,3.0,2.576,3.765,3.486,1.848,moderate,1,1,1
+syn_0813,TreatmentB,Female,Business,Not currently searching,4,5,4,5,4.667,4.772,5.356,4.683,4.399,mixed,0,1,0
+syn_0814,TreatmentB,Male,Social Sciences,Actively searching for a job,5,6,6,7,6.333,4.099,3.353,4.392,1.85,extreme,0,1,0
+syn_0815,TreatmentB,Male,Other,Actively searching for a job,5,6,6,6,6.0,4.588,2.161,3.145,2.612,mixed,1,1,1
+syn_0816,Control,Male,Computer Science,Planning to search within the next 6 months,4,5,5,5,5.0,5.315,3.168,5.627,2.422,extreme,1,1,1
+syn_0817,TreatmentA,Female,Business,Planning to search within the next 6 months,4,5,5,5,5.0,4.089,3.673,2.232,3.096,mixed,1,1,1
+syn_0818,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,4,5,4.667,4.967,4.564,6.038,4.381,mixed,1,1,1
+syn_0819,Control,Female,Engineering,Not currently searching,5,3,4,2,3.0,3.686,4.528,3.922,5.415,consistent,1,1,1
+syn_0820,Control,Female,Business,Not currently searching,3,6,7,5,6.0,3.342,5.853,4.637,4.619,mixed,1,1,1
+syn_0821,TreatmentA,Male,Business,Actively searching for a job,5,6,4,6,5.333,3.007,3.315,1.939,4.535,mixed,1,1,1
+syn_0822,Control,Female,Computer Science,Actively searching for a job,5,6,4,6,5.333,3.455,7.0,4.893,4.268,mixed,1,1,1
+syn_0823,TreatmentB,Female,Other,Planning to search within the next 6 months,5,5,3,4,4.0,3.233,3.279,4.102,3.397,moderate,0,1,0
+syn_0824,TreatmentA,Male,Other,Actively searching for a job,5,2,2,3,2.333,3.771,5.043,5.853,4.212,moderate,1,1,1
+syn_0825,TreatmentB,Male,Natural Sciences,Actively searching for a job,4,5,5,6,5.333,3.973,4.561,3.31,3.258,consistent,0,1,0
+syn_0826,TreatmentA,Female,Business,Not currently searching,3,5,3,7,5.0,3.396,3.549,3.306,5.374,moderate,1,1,1
+syn_0827,TreatmentB,Female,Other,Planning to search within the next 6 months,5,3,4,5,4.0,3.581,4.456,3.8,4.494,mixed,0,1,0
+syn_0828,TreatmentB,Male,Other,Actively searching for a job,5,3,5,4,4.0,4.903,4.098,3.623,5.235,consistent,0,1,0
+syn_0829,TreatmentB,Male,Business,Not currently searching,5,3,4,5,4.0,3.01,2.266,6.602,5.496,moderate,0,1,0
+syn_0830,TreatmentA,Female,Computer Science,Actively searching for a job,5,6,6,4,5.333,2.89,1.788,3.143,4.994,extreme,0,1,0
+syn_0831,Control,Male,Other,Not currently searching,3,5,5,4,4.667,4.771,4.783,3.816,2.098,mixed,1,1,1
+syn_0832,Control,Female,Computer Science,Actively searching for a job,5,7,3,5,5.0,3.208,4.108,5.466,3.055,moderate,0,1,0
+syn_0833,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,4,5,7,5.333,5.537,3.745,2.967,5.597,moderate,1,1,1
+syn_0834,TreatmentB,Male,Other,Not currently searching,5,5,5,6,5.333,2.814,3.407,3.15,4.944,consistent,0,1,0
+syn_0835,TreatmentA,Male,Other,Not currently searching,5,2,1,5,2.667,3.87,4.446,4.541,4.183,moderate,0,1,0
+syn_0836,Control,Male,Engineering,Actively searching for a job,3,4,3,4,3.667,4.145,4.353,4.276,4.146,moderate,1,1,1
+syn_0837,Control,Female,Computer Science,Actively searching for a job,3,4,6,6,5.333,4.295,2.954,4.141,3.023,moderate,1,1,1
+syn_0838,TreatmentB,Female,Other,Not currently searching,4,5,3,6,4.667,5.083,4.176,4.331,2.848,extreme,0,1,0
+syn_0839,TreatmentA,Male,Computer Science,Not currently searching,5,6,7,6,6.333,3.725,4.441,3.102,3.907,mixed,0,1,0
+syn_0840,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,4,5,2,3.667,4.232,4.901,3.316,1.788,moderate,0,1,0
+syn_0841,Control,Male,Natural Sciences,Planning to search within the next 6 months,5,6,6,5,5.667,3.903,4.375,5.519,5.029,mixed,1,1,1
+syn_0842,TreatmentB,Male,Engineering,Planning to search within the next 6 months,5,4,3,3,3.333,4.655,3.055,4.814,5.501,moderate,0,1,0
+syn_0843,TreatmentB,Female,Engineering,Not currently searching,5,6,6,7,6.333,6.242,5.593,3.038,1.598,mixed,0,1,0
+syn_0844,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,3,5,7,6,6.0,2.963,3.837,4.708,4.803,moderate,1,1,1
+syn_0845,TreatmentA,Female,Engineering,Planning to search within the next 6 months,3,2,4,2,2.667,2.551,3.094,3.231,4.92,consistent,0,0,0
+syn_0846,TreatmentB,Male,Arts & Humanities,Planning to search within the next 6 months,4,1,3,3,2.333,5.208,4.731,2.616,4.007,mixed,0,1,0
+syn_0847,TreatmentA,Female,Computer Science,Actively searching for a job,2,4,5,5,4.667,4.377,4.223,4.545,1.335,moderate,1,1,1
+syn_0848,Control,Male,Computer Science,Actively searching for a job,5,4,3,5,4.0,4.738,3.125,3.986,2.769,consistent,1,1,1
+syn_0849,Control,Male,Other,Not currently searching,4,5,4,4,4.333,4.86,2.955,3.202,3.567,mixed,1,1,1
+syn_0850,Control,Male,Engineering,Planning to search within the next 6 months,4,3,5,5,4.333,5.629,4.721,4.614,3.19,consistent,0,1,0
+syn_0851,Control,Refuse to say,Business,Not currently searching,5,4,3,4,3.667,4.017,3.228,4.299,3.282,moderate,1,1,1
+syn_0852,Control,Male,Social Sciences,Planning to search within the next 6 months,5,7,7,7,7.0,5.075,4.149,4.766,5.897,moderate,1,1,1
+syn_0853,TreatmentB,Male,Engineering,Not currently searching,5,5,3,5,4.333,5.564,4.327,4.953,4.232,mixed,0,1,0
+syn_0854,Control,Male,Computer Science,Planning to search within the next 6 months,3,5,4,5,4.667,4.092,4.824,3.493,3.642,mixed,0,1,0
+syn_0855,TreatmentB,Female,Computer Science,Actively searching for a job,5,6,5,5,5.333,3.999,5.416,4.808,4.616,extreme,0,1,0
+syn_0856,TreatmentA,Male,Engineering,Planning to search within the next 6 months,3,7,6,7,6.667,5.329,3.839,2.132,2.371,consistent,0,1,0
+syn_0857,TreatmentA,Female,Other,Planning to search within the next 6 months,3,4,3,4,3.667,4.906,4.586,3.243,2.787,mixed,0,1,0
+syn_0858,TreatmentA,Male,Computer Science,Actively searching for a job,3,5,4,3,4.0,2.866,3.481,3.197,3.164,extreme,1,1,1
+syn_0859,TreatmentB,Female,Social Sciences,Not currently searching,5,7,6,7,6.667,5.312,4.771,2.397,4.93,mixed,1,1,1
+syn_0860,Control,Male,Business,Actively searching for a job,4,7,6,5,6.0,4.031,4.391,3.855,2.934,mixed,1,1,1
+syn_0861,TreatmentB,Male,Business,Actively searching for a job,4,6,7,7,6.667,5.752,3.695,4.492,4.248,moderate,0,1,0
+syn_0862,Control,Male,Other,Planning to search within the next 6 months,4,5,4,6,5.0,3.758,5.311,3.831,4.361,moderate,1,1,1
+syn_0863,Control,Male,Engineering,Actively searching for a job,5,7,5,7,6.333,3.427,5.997,3.797,3.745,mixed,1,1,1
+syn_0864,TreatmentB,Male,Other,Actively searching for a job,3,3,5,6,4.667,4.366,3.543,2.95,5.985,moderate,0,1,0
+syn_0865,TreatmentB,Female,Engineering,Planning to search within the next 6 months,5,2,3,3,2.667,5.142,4.547,4.743,2.416,moderate,0,1,0
+syn_0866,TreatmentA,Male,Other,Actively searching for a job,5,2,4,4,3.333,2.252,3.334,3.6,4.727,moderate,0,1,0
+syn_0867,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,3,6,5,7,6.0,5.635,4.459,4.456,3.806,moderate,1,1,1
+syn_0868,TreatmentA,Male,Engineering,Actively searching for a job,3,4,3,3,3.333,4.271,4.13,3.661,3.519,extreme,0,1,0
+syn_0869,TreatmentA,Female,Engineering,Not currently searching,3,4,4,4,4.0,2.398,2.998,4.699,4.575,moderate,0,1,0
+syn_0870,TreatmentB,Male,Other,Actively searching for a job,3,4,3,3,3.333,4.519,5.925,4.485,4.389,moderate,0,1,0
+syn_0871,TreatmentA,Female,Computer Science,Actively searching for a job,4,6,5,6,5.667,3.573,1.735,4.0,3.529,mixed,0,1,0
+syn_0872,Control,Male,Other,Not currently searching,3,7,7,7,7.0,3.395,3.068,4.32,3.198,moderate,1,1,1
+syn_0873,Control,Male,Computer Science,Actively searching for a job,4,7,7,7,7.0,4.726,4.546,4.817,1.811,moderate,1,1,1
+syn_0874,TreatmentB,Female,Computer Science,Actively searching for a job,5,6,5,3,4.667,5.296,3.765,4.658,4.524,mixed,0,1,0
+syn_0875,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,4,7,6,5,6.0,2.631,3.717,4.205,4.388,extreme,1,1,1
+syn_0876,TreatmentB,Female,Social Sciences,Actively searching for a job,5,7,6,7,6.667,6.256,4.368,4.613,5.667,mixed,0,1,0
+syn_0877,Control,Male,Computer Science,Actively searching for a job,5,5,7,5,5.667,3.223,6.122,3.53,1.735,mixed,1,1,1
+syn_0878,Control,Female,Natural Sciences,Not currently searching,5,1,2,3,2.0,6.581,5.265,5.329,6.26,consistent,1,1,1
+syn_0879,TreatmentB,Male,Social Sciences,Not currently searching,4,5,6,5,5.333,4.261,6.173,4.777,3.813,moderate,0,1,0
+syn_0880,Control,Male,Computer Science,Actively searching for a job,3,2,5,5,4.0,3.11,4.131,4.918,4.305,extreme,1,1,1
+syn_0881,TreatmentA,Male,Computer Science,Not currently searching,4,5,4,6,5.0,4.365,3.776,4.277,4.201,consistent,1,1,1
+syn_0882,Control,Female,Other,Actively searching for a job,4,3,4,5,4.0,3.809,4.51,3.944,3.966,moderate,0,1,0
+syn_0883,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,5,6,2,5,4.333,4.66,3.483,2.777,3.158,consistent,0,1,0
+syn_0884,TreatmentA,Female,Natural Sciences,Actively searching for a job,2,6,5,6,5.667,3.189,4.941,3.736,3.062,consistent,0,1,0
+syn_0885,TreatmentA,Female,Other,Not currently searching,4,5,6,7,6.0,2.419,2.271,3.902,4.389,extreme,0,1,0
+syn_0886,TreatmentB,Male,Computer Science,Not currently searching,4,4,4,4,4.0,3.706,5.054,4.055,5.175,consistent,0,1,0
+syn_0887,TreatmentB,Female,Business,Not currently searching,3,4,3,2,3.0,3.627,4.141,4.954,5.335,moderate,1,1,1
+syn_0888,TreatmentA,Male,Business,Not currently searching,5,6,6,6,6.0,3.801,5.036,4.771,1.0,moderate,1,1,1
+syn_0889,Control,Male,Computer Science,Not currently searching,5,6,7,7,6.667,3.44,6.029,3.771,2.41,mixed,1,1,1
+syn_0890,Control,Female,Computer Science,Actively searching for a job,2,2,4,4,3.333,3.591,4.749,4.805,4.21,extreme,0,1,0
+syn_0891,TreatmentB,Male,Computer Science,Actively searching for a job,5,5,5,5,5.0,3.372,4.105,3.709,2.836,extreme,0,1,0
+syn_0892,TreatmentA,Male,Computer Science,Actively searching for a job,5,4,4,5,4.333,3.393,3.829,2.461,3.897,moderate,0,1,0
+syn_0893,Control,Male,Business,Actively searching for a job,2,3,4,3,3.333,3.208,5.143,3.935,2.163,extreme,0,1,0
+syn_0894,TreatmentA,Female,Other,Not currently searching,3,5,5,6,5.333,3.833,2.611,4.011,3.518,consistent,0,1,0
+syn_0895,TreatmentA,Male,Computer Science,Actively searching for a job,4,6,2,3,3.667,5.716,3.782,2.942,3.414,moderate,1,1,1
+syn_0896,TreatmentB,Female,Computer Science,Actively searching for a job,4,1,3,4,2.667,5.781,5.321,3.29,2.271,mixed,0,1,0
+syn_0897,Control,Male,Other,Not currently searching,5,6,6,5,5.667,4.359,5.097,5.266,2.411,mixed,0,1,0
+syn_0898,TreatmentB,Female,Arts & Humanities,Actively searching for a job,5,6,5,6,5.667,3.7,5.033,4.832,3.372,moderate,1,1,1
+syn_0899,TreatmentB,Male,Computer Science,Not currently searching,5,6,7,6,6.333,4.857,3.862,4.485,3.164,moderate,0,1,0
+syn_0900,Control,Female,Computer Science,Not currently searching,5,5,5,6,5.333,4.02,4.443,4.085,2.165,moderate,1,1,1
+syn_0901,TreatmentA,Female,Engineering,Actively searching for a job,4,5,4,3,4.0,4.41,3.64,3.343,4.637,mixed,0,1,0
+syn_0902,TreatmentB,Female,Business,Actively searching for a job,5,5,4,5,4.667,2.777,3.317,4.196,2.782,mixed,0,1,0
+syn_0903,Control,Female,Natural Sciences,Planning to search within the next 6 months,5,7,7,7,7.0,4.132,4.534,2.629,1.908,moderate,1,1,1
+syn_0904,Control,Male,Social Sciences,Actively searching for a job,5,6,4,5,5.0,6.231,4.568,2.726,3.303,moderate,1,1,1
+syn_0905,Control,Male,Business,Actively searching for a job,4,3,3,3,3.0,2.807,2.216,5.03,4.426,moderate,1,1,1
+syn_0906,Control,Male,Social Sciences,Planning to search within the next 6 months,4,7,7,5,6.333,4.121,4.367,1.734,3.946,mixed,1,1,1
+syn_0907,TreatmentB,Male,Other,Actively searching for a job,4,7,4,4,5.0,4.633,5.365,3.998,2.175,mixed,1,1,1
+syn_0908,Control,Male,Engineering,Not currently searching,4,6,6,7,6.333,2.65,4.429,2.701,1.244,extreme,1,1,1
+syn_0909,Control,Male,Engineering,Actively searching for a job,5,5,6,7,6.0,4.362,2.228,4.488,3.063,consistent,1,1,1
+syn_0910,TreatmentB,Female,Other,Not currently searching,2,6,5,6,5.667,3.331,3.042,4.027,1.0,mixed,0,1,0
+syn_0911,TreatmentA,Male,Natural Sciences,Not currently searching,2,5,5,5,5.0,4.232,2.681,3.053,2.951,mixed,0,1,0
+syn_0912,Control,Female,Engineering,Not currently searching,5,5,4,6,5.0,4.041,3.245,5.014,3.545,moderate,1,1,1
+syn_0913,TreatmentA,Female,Other,Actively searching for a job,5,4,5,5,4.667,2.429,3.049,2.762,3.626,moderate,1,1,1
+syn_0914,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,4,5,3,4,4.0,1.833,3.34,3.498,1.932,moderate,0,1,0
+syn_0915,TreatmentA,Female,Social Sciences,Actively searching for a job,4,7,7,7,7.0,4.722,3.585,4.484,4.516,consistent,0,1,0
+syn_0916,TreatmentA,Male,Social Sciences,Not currently searching,4,5,4,4,4.333,1.706,2.765,3.477,3.671,moderate,0,1,0
+syn_0917,TreatmentB,Male,Other,Planning to search within the next 6 months,5,4,5,5,4.667,5.093,4.01,3.734,6.01,mixed,0,1,0
+syn_0918,TreatmentA,Female,Engineering,Actively searching for a job,5,7,5,6,6.0,3.829,3.494,4.902,2.503,moderate,0,1,0
+syn_0919,TreatmentB,Male,Social Sciences,Not currently searching,3,4,3,3,3.333,3.546,4.15,5.456,2.127,mixed,0,1,0
+syn_0920,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,7,5,7,6.333,3.021,2.869,3.833,6.562,moderate,0,1,0
+syn_0921,Control,Male,Computer Science,Not currently searching,2,4,6,7,5.667,4.053,4.956,5.144,3.888,mixed,1,1,1
+syn_0922,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,5,6,5.333,4.881,3.556,4.602,5.519,mixed,1,1,1
+syn_0923,TreatmentB,Male,Other,Planning to search within the next 6 months,5,7,7,6,6.667,4.268,2.754,4.575,3.895,mixed,0,1,0
+syn_0924,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,4,4,5,4.333,4.793,2.92,5.002,6.217,moderate,0,1,0
+syn_0925,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,4,5,4,4,4.333,4.354,5.343,4.006,4.171,moderate,0,1,0
+syn_0926,TreatmentB,Male,Engineering,Planning to search within the next 6 months,4,6,5,4,5.0,4.646,5.515,4.914,4.079,moderate,1,1,1
+syn_0927,TreatmentB,Male,Engineering,Planning to search within the next 6 months,5,3,3,3,3.0,3.746,3.955,2.646,2.381,mixed,0,1,0
+syn_0928,Control,Female,Computer Science,Not currently searching,5,4,4,4,4.0,2.669,4.419,3.393,1.0,mixed,0,1,0
+syn_0929,TreatmentA,Female,Computer Science,Actively searching for a job,5,7,6,6,6.333,3.843,3.609,3.632,3.452,moderate,0,1,0
+syn_0930,TreatmentA,Female,Computer Science,Actively searching for a job,2,2,5,5,4.0,4.354,3.62,2.863,3.859,moderate,1,1,1
+syn_0931,Control,Female,Social Sciences,Not currently searching,5,7,5,7,6.333,4.903,4.694,4.587,3.542,mixed,0,1,0
+syn_0932,TreatmentA,Male,Computer Science,Actively searching for a job,5,3,5,3,3.667,2.879,4.794,4.284,6.169,moderate,0,1,0
+syn_0933,TreatmentA,Female,Social Sciences,Planning to search within the next 6 months,5,4,4,5,4.333,3.79,4.364,2.932,4.975,extreme,0,0,0
+syn_0934,TreatmentA,Female,Social Sciences,Actively searching for a job,4,5,6,7,6.0,3.613,4.742,4.089,4.619,mixed,0,1,0
+syn_0935,TreatmentB,Male,Other,Planning to search within the next 6 months,2,6,4,6,5.333,4.094,3.397,4.078,3.167,mixed,1,1,1
+syn_0936,TreatmentA,Female,Social Sciences,Planning to search within the next 6 months,4,4,4,4,4.0,2.134,3.299,3.24,2.47,moderate,1,1,1
+syn_0937,Control,Male,Other,Actively searching for a job,4,5,4,6,5.0,3.604,6.036,6.194,4.024,mixed,1,1,1
+syn_0938,Control,Female,Computer Science,Actively searching for a job,5,6,6,6,6.0,3.253,3.385,3.625,4.015,moderate,0,1,0
+syn_0939,TreatmentB,Male,Business,Actively searching for a job,2,5,3,6,4.667,5.747,3.879,5.176,4.966,mixed,0,1,0
+syn_0940,Control,Male,Computer Science,Actively searching for a job,5,7,6,7,6.667,4.638,6.194,4.198,4.045,moderate,1,1,1
+syn_0941,TreatmentA,Male,Engineering,Not currently searching,4,7,5,7,6.333,5.27,2.736,2.982,6.599,moderate,0,1,0
+syn_0942,TreatmentB,Male,Other,Not currently searching,4,3,4,4,3.667,4.688,3.536,3.858,5.057,mixed,0,1,0
+syn_0943,TreatmentB,Male,Business,Not currently searching,5,3,5,7,5.0,4.967,4.539,4.009,5.035,extreme,0,1,0
+syn_0944,TreatmentB,Male,Other,Actively searching for a job,5,7,5,5,5.667,3.05,3.791,5.645,3.197,moderate,1,1,1
+syn_0945,TreatmentA,Male,Computer Science,Actively searching for a job,2,4,6,5,5.0,1.283,4.472,3.941,4.988,moderate,0,1,0
+syn_0946,Control,Male,Engineering,Actively searching for a job,5,4,4,3,3.667,5.207,4.351,4.912,4.055,extreme,1,1,1
+syn_0947,Control,Male,Other,Not currently searching,5,7,5,6,6.0,4.207,5.14,3.991,3.514,mixed,1,1,1
+syn_0948,Control,Female,Other,Not currently searching,5,4,5,7,5.333,3.928,5.413,4.392,4.939,consistent,1,1,1
+syn_0949,Control,Female,Social Sciences,Actively searching for a job,4,5,5,6,5.333,4.108,3.9,4.384,3.035,moderate,1,1,1
+syn_0950,TreatmentA,Female,Business,Not currently searching,5,6,4,7,5.667,2.809,4.846,5.214,1.783,consistent,0,1,0
+syn_0951,TreatmentB,Female,Computer Science,Not currently searching,5,4,5,5,4.667,3.212,3.502,4.637,3.294,moderate,0,1,0
+syn_0952,Control,Male,Business,Actively searching for a job,4,3,5,3,3.667,5.438,6.26,4.64,4.152,moderate,1,1,1
+syn_0953,TreatmentA,Male,Engineering,Planning to search within the next 6 months,4,6,6,5,5.667,4.266,4.361,4.281,4.348,moderate,0,1,0
+syn_0954,Control,Female,Other,Planning to search within the next 6 months,5,4,4,3,3.667,2.026,3.745,4.581,4.554,mixed,1,1,1
+syn_0955,TreatmentA,Male,Computer Science,Not currently searching,3,5,6,6,5.667,3.604,3.636,1.667,1.798,moderate,0,1,0
+syn_0956,TreatmentB,Female,Social Sciences,Actively searching for a job,5,4,5,5,4.667,2.917,3.348,5.645,2.587,moderate,1,1,1
+syn_0957,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,4,4,3,3,3.333,3.928,5.481,2.905,4.569,mixed,0,1,0
+syn_0958,TreatmentB,Male,Computer Science,Actively searching for a job,3,5,5,5,5.0,4.48,4.073,4.326,2.015,moderate,0,1,0
+syn_0959,TreatmentB,Male,Computer Science,Actively searching for a job,2,7,6,7,6.667,4.778,4.013,3.146,3.952,moderate,1,1,1
+syn_0960,TreatmentB,Male,Computer Science,Actively searching for a job,5,4,5,3,4.0,3.83,4.638,5.15,1.177,consistent,0,1,0
+syn_0961,TreatmentA,Female,Computer Science,Planning to search within the next 6 months,5,5,6,6,5.667,4.737,4.712,3.175,4.052,mixed,0,1,0
+syn_0962,TreatmentB,Male,Social Sciences,Not currently searching,5,6,5,7,6.0,5.841,2.984,4.829,3.762,moderate,0,1,0
+syn_0963,Control,Male,Business,Planning to search within the next 6 months,5,6,4,5,5.0,3.988,3.789,4.164,1.872,extreme,0,1,0
+syn_0964,Control,Male,Other,Actively searching for a job,5,4,6,7,5.667,4.736,4.292,4.629,3.939,moderate,1,1,1
+syn_0965,TreatmentB,Female,Computer Science,Actively searching for a job,5,6,6,6,6.0,3.497,3.45,3.898,6.334,mixed,1,1,1
+syn_0966,Control,Male,Business,Planning to search within the next 6 months,4,6,5,5,5.333,5.124,4.011,3.366,4.534,moderate,1,1,1
+syn_0967,TreatmentA,Female,Business,Actively searching for a job,5,5,7,6,6.0,3.726,3.781,5.699,2.61,moderate,1,1,1
+syn_0968,TreatmentA,Male,Computer Science,Not currently searching,5,4,4,2,3.333,2.708,3.812,5.11,3.736,mixed,0,1,0
+syn_0969,TreatmentA,Female,Social Sciences,Planning to search within the next 6 months,5,6,4,4,4.667,2.401,5.134,5.73,2.125,moderate,0,1,0
+syn_0970,TreatmentA,Female,Computer Science,Actively searching for a job,5,6,4,6,5.333,2.664,5.31,4.322,2.986,extreme,0,1,0
+syn_0971,TreatmentB,Male,Engineering,Planning to search within the next 6 months,5,6,6,6,6.0,4.669,4.172,3.857,3.688,moderate,1,1,1
+syn_0972,TreatmentB,Female,Other,Actively searching for a job,4,7,7,7,7.0,3.74,3.791,4.145,2.163,mixed,0,1,0
+syn_0973,TreatmentB,Female,Engineering,Planning to search within the next 6 months,3,6,6,6,6.0,3.102,4.241,4.524,4.878,moderate,0,1,0
+syn_0974,Control,Female,Arts & Humanities,Planning to search within the next 6 months,4,7,6,7,6.667,2.384,3.292,4.28,4.217,consistent,1,1,1
+syn_0975,TreatmentB,Female,Computer Science,Not currently searching,5,6,5,7,6.0,2.518,4.047,3.944,4.905,moderate,0,1,0
+syn_0976,TreatmentA,Female,Other,Actively searching for a job,5,3,4,6,4.333,2.944,3.438,4.017,2.514,moderate,1,1,1
+syn_0977,TreatmentA,Male,Other,Actively searching for a job,5,6,4,7,5.667,2.961,3.717,3.753,2.927,moderate,0,0,0
+syn_0978,TreatmentB,Female,Computer Science,Not currently searching,3,4,5,5,4.667,3.656,4.807,5.223,2.64,extreme,0,1,0
+syn_0979,Control,Female,Other,Planning to search within the next 6 months,4,5,4,3,4.0,4.522,5.092,5.713,2.344,consistent,0,1,0
+syn_0980,TreatmentA,Male,Computer Science,Not currently searching,5,6,6,6,6.0,2.329,6.094,4.014,2.665,moderate,0,1,0
+syn_0981,Control,Male,Business,Planning to search within the next 6 months,3,7,6,6,6.333,2.755,4.74,1.345,4.029,mixed,0,1,0
+syn_0982,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,4,4,3,4,3.667,2.247,4.091,3.282,2.859,consistent,0,1,0
+syn_0983,TreatmentB,Female,Social Sciences,Not currently searching,5,6,6,6,6.0,4.518,4.412,5.751,1.457,mixed,0,1,0
+syn_0984,TreatmentA,Male,Computer Science,Actively searching for a job,5,6,6,7,6.333,2.916,2.951,5.452,4.723,mixed,0,1,0
+syn_0985,Control,Female,Other,Not currently searching,5,6,5,6,5.667,2.345,4.937,5.756,3.398,mixed,1,1,1
+syn_0986,Control,Female,Computer Science,Actively searching for a job,5,5,6,5,5.333,5.571,5.051,5.152,4.259,moderate,1,1,1
+syn_0987,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,7,6,7,6.667,5.712,5.369,3.647,3.509,moderate,0,1,0
+syn_0988,Control,Refuse to say,Computer Science,Planning to search within the next 6 months,5,4,4,6,4.667,4.006,3.72,3.629,2.163,mixed,0,1,0
+syn_0989,TreatmentA,Male,Computer Science,Not currently searching,3,7,7,7,7.0,3.29,4.391,3.704,4.397,moderate,0,1,0
+syn_0990,TreatmentA,Male,Computer Science,Actively searching for a job,4,4,5,6,5.0,5.114,2.798,3.214,7.0,consistent,1,1,1
+syn_0991,TreatmentB,Male,Social Sciences,Planning to search within the next 6 months,4,4,4,3,3.667,4.334,5.711,4.806,4.448,mixed,0,1,0
+syn_0992,TreatmentA,Male,Computer Science,Actively searching for a job,5,2,4,4,3.333,2.928,3.581,3.362,2.077,mixed,0,1,0
+syn_0993,Control,Female,Other,Not currently searching,5,6,6,6,6.0,3.89,3.812,5.269,3.26,moderate,1,1,1
+syn_0994,TreatmentB,Male,Other,Planning to search within the next 6 months,4,7,5,5,5.667,4.161,5.092,4.733,3.913,mixed,0,1,0
+syn_0995,TreatmentA,Male,Engineering,Not currently searching,5,4,4,6,4.667,3.612,3.821,4.629,1.0,extreme,0,1,0
+syn_0996,TreatmentA,Female,Engineering,Not currently searching,5,4,6,7,5.667,3.491,3.692,4.883,4.05,moderate,1,1,1
+syn_0997,TreatmentA,Male,Engineering,Planning to search within the next 6 months,4,5,5,5,5.0,3.576,5.854,3.601,3.185,mixed,0,1,0
+syn_0998,TreatmentB,Male,Business,Planning to search within the next 6 months,4,5,4,5,4.667,6.328,2.222,5.226,3.626,moderate,0,1,0
+syn_0999,Control,Male,Computer Science,Not currently searching,4,4,5,5,4.667,5.396,3.807,4.622,3.251,moderate,1,1,1
+syn_1000,TreatmentB,Male,Business,Planning to search within the next 6 months,4,5,4,5,4.667,4.801,5.151,5.168,4.151,consistent,0,1,0
+syn_1001,TreatmentA,Female,Social Sciences,Actively searching for a job,4,4,4,4,4.0,5.237,5.477,4.265,2.483,moderate,0,1,0
+syn_1002,TreatmentA,Refuse to say,Computer Science,Not currently searching,3,6,3,6,5.0,4.696,4.044,6.346,3.528,extreme,1,1,1
+syn_1003,Control,Male,Business,Actively searching for a job,3,6,7,7,6.667,5.402,4.527,3.539,4.471,moderate,1,1,1
+syn_1004,Control,Female,Computer Science,Not currently searching,5,3,5,5,4.333,1.537,5.041,4.241,2.31,consistent,1,1,1
+syn_1005,TreatmentA,Female,Business,Actively searching for a job,5,6,6,7,6.333,4.713,2.529,3.32,4.549,moderate,0,1,0
+syn_1006,TreatmentB,Female,Computer Science,Actively searching for a job,5,4,4,5,4.333,5.318,2.245,5.159,5.74,moderate,1,1,1
+syn_1007,Control,Female,Business,Actively searching for a job,4,6,5,6,5.667,3.038,3.85,6.756,3.077,consistent,1,1,1
+syn_1008,TreatmentB,Male,Business,Not currently searching,2,5,5,7,5.667,5.013,4.21,2.685,4.627,mixed,0,1,0
+syn_1009,TreatmentA,Female,Computer Science,Actively searching for a job,5,3,4,4,3.667,3.556,2.123,2.126,3.454,mixed,1,1,1
+syn_1010,Control,Male,Other,Planning to search within the next 6 months,4,5,5,4,4.667,4.119,4.421,4.424,4.16,moderate,1,1,1
+syn_1011,Control,Male,Business,Planning to search within the next 6 months,5,7,5,7,6.333,4.438,4.899,3.782,2.7,moderate,0,1,0
+syn_1012,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,4,5,5,4.667,3.719,5.025,5.328,5.156,consistent,0,1,0
+syn_1013,TreatmentB,Female,Social Sciences,Planning to search within the next 6 months,5,4,5,4,4.333,6.033,2.062,3.671,7.0,moderate,0,1,0
+syn_1014,Control,Female,Other,Actively searching for a job,3,5,7,6,6.0,4.672,3.904,4.23,1.804,extreme,1,1,1
+syn_1015,TreatmentB,Female,Computer Science,Actively searching for a job,5,4,3,4,3.667,2.577,3.859,4.663,5.854,mixed,1,1,1
+syn_1016,TreatmentA,Male,Computer Science,Actively searching for a job,5,5,3,4,4.0,2.814,2.867,2.927,3.251,mixed,0,1,0
+syn_1017,TreatmentB,Female,Social Sciences,Not currently searching,4,5,6,4,5.0,5.464,3.66,5.346,5.971,mixed,0,1,0
+syn_1018,Control,Refuse to say,Computer Science,Planning to search within the next 6 months,4,7,7,7,7.0,4.975,4.807,2.696,2.42,mixed,1,1,1
+syn_1019,TreatmentB,Male,Other,Not currently searching,5,3,3,4,3.333,4.487,4.274,4.197,5.151,consistent,0,1,0
+syn_1020,Control,Female,Other,Actively searching for a job,5,4,5,4,4.333,4.374,3.072,4.203,3.209,moderate,1,1,1
+syn_1021,TreatmentB,Male,Other,Actively searching for a job,4,5,5,5,5.0,4.126,2.668,3.981,6.068,moderate,0,1,0
+syn_1022,Control,Female,Computer Science,Not currently searching,5,5,3,5,4.333,4.138,3.388,4.139,4.018,mixed,1,1,1
+syn_1023,TreatmentA,Female,Computer Science,Actively searching for a job,4,5,3,4,4.0,3.341,3.849,2.428,2.839,moderate,1,1,1
+syn_1024,Control,Male,Business,Planning to search within the next 6 months,5,6,4,6,5.333,3.305,4.183,5.252,1.723,extreme,0,1,0
+syn_1025,TreatmentA,Male,Other,Planning to search within the next 6 months,5,4,4,6,4.667,3.628,3.446,4.91,1.424,moderate,0,1,0
+syn_1026,TreatmentA,Male,Arts & Humanities,Planning to search within the next 6 months,4,6,3,6,5.0,3.198,3.368,6.638,3.725,mixed,1,1,1
+syn_1027,TreatmentB,Male,Other,Not currently searching,5,4,3,3,3.333,3.97,6.513,4.712,4.637,mixed,1,1,1
+syn_1028,Control,Female,Computer Science,Not currently searching,3,3,3,4,3.333,4.573,4.632,4.894,6.836,extreme,1,1,1
+syn_1029,Control,Female,Social Sciences,Actively searching for a job,4,6,3,5,4.667,4.524,2.391,5.197,3.829,moderate,1,1,1
+syn_1030,Control,Male,Engineering,Planning to search within the next 6 months,5,2,3,4,3.0,4.971,4.248,3.993,1.457,consistent,1,1,1
+syn_1031,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,4,3,4,5,4.0,3.294,5.361,3.348,2.985,mixed,0,1,0
+syn_1032,Control,Female,Computer Science,Actively searching for a job,5,7,4,6,5.667,3.576,4.511,5.066,2.057,moderate,1,1,1
+syn_1033,TreatmentA,Female,Computer Science,Not currently searching,4,7,7,6,6.667,4.894,3.85,4.472,3.661,moderate,1,0,1
+syn_1034,Control,Male,Engineering,Not currently searching,5,3,5,5,4.333,3.291,5.396,3.578,4.312,moderate,0,1,0
+syn_1035,TreatmentB,Female,Business,Actively searching for a job,5,7,6,7,6.667,5.711,4.61,4.496,4.138,moderate,0,1,0
+syn_1036,TreatmentA,Male,Social Sciences,Planning to search within the next 6 months,5,5,5,5,5.0,4.45,3.189,4.798,5.223,consistent,0,1,0
+syn_1037,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,5,1,1,3,1.667,3.757,4.437,4.682,5.548,mixed,1,1,1
+syn_1038,TreatmentB,Male,Other,Actively searching for a job,5,7,5,6,6.0,3.424,4.036,5.808,4.914,moderate,0,1,0
+syn_1039,Control,Male,Engineering,Not currently searching,5,7,5,5,5.667,4.898,3.768,4.54,4.595,mixed,1,1,1
+syn_1040,Control,Male,Social Sciences,Actively searching for a job,5,5,4,5,4.667,1.782,5.766,4.133,3.945,moderate,1,1,1
+syn_1041,Control,Male,Engineering,Not currently searching,5,6,4,6,5.333,5.717,5.416,4.363,3.486,consistent,1,1,1
+syn_1042,TreatmentA,Male,Computer Science,Not currently searching,5,7,5,4,5.333,3.966,3.682,5.407,4.062,moderate,0,1,0
+syn_1043,TreatmentB,Male,Social Sciences,Not currently searching,3,6,6,7,6.333,4.755,5.095,3.034,4.264,extreme,0,1,0
+syn_1044,TreatmentB,Female,Engineering,Actively searching for a job,4,7,7,6,6.667,3.735,3.292,5.851,4.495,mixed,0,1,0
+syn_1045,Control,Male,Computer Science,Not currently searching,4,4,4,4,4.0,4.503,3.346,4.785,3.382,consistent,0,1,0
+syn_1046,TreatmentB,Female,Engineering,Not currently searching,5,4,4,3,3.667,3.286,3.877,4.31,2.875,moderate,0,1,0
+syn_1047,Control,Male,Engineering,Not currently searching,5,4,4,4,4.0,4.838,3.712,5.068,4.046,moderate,0,1,0
+syn_1048,TreatmentB,Female,Business,Actively searching for a job,3,5,5,3,4.333,3.6,5.084,6.052,3.377,moderate,0,1,0
+syn_1049,TreatmentB,Male,Computer Science,Actively searching for a job,3,4,3,4,3.667,5.981,3.948,3.245,1.332,consistent,1,1,1
+syn_1050,Control,Female,Other,Actively searching for a job,3,7,7,6,6.667,4.534,4.926,3.142,2.73,mixed,1,1,1
+syn_1051,TreatmentB,Male,Computer Science,Not currently searching,5,4,3,5,4.0,3.814,1.082,4.019,3.813,extreme,0,1,0
+syn_1052,Control,Male,Social Sciences,Not currently searching,5,4,6,5,5.0,4.641,4.881,4.307,3.192,mixed,0,1,0
+syn_1053,TreatmentA,Female,Computer Science,Not currently searching,5,4,3,2,3.0,2.617,4.758,5.818,3.056,mixed,0,1,0
+syn_1054,TreatmentA,Female,Computer Science,Actively searching for a job,5,5,3,4,4.0,3.266,1.777,4.503,3.138,moderate,0,1,0
+syn_1055,TreatmentA,Male,Computer Science,Actively searching for a job,5,4,3,4,3.667,3.193,4.148,3.28,2.945,mixed,0,0,0
+syn_1056,TreatmentA,Male,Other,Actively searching for a job,5,6,5,6,5.667,3.825,4.631,4.429,5.606,extreme,0,1,0
+syn_1057,Control,Female,Other,Actively searching for a job,5,6,3,6,5.0,3.474,3.902,3.464,3.65,moderate,1,1,1
+syn_1058,TreatmentA,Male,Business,Actively searching for a job,5,5,7,5,5.667,2.45,3.882,3.186,3.941,moderate,0,1,0
+syn_1059,Control,Male,Business,Actively searching for a job,4,6,3,5,4.667,2.997,4.203,3.141,3.096,moderate,0,1,0
+syn_1060,Control,Male,Engineering,Actively searching for a job,4,6,6,7,6.333,2.905,3.442,2.259,4.124,consistent,0,1,0
+syn_1061,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,6,5,5,5.333,3.656,4.251,3.796,2.956,mixed,1,1,1
+syn_1062,TreatmentA,Female,Social Sciences,Actively searching for a job,5,7,7,7,7.0,2.418,2.83,3.893,4.871,moderate,0,0,0
+syn_1063,TreatmentB,Male,Computer Science,Not currently searching,5,5,3,6,4.667,4.288,3.288,3.965,2.897,moderate,0,1,0
+syn_1064,TreatmentB,Male,Social Sciences,Actively searching for a job,5,6,6,6,6.0,4.547,4.278,3.878,2.132,moderate,0,1,0
+syn_1065,Control,Male,Computer Science,Not currently searching,3,5,5,6,5.333,4.966,4.916,5.661,3.148,moderate,1,1,1
+syn_1066,TreatmentA,Male,Computer Science,Not currently searching,2,4,7,6,5.667,5.033,4.424,2.014,3.664,moderate,0,1,0
+syn_1067,TreatmentA,Male,Other,Planning to search within the next 6 months,4,6,6,7,6.333,3.846,4.628,3.548,5.836,mixed,0,1,0
+syn_1068,TreatmentA,Female,Business,Planning to search within the next 6 months,4,5,5,7,5.667,4.45,4.751,4.159,1.0,moderate,0,1,0
+syn_1069,Control,Female,Computer Science,Planning to search within the next 6 months,3,7,5,7,6.333,2.891,3.569,3.691,2.718,moderate,1,1,1
+syn_1070,TreatmentA,Male,Social Sciences,Not currently searching,5,4,6,5,5.0,4.774,3.641,3.296,4.332,consistent,1,1,1
+syn_1071,Control,Male,Other,Not currently searching,5,1,2,4,2.333,4.916,4.272,3.284,4.863,moderate,1,1,1
+syn_1072,Control,Female,Other,Not currently searching,4,5,6,6,5.667,3.006,4.602,5.715,3.227,mixed,0,1,0
+syn_1073,TreatmentB,Female,Computer Science,Actively searching for a job,3,3,6,4,4.333,1.777,3.215,3.873,4.746,moderate,0,1,0
+syn_1074,TreatmentB,Male,Other,Planning to search within the next 6 months,4,5,5,6,5.333,3.005,3.717,5.703,3.276,mixed,0,1,0
+syn_1075,Control,Female,Computer Science,Actively searching for a job,3,4,6,6,5.333,4.73,5.596,3.688,3.198,extreme,1,1,1
+syn_1076,TreatmentB,Male,Other,Planning to search within the next 6 months,5,5,4,7,5.333,2.812,3.948,5.006,2.733,extreme,0,1,0
+syn_1077,TreatmentA,Refuse to say,Social Sciences,Planning to search within the next 6 months,4,6,4,4,4.667,5.2,4.099,1.445,3.046,moderate,1,1,1
+syn_1078,TreatmentB,Male,Engineering,Planning to search within the next 6 months,3,5,3,7,5.0,2.265,4.871,2.915,2.586,mixed,0,1,0
+syn_1079,TreatmentA,Refuse to say,Computer Science,Planning to search within the next 6 months,3,6,6,6,6.0,5.016,3.228,2.17,5.237,mixed,0,1,0
+syn_1080,Control,Male,Computer Science,Actively searching for a job,5,4,4,5,4.333,3.671,4.827,4.704,2.548,mixed,1,1,1
+syn_1081,Control,Male,Computer Science,Not currently searching,5,7,7,7,7.0,2.839,4.439,2.494,3.668,consistent,0,1,0
+syn_1082,Control,Female,Computer Science,Planning to search within the next 6 months,5,5,6,4,5.0,2.59,4.204,4.499,3.21,moderate,1,1,1
+syn_1083,TreatmentB,Female,Engineering,Actively searching for a job,5,4,4,5,4.333,5.656,4.831,6.535,3.607,moderate,0,1,0
+syn_1084,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,3,4,4.0,5.514,3.522,4.34,5.288,moderate,0,1,0
+syn_1085,TreatmentA,Female,Engineering,Not currently searching,5,3,2,4,3.0,2.241,4.934,6.152,3.22,mixed,0,1,0
+syn_1086,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,4,3,3,3,3.0,4.184,4.615,3.735,4.923,moderate,0,1,0
+syn_1087,Control,Male,Computer Science,Planning to search within the next 6 months,5,2,2,4,2.667,3.79,4.524,6.251,6.346,mixed,1,1,1
+syn_1088,TreatmentB,Male,Business,Planning to search within the next 6 months,5,6,7,6,6.333,4.665,4.331,3.536,2.586,moderate,1,1,1
+syn_1089,TreatmentB,Female,Business,Not currently searching,4,7,4,6,5.667,3.69,4.815,4.136,4.561,mixed,0,1,0
+syn_1090,TreatmentA,Male,Engineering,Actively searching for a job,4,6,3,4,4.333,5.299,3.874,3.034,4.57,consistent,0,1,0
+syn_1091,TreatmentA,Female,Business,Actively searching for a job,5,4,4,4,4.0,3.454,3.694,4.32,3.489,mixed,0,1,0
+syn_1092,TreatmentA,Female,Social Sciences,Actively searching for a job,3,5,5,5,5.0,1.891,5.106,3.116,2.481,extreme,0,1,0
+syn_1093,TreatmentB,Female,Business,Actively searching for a job,5,4,3,5,4.0,2.522,3.258,5.745,5.605,extreme,1,1,1
+syn_1094,Control,Male,Social Sciences,Planning to search within the next 6 months,5,3,3,4,3.333,6.359,5.343,4.228,3.843,mixed,1,1,1
+syn_1095,Control,Female,Engineering,Not currently searching,2,6,6,6,6.0,3.365,4.142,3.015,4.215,moderate,1,1,1
+syn_1096,TreatmentB,Female,Computer Science,Not currently searching,5,5,4,4,4.333,3.71,3.033,4.9,5.268,mixed,0,1,0
+syn_1097,TreatmentA,Male,Business,Actively searching for a job,3,4,3,5,4.0,5.546,4.235,4.682,5.729,mixed,1,1,1
+syn_1098,TreatmentB,Male,Business,Not currently searching,4,3,2,3,2.667,5.302,4.618,4.166,5.321,moderate,0,1,0
+syn_1099,TreatmentA,Male,Business,Planning to search within the next 6 months,5,5,6,3,4.667,3.641,2.824,2.166,4.204,mixed,0,1,0
+syn_1100,TreatmentA,Female,Computer Science,Actively searching for a job,4,4,4,4,4.0,4.301,2.564,4.105,3.523,extreme,1,1,1
+syn_1101,Control,Male,Computer Science,Planning to search within the next 6 months,5,5,4,5,4.667,3.847,4.354,3.963,1.114,moderate,1,1,1
+syn_1102,Control,Male,Other,Not currently searching,4,5,6,6,5.667,3.223,4.458,4.613,2.691,moderate,0,1,0
+syn_1103,TreatmentB,Female,Computer Science,Actively searching for a job,4,6,4,7,5.667,4.716,2.585,5.205,5.577,moderate,1,1,1
+syn_1104,TreatmentA,Male,Business,Not currently searching,5,6,5,6,5.667,4.719,4.185,3.166,3.26,mixed,0,1,0
+syn_1105,TreatmentB,Female,Computer Science,Actively searching for a job,4,5,7,6,6.0,4.581,4.374,3.725,2.301,moderate,0,1,0
+syn_1106,Control,Male,Computer Science,Actively searching for a job,4,6,5,7,6.0,3.665,5.363,4.824,2.53,mixed,1,1,1
+syn_1107,Control,Female,Other,Actively searching for a job,5,4,3,3,3.333,4.387,2.75,5.347,3.167,mixed,1,1,1
+syn_1108,TreatmentB,Male,Other,Actively searching for a job,5,7,7,6,6.667,5.705,3.483,4.761,4.217,mixed,1,1,1
+syn_1109,TreatmentB,Female,Computer Science,Not currently searching,5,6,6,6,6.0,3.191,3.622,3.754,4.001,consistent,0,1,0
+syn_1110,Control,Female,Other,Planning to search within the next 6 months,3,6,5,7,6.0,2.654,3.388,4.413,3.071,mixed,1,1,1
+syn_1111,TreatmentB,Male,Business,Actively searching for a job,4,4,4,6,4.667,3.89,3.771,2.949,3.222,moderate,0,1,0
+syn_1112,TreatmentA,Female,Other,Planning to search within the next 6 months,5,4,4,5,4.333,4.032,5.377,2.519,4.567,mixed,0,1,0
+syn_1113,TreatmentB,Male,Social Sciences,Planning to search within the next 6 months,5,4,5,3,4.0,5.645,2.844,3.229,4.327,consistent,0,1,0
+syn_1114,TreatmentB,Female,Computer Science,Actively searching for a job,5,6,4,5,5.0,4.784,4.345,4.62,4.098,moderate,0,1,0
+syn_1115,TreatmentA,Male,Computer Science,Not currently searching,5,4,6,6,5.333,3.532,2.531,2.205,3.52,extreme,0,1,0
+syn_1116,TreatmentA,Female,Computer Science,Actively searching for a job,5,4,5,5,4.667,5.139,4.162,4.777,3.908,mixed,1,1,1
+syn_1117,Control,Male,Computer Science,Actively searching for a job,5,3,4,5,4.0,5.088,4.141,3.637,4.571,mixed,1,1,1
+syn_1118,TreatmentB,Male,Business,Actively searching for a job,3,3,3,5,3.667,3.63,3.995,4.847,3.485,mixed,0,1,0
+syn_1119,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,5,6,5.333,4.029,3.826,4.151,2.555,mixed,0,1,0
+syn_1120,Control,Female,Other,Not currently searching,3,6,6,7,6.333,2.544,4.184,4.547,4.505,moderate,1,1,1
+syn_1121,Control,Female,Engineering,Not currently searching,5,7,7,6,6.667,4.764,3.315,3.438,4.2,moderate,0,1,0
+syn_1122,TreatmentA,Refuse to say,Other,Not currently searching,5,3,5,4,4.0,4.11,3.935,1.522,4.516,mixed,0,1,0
+syn_1123,TreatmentA,Male,Computer Science,Actively searching for a job,5,7,5,5,5.667,4.601,3.415,1.799,1.843,consistent,1,1,1
+syn_1124,Control,Male,Arts & Humanities,Planning to search within the next 6 months,3,4,3,5,4.0,4.194,3.423,4.578,4.741,moderate,1,1,1
+syn_1125,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,5,6,4,6,5.333,3.419,4.046,3.735,2.807,consistent,0,1,0
+syn_1126,Control,Female,Engineering,Actively searching for a job,4,7,7,7,7.0,4.163,4.763,3.187,4.048,mixed,1,1,1
+syn_1127,Control,Male,Other,Planning to search within the next 6 months,2,3,3,3,3.0,4.57,5.172,2.763,3.498,mixed,1,1,1
+syn_1128,TreatmentA,Male,Engineering,Planning to search within the next 6 months,4,6,4,5,5.0,3.21,4.548,2.215,5.313,mixed,0,1,0
+syn_1129,TreatmentA,Male,Computer Science,Planning to search within the next 6 months,3,3,5,4,4.0,4.627,4.803,4.082,2.978,moderate,1,0,1
+syn_1130,TreatmentA,Female,Engineering,Planning to search within the next 6 months,4,5,6,7,6.0,3.84,3.596,3.906,3.093,consistent,0,1,0
+syn_1131,TreatmentA,Male,Engineering,Planning to search within the next 6 months,2,5,6,7,6.0,4.105,3.713,3.733,3.366,mixed,1,1,1
+syn_1132,Control,Male,Business,Not currently searching,4,4,5,6,5.0,4.756,3.477,3.65,1.0,mixed,0,1,0
+syn_1133,TreatmentA,Male,Computer Science,Actively searching for a job,4,6,5,6,5.667,3.365,3.394,3.671,3.223,consistent,0,1,0
+syn_1134,TreatmentB,Male,Other,Actively searching for a job,3,3,2,5,3.333,4.928,5.645,4.502,1.0,extreme,0,1,0
+syn_1135,Control,Female,Other,Actively searching for a job,5,4,3,5,4.0,3.49,2.762,4.424,2.903,mixed,1,1,1
+syn_1136,TreatmentB,Male,Computer Science,Actively searching for a job,5,5,5,6,5.333,4.326,4.302,5.465,2.141,moderate,1,1,1
+syn_1137,TreatmentB,Male,Business,Actively searching for a job,5,6,7,6,6.333,3.411,4.013,4.908,2.142,mixed,0,1,0
+syn_1138,Control,Male,Computer Science,Actively searching for a job,5,4,4,2,3.333,3.199,3.948,3.875,1.0,consistent,1,1,1
+syn_1139,TreatmentA,Female,Computer Science,Actively searching for a job,4,6,6,5,5.667,2.369,4.25,4.819,4.559,moderate,0,1,0
+syn_1140,TreatmentB,Female,Computer Science,Actively searching for a job,5,5,6,7,6.0,4.328,3.547,4.078,2.938,mixed,0,1,0
+syn_1141,TreatmentB,Male,Computer Science,Planning to search within the next 6 months,5,5,5,2,4.0,3.597,3.998,4.356,4.914,moderate,0,1,0
+syn_1142,Control,Refuse to say,Engineering,Actively searching for a job,5,5,5,5,5.0,5.757,4.504,5.069,2.963,extreme,0,1,0
+syn_1143,Control,Male,Other,Not currently searching,5,6,6,4,5.333,1.65,4.532,6.024,3.252,mixed,1,1,1
+syn_1144,Control,Male,Computer Science,Planning to search within the next 6 months,5,4,3,5,4.0,5.301,3.608,5.317,4.363,extreme,1,1,1
+syn_1145,Control,Male,Arts & Humanities,Planning to search within the next 6 months,5,6,5,7,6.0,2.995,3.632,4.287,3.142,mixed,1,1,1
+syn_1146,TreatmentA,Female,Other,Not currently searching,4,5,4,5,4.667,2.373,3.559,3.292,3.163,moderate,0,0,0
+syn_1147,Control,Male,Engineering,Actively searching for a job,5,4,5,5,4.667,3.352,5.77,3.484,3.305,extreme,1,1,1
+syn_1148,TreatmentA,Male,Social Sciences,Planning to search within the next 6 months,5,7,7,7,7.0,4.024,3.638,2.589,6.305,mixed,0,1,0
+syn_1149,TreatmentB,Male,Other,Not currently searching,4,4,4,5,4.333,3.366,3.095,2.874,3.949,moderate,1,1,1
+syn_1150,TreatmentA,Female,Computer Science,Actively searching for a job,3,4,3,4,3.667,4.574,2.905,3.666,3.609,moderate,0,1,0
+syn_1151,TreatmentA,Male,Computer Science,Not currently searching,5,5,4,4,4.333,3.787,3.143,4.636,3.77,moderate,1,1,1
+syn_1152,TreatmentB,Female,Business,Actively searching for a job,4,5,5,5,5.0,4.053,4.582,3.812,1.994,extreme,0,1,0
+syn_1153,TreatmentA,Female,Engineering,Actively searching for a job,5,5,5,5,5.0,2.313,4.299,2.659,6.162,moderate,1,1,1
+syn_1154,TreatmentB,Male,Other,Not currently searching,2,5,4,4,4.333,4.143,3.247,4.562,1.545,moderate,0,1,0
+syn_1155,TreatmentA,Female,Other,Actively searching for a job,5,6,6,5,5.667,3.957,4.26,2.605,3.358,moderate,0,1,0
+syn_1156,Control,Male,Other,Actively searching for a job,5,6,4,6,5.333,3.673,2.652,5.195,3.458,moderate,0,1,0
+syn_1157,TreatmentB,Female,Engineering,Actively searching for a job,2,5,5,5,5.0,2.535,4.403,4.064,1.811,mixed,1,1,1
+syn_1158,Control,Male,Other,Planning to search within the next 6 months,4,6,7,6,6.333,4.827,3.023,4.453,5.907,mixed,0,1,0
+syn_1159,TreatmentB,Female,Business,Not currently searching,4,5,5,5,5.0,2.105,2.745,5.07,2.511,mixed,0,1,0
+syn_1160,Control,Female,Other,Planning to search within the next 6 months,3,4,3,4,3.667,2.626,5.791,5.255,2.144,mixed,1,1,1
+syn_1161,TreatmentB,Male,Other,Not currently searching,5,5,3,3,3.667,4.884,3.209,4.351,3.009,extreme,1,1,1
+syn_1162,TreatmentB,Female,Engineering,Not currently searching,3,4,5,4,4.333,3.506,3.704,4.579,4.572,moderate,0,1,0
+syn_1163,TreatmentA,Female,Computer Science,Not currently searching,4,4,2,4,3.333,4.009,5.298,4.238,2.72,moderate,0,0,0
+syn_1164,TreatmentB,Female,Business,Not currently searching,4,5,5,4,4.667,3.996,3.188,4.75,3.009,moderate,0,1,0
+syn_1165,TreatmentA,Female,Other,Actively searching for a job,3,4,5,4,4.333,3.242,5.319,4.478,2.996,consistent,1,1,1
+syn_1166,TreatmentB,Female,Computer Science,Actively searching for a job,3,6,5,6,5.667,4.36,3.807,4.285,4.53,mixed,1,1,1
+syn_1167,Control,Male,Other,Actively searching for a job,5,6,4,5,5.0,3.291,4.887,4.825,6.297,mixed,1,1,1
+syn_1168,TreatmentB,Female,Computer Science,Planning to search within the next 6 months,4,6,4,5,5.0,2.318,5.064,3.897,1.057,extreme,0,1,0
+syn_1169,Control,Male,Other,Actively searching for a job,3,5,6,5,5.333,2.999,3.07,2.267,5.128,mixed,1,1,1
+syn_1170,Control,Male,Other,Planning to search within the next 6 months,3,6,7,7,6.667,4.746,4.698,3.691,1.0,mixed,1,1,1
+syn_1171,Control,Female,Engineering,Not currently searching,5,7,4,5,5.333,2.708,6.942,5.387,1.369,consistent,0,1,0
+syn_1172,TreatmentA,Male,Other,Not currently searching,5,7,7,5,6.333,3.046,3.315,4.447,1.568,mixed,0,1,0
+syn_1173,TreatmentA,Female,Computer Science,Actively searching for a job,3,6,4,6,5.333,4.294,3.71,4.16,3.656,mixed,0,1,0
+syn_1174,TreatmentB,Male,Computer Science,Actively searching for a job,5,4,3,5,4.0,3.088,4.882,2.615,3.279,consistent,0,1,0
+syn_1175,TreatmentA,Male,Social Sciences,Actively searching for a job,3,7,7,7,7.0,4.038,3.074,4.259,1.719,mixed,0,1,0
+syn_1176,Control,Female,Engineering,Not currently searching,3,6,6,7,6.333,3.98,4.844,4.379,3.202,mixed,1,1,1
+syn_1177,TreatmentB,Male,Business,Actively searching for a job,5,3,3,5,3.667,4.61,4.481,4.231,4.502,moderate,0,1,0
+syn_1178,TreatmentA,Female,Computer Science,Actively searching for a job,2,6,6,6,6.0,2.437,3.873,3.119,2.973,mixed,0,0,0
+syn_1179,TreatmentB,Female,Other,Planning to search within the next 6 months,4,4,6,5,5.0,4.352,5.254,4.708,4.11,consistent,0,1,0
+syn_1180,TreatmentB,Female,Other,Not currently searching,5,4,4,4,4.0,4.17,4.025,5.601,4.12,mixed,0,1,0
+syn_1181,TreatmentB,Female,Computer Science,Not currently searching,3,4,6,6,5.333,5.472,3.289,4.174,5.431,mixed,1,1,1
+syn_1182,TreatmentA,Female,Computer Science,Not currently searching,5,5,4,6,5.0,5.083,2.524,2.382,3.963,moderate,0,1,0
+syn_1183,TreatmentA,Female,Business,Not currently searching,5,4,5,5,4.667,3.508,4.711,4.997,3.495,mixed,0,1,0
+syn_1184,TreatmentB,Female,Other,Planning to search within the next 6 months,5,4,3,2,3.0,4.732,4.761,2.73,3.838,moderate,0,1,0
+syn_1185,Control,Male,Other,Not currently searching,4,7,5,5,5.667,5.684,4.877,4.607,5.481,extreme,1,1,1
+syn_1186,TreatmentA,Male,Other,Planning to search within the next 6 months,5,4,4,6,4.667,3.764,3.155,4.152,5.137,extreme,1,1,1
+syn_1187,TreatmentA,Female,Other,Actively searching for a job,5,4,5,5,4.667,3.156,3.795,4.4,3.133,moderate,0,0,0
+syn_1188,TreatmentB,Male,Engineering,Actively searching for a job,3,2,4,3,3.0,3.877,5.015,6.197,5.943,consistent,0,1,0
+syn_1189,Control,Female,Other,Not currently searching,5,6,6,5,5.667,4.317,3.33,3.658,3.386,moderate,1,1,1
+syn_1190,Control,Male,Other,Actively searching for a job,5,5,4,5,4.667,3.976,3.742,4.67,1.55,extreme,0,1,0
+syn_1191,Control,Male,Other,Not currently searching,5,6,5,5,5.333,3.957,4.076,5.296,4.418,moderate,1,1,1
+syn_1192,TreatmentB,Male,Business,Actively searching for a job,5,7,6,7,6.667,5.531,3.142,1.386,2.382,moderate,1,1,1
+syn_1193,Control,Female,Computer Science,Actively searching for a job,5,4,2,3,3.0,4.809,4.798,5.469,2.935,extreme,1,1,1
+syn_1194,Control,Male,Other,Not currently searching,5,4,3,4,3.667,3.596,3.925,4.529,3.229,consistent,1,1,1
+syn_1195,TreatmentA,Female,Other,Not currently searching,5,6,6,6,6.0,4.301,3.337,4.676,1.0,extreme,0,1,0
+syn_1196,Control,Female,Computer Science,Actively searching for a job,5,7,5,6,6.0,3.697,3.025,3.47,2.98,moderate,1,1,1
+syn_1197,Control,Male,Engineering,Actively searching for a job,3,6,5,5,5.333,2.111,3.682,4.592,5.462,mixed,1,1,1
+syn_1198,Control,Female,Computer Science,Actively searching for a job,5,4,4,3,3.667,3.561,4.356,5.717,1.729,mixed,1,1,1
+syn_1199,TreatmentA,Female,Computer Science,Actively searching for a job,4,5,4,3,4.0,3.951,4.451,3.169,2.086,consistent,0,1,0
+syn_1200,TreatmentA,Male,Social Sciences,Not currently searching,5,4,4,4,4.0,1.065,5.571,5.547,5.61,consistent,0,0,0

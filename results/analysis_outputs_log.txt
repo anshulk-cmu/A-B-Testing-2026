@@ -1,0 +1,424 @@
+﻿HUMAN n = 68    | by condition: {'Control': 24, 'TreatmentA': 22, 'TreatmentB': 22}
+LLM   n = 1200  | by condition: {'TreatmentB': 400, 'TreatmentA': 400, 'Control': 400}
+COMB  n = 1268 | by source:    {'synth': 1200, 'human': 68}
+
+
+############################################################################################
+###   ANALYSIS — HUMAN ONLY   (n=68)
+############################################################################################
+
+============================================================================================
+1. DESCRIPTIVES BY CONDITION
+============================================================================================
+
+  Behavioral_Intentions
+  Condition     N     Mean      SD        SE      
+  Control       24    3.958     1.488     0.304   
+  TreatmentA    22    3.636     1.293     0.276   
+  TreatmentB    22    4.114     1.371     0.292   
+
+  Trust
+  Condition     N     Mean      SD        SE      
+  Control       24    4.222     1.254     0.256   
+  TreatmentA    22    3.712     1.315     0.280   
+  TreatmentB    22    3.924     1.064     0.227   
+
+  Perceived_Fairness
+  Condition     N     Mean      SD        SE      
+  Control       24    4.319     1.287     0.263   
+  TreatmentA    22    3.924     1.447     0.309   
+  TreatmentB    22    4.182     1.092     0.233   
+
+  Perceived_Care
+  Condition     N     Mean      SD        SE      
+  Control       24    3.583     1.761     0.359   
+  TreatmentA    22    3.614     1.397     0.298   
+  TreatmentB    22    3.773     1.817     0.387   
+
+============================================================================================
+2. RELIABILITY (Cronbach's α)
+============================================================================================
+                Scale  k_items  alpha  avg_inter_item_r
+Behavioral_Intentions        2  0.839             0.722
+                Trust        3  0.813             0.592
+   Perceived_Fairness        3  0.813             0.593
+       Perceived_Care        2  0.829             0.709
+
+============================================================================================
+3. ONE-WAY ANOVA (Condition → DV)
+============================================================================================
+                   DV     F      p  eta_sq  Cohen_f  power@n
+Behavioral_Intentions 0.677 0.5118  0.0204    0.144    0.165
+                Trust 1.024 0.3650  0.0305    0.177    0.230
+   Perceived_Fairness 0.556 0.5764  0.0168    0.131    0.143
+       Perceived_Care 0.083 0.9201  0.0026    0.051    0.063
+
+============================================================================================
+4. TUKEY HSD (pairwise)
+============================================================================================
+                   DV                    Pair  Mean_diff  p_tukey
+Behavioral_Intentions    Control - TreatmentA      0.322 0.713535
+Behavioral_Intentions    Control - TreatmentB     -0.155 0.924111
+Behavioral_Intentions TreatmentA - TreatmentB     -0.477 0.493741
+                Trust    Control - TreatmentA      0.510 0.336373
+                Trust    Control - TreatmentB      0.298 0.685973
+                Trust TreatmentA - TreatmentB     -0.212 0.832162
+   Perceived_Fairness    Control - TreatmentA      0.395 0.552772
+   Perceived_Fairness    Control - TreatmentB      0.138 0.929958
+   Perceived_Fairness TreatmentA - TreatmentB     -0.258 0.784305
+       Perceived_Care    Control - TreatmentA     -0.030 0.997923
+       Perceived_Care    Control - TreatmentB     -0.189 0.922108
+       Perceived_Care TreatmentA - TreatmentB     -0.159 0.946615
+
+============================================================================================
+5. COHEN'S d FOR KEY CONTRASTS
+============================================================================================
+                   DV Contrast      d
+Behavioral_Intentions      C−A  0.230
+Behavioral_Intentions      B−A  0.358
+Behavioral_Intentions      C−B -0.108
+                Trust      C−A  0.398
+                Trust      B−A  0.177
+                Trust      C−B  0.255
+   Perceived_Fairness      C−A  0.289
+   Perceived_Fairness      B−A  0.201
+   Perceived_Fairness      C−B  0.115
+       Perceived_Care      C−A -0.019
+       Perceived_Care      B−A  0.098
+       Perceived_Care      C−B -0.106
+
+============================================================================================
+6. MANIPULATION + ATTENTION CHECK PASS RATES
+============================================================================================
+ Condition  N Manip_pass_pct Attn_pass_pct
+   Control 24          79.2%        100.0%
+TreatmentA 22          27.3%        100.0%
+TreatmentB 22          18.2%        100.0%
+
+  Manipulation check χ²(2) = 20.60, p = 0.0000
+
+============================================================================================
+7. OLS — Y ~ treatA + treatB  (Control = reference)
+============================================================================================
+                   DV    β_A  SE_A    p_A    β_B  SE_B    p_B     R²  N
+Behavioral_Intentions -0.322 0.410 0.4353  0.155 0.410 0.7062 0.0204 68
+                Trust -0.510 0.359 0.1602 -0.298 0.359 0.4097 0.0305 68
+   Perceived_Fairness -0.395 0.379 0.3009 -0.138 0.379 0.7177 0.0168 68
+       Perceived_Care  0.030 0.493 0.9512  0.189 0.493 0.7024 0.0026 68
+
+============================================================================================
+8. OLS WITH COVARIATES (female, AI_Usage_Freq, Tech_Attitude)
+============================================================================================
+                   DV    β_A    p_A    β_B    p_B  β_female  p_fem   β_AI   p_AI  β_tech  p_tech     R²
+Behavioral_Intentions -0.255 0.5613  0.137 0.7506    -0.310 0.3808 -0.229 0.3267   0.052  0.7434 0.0469
+                Trust -0.504 0.1967 -0.292 0.4460    -0.048 0.8767 -0.094 0.6476   0.054  0.7017 0.0351
+   Perceived_Fairness -0.306 0.4540 -0.068 0.8657     0.082 0.8037 -0.122 0.5735  -0.030  0.8394 0.0260
+       Perceived_Care  0.174 0.7425  0.197 0.7054    -0.297 0.4848 -0.221 0.4322  -0.054  0.7788 0.0246
+
+============================================================================================
+9. HETEROGENEITY — Gender × Condition
+============================================================================================
+                   DV  β_A:fem  p_A:fem  β_B:fem  p_B:fem
+Behavioral_Intentions    1.007   0.2310    0.381   0.6604
+                Trust    1.159   0.1160    0.689   0.3639
+   Perceived_Fairness    1.728   0.0248    0.919   0.2421
+       Perceived_Care    1.461   0.1483    0.381   0.7139
+
+============================================================================================
+10. ITEM-LEVEL MEANS BY CONDITION
+============================================================================================
+                Scale               Item  Control  TreatmentA  TreatmentB
+Behavioral_Intentions            Reapply     4.17        3.95        3.95
+Behavioral_Intentions          Recommend     3.75        3.32        4.27
+                Trust         Trust_Fair     4.08        3.64        3.82
+                Trust   Trust_Intentions     4.46        3.77        4.27
+                Trust    Trust_Integrity     4.12        3.73        3.68
+   Perceived_Fairness Fair_Communication     4.21        3.77        4.00
+   Perceived_Fairness    Fair_Respectful     4.79        4.14        4.68
+   Perceived_Fairness Fair_Consideration     3.96        3.86        3.86
+       Perceived_Care        Care_Effort     3.42        3.73        3.77
+       Perceived_Care        Care_Values     3.75        3.50        3.77
+
+
+############################################################################################
+###   ANALYSIS — LLM (SYNTHETIC v2) ONLY   (n=1200)
+############################################################################################
+
+============================================================================================
+1. DESCRIPTIVES BY CONDITION
+============================================================================================
+
+  Behavioral_Intentions
+  Condition     N     Mean      SD        SE      
+  Control       400   3.996     1.041     0.052   
+  TreatmentA    400   3.686     1.253     0.063   
+  TreatmentB    400   4.180     1.281     0.064   
+
+  Trust
+  Condition     N     Mean      SD        SE      
+  Control       400   4.238     1.093     0.055   
+  TreatmentA    400   3.898     1.032     0.052   
+  TreatmentB    400   4.068     1.171     0.059   
+
+  Perceived_Fairness
+  Condition     N     Mean      SD        SE      
+  Control       400   4.279     1.162     0.058   
+  TreatmentA    400   3.783     1.179     0.059   
+  TreatmentB    400   4.286     1.128     0.056   
+
+  Perceived_Care
+  Condition     N     Mean      SD        SE      
+  Control       400   3.469     1.447     0.072   
+  TreatmentA    400   3.644     1.465     0.073   
+  TreatmentB    400   3.864     1.520     0.076   
+
+============================================================================================
+2. RELIABILITY (Cronbach's α)
+============================================================================================
+                Scale  k_items  alpha  avg_inter_item_r
+Behavioral_Intentions        2  0.844             0.731
+                Trust        3  0.825             0.612
+   Perceived_Fairness        3  0.802             0.593
+       Perceived_Care        2  0.922             0.858
+
+============================================================================================
+3. ONE-WAY ANOVA (Condition → DV)
+============================================================================================
+                   DV      F      p  eta_sq  Cohen_f  power@n
+Behavioral_Intentions 17.390 0.0000  0.0282    0.170    1.000
+                Trust  9.549 0.0001  0.0157    0.126    0.981
+   Perceived_Fairness 24.840 0.0000  0.0398    0.204    1.000
+       Perceived_Care  7.175 0.0008  0.0118    0.109    0.934
+
+============================================================================================
+4. TUKEY HSD (pairwise)
+============================================================================================
+                   DV                    Pair  Mean_diff  p_tukey
+Behavioral_Intentions    Control - TreatmentA      0.310 0.000760
+Behavioral_Intentions    Control - TreatmentB     -0.184 0.076594
+Behavioral_Intentions TreatmentA - TreatmentB     -0.494 0.000000
+                Trust    Control - TreatmentA      0.340 0.000040
+                Trust    Control - TreatmentB      0.171 0.072284
+                Trust TreatmentA - TreatmentB     -0.169 0.076024
+   Perceived_Fairness    Control - TreatmentA      0.496 0.000000
+   Perceived_Fairness    Control - TreatmentB     -0.007 0.996346
+   Perceived_Fairness TreatmentA - TreatmentB     -0.502 0.000000
+       Perceived_Care    Control - TreatmentA     -0.175 0.215361
+       Perceived_Care    Control - TreatmentB     -0.395 0.000483
+       Perceived_Care TreatmentA - TreatmentB     -0.220 0.089166
+
+============================================================================================
+5. COHEN'S d FOR KEY CONTRASTS
+============================================================================================
+                   DV Contrast      d
+Behavioral_Intentions      C−A  0.269
+Behavioral_Intentions      B−A  0.390
+Behavioral_Intentions      C−B -0.157
+                Trust      C−A  0.320
+                Trust      B−A  0.153
+                Trust      C−B  0.151
+   Perceived_Fairness      C−A  0.424
+   Perceived_Fairness      B−A  0.435
+   Perceived_Fairness      C−B -0.006
+       Perceived_Care      C−A -0.120
+       Perceived_Care      B−A  0.147
+       Perceived_Care      C−B -0.266
+
+============================================================================================
+6. MANIPULATION + ATTENTION CHECK PASS RATES
+============================================================================================
+ Condition   N Manip_pass_pct Attn_pass_pct
+   Control 400          80.0%        100.0%
+TreatmentA 400          29.0%         90.8%
+TreatmentB 400          16.8%        100.0%
+
+  Manipulation check χ²(2) = 369.75, p = 0.0000
+
+============================================================================================
+7. OLS — Y ~ treatA + treatB  (Control = reference)
+============================================================================================
+                   DV    β_A  SE_A    p_A    β_B  SE_B    p_B     R²    N
+Behavioral_Intentions -0.310 0.085 0.0003  0.184 0.085 0.0301 0.0282 1200
+                Trust -0.340 0.078 0.0000 -0.171 0.078 0.0283 0.0157 1200
+   Perceived_Fairness -0.496 0.082 0.0000  0.007 0.082 0.9351 0.0398 1200
+       Perceived_Care  0.175 0.104 0.0943  0.395 0.104 0.0002 0.0118 1200
+
+============================================================================================
+8. OLS WITH COVARIATES (female, AI_Usage_Freq, Tech_Attitude)
+============================================================================================
+                   DV    β_A    p_A    β_B    p_B  β_female  p_fem   β_AI   p_AI  β_tech  p_tech     R²
+Behavioral_Intentions -0.305 0.0003  0.198 0.0186    -0.311 0.0000 -0.033 0.3880   0.018  0.5666 0.0456
+                Trust -0.337 0.0000 -0.167 0.0317    -0.112 0.0786  0.036 0.3103  -0.041  0.1475 0.0207
+   Perceived_Fairness -0.493 0.0000 -0.005 0.9522     0.186 0.0050  0.112 0.0022  -0.146  0.0000 0.0724
+       Perceived_Care  0.182 0.0801  0.399 0.0001    -0.133 0.1206  0.053 0.2597  -0.112  0.0036 0.0216
+
+============================================================================================
+9. HETEROGENEITY — Gender × Condition
+============================================================================================
+                   DV  β_A:fem  p_A:fem  β_B:fem  p_B:fem
+Behavioral_Intentions    0.169   0.3166   -0.103   0.5398
+                Trust    0.083   0.5976   -0.058   0.7129
+   Perceived_Fairness   -0.306   0.0625   -0.391   0.0170
+       Perceived_Care   -0.147   0.4845    0.102   0.6278
+
+============================================================================================
+10. ITEM-LEVEL MEANS BY CONDITION
+============================================================================================
+                Scale               Item  Control  TreatmentA  TreatmentB
+Behavioral_Intentions            Reapply     4.44        4.03        4.59
+Behavioral_Intentions          Recommend     3.56        3.35        3.77
+                Trust         Trust_Fair     4.70        4.39        4.47
+                Trust   Trust_Intentions     4.46        4.00        4.21
+                Trust    Trust_Integrity     3.56        3.31        3.52
+   Perceived_Fairness Fair_Communication     4.22        3.61        4.34
+   Perceived_Fairness    Fair_Respectful     4.96        4.39        4.88
+   Perceived_Fairness Fair_Consideration     3.66        3.34        3.64
+       Perceived_Care        Care_Effort     3.86        4.02        4.27
+       Perceived_Care        Care_Values     3.08        3.26        3.46
+
+
+############################################################################################
+###   ANALYSIS — COMBINED (Human + LLM)   (n=1268)
+############################################################################################
+
+============================================================================================
+1. DESCRIPTIVES BY CONDITION
+============================================================================================
+
+  Behavioral_Intentions
+  Condition     N     Mean      SD        SE      
+  Control       424   3.994     1.069     0.052   
+  TreatmentA    422   3.684     1.254     0.061   
+  TreatmentB    422   4.177     1.284     0.063   
+
+  Trust
+  Condition     N     Mean      SD        SE      
+  Control       424   4.237     1.101     0.053   
+  TreatmentA    422   3.889     1.048     0.051   
+  TreatmentB    422   4.060     1.165     0.057   
+
+  Perceived_Fairness
+  Condition     N     Mean      SD        SE      
+  Control       424   4.281     1.168     0.057   
+  TreatmentA    422   3.791     1.193     0.058   
+  TreatmentB    422   4.280     1.125     0.055   
+
+  Perceived_Care
+  Condition     N     Mean      SD        SE      
+  Control       424   3.475     1.464     0.071   
+  TreatmentA    422   3.642     1.460     0.071   
+  TreatmentB    422   3.859     1.535     0.075   
+
+============================================================================================
+2. RELIABILITY (Cronbach's α)
+============================================================================================
+                Scale  k_items  alpha  avg_inter_item_r
+Behavioral_Intentions        2  0.842             0.727
+                Trust        3  0.820             0.605
+   Perceived_Fairness        3  0.802             0.590
+       Perceived_Care        2  0.912             0.841
+
+============================================================================================
+3. ONE-WAY ANOVA (Condition → DV)
+============================================================================================
+                   DV      F      p  eta_sq  Cohen_f  power@n
+Behavioral_Intentions 18.015 0.0000  0.0277    0.169    1.000
+                Trust 10.526 0.0000  0.0164    0.129    0.989
+   Perceived_Fairness 25.045 0.0000  0.0381    0.199    1.000
+       Perceived_Care  7.084 0.0009  0.0111    0.106    0.931
+
+============================================================================================
+4. TUKEY HSD (pairwise)
+============================================================================================
+                   DV                    Pair  Mean_diff  p_tukey
+Behavioral_Intentions    Control - TreatmentA      0.310 0.000556
+Behavioral_Intentions    Control - TreatmentB     -0.182 0.071601
+Behavioral_Intentions TreatmentA - TreatmentB     -0.493 0.000000
+                Trust    Control - TreatmentA      0.349 0.000015
+                Trust    Control - TreatmentB      0.177 0.051686
+                Trust TreatmentA - TreatmentB     -0.171 0.063172
+   Perceived_Fairness    Control - TreatmentA      0.491 0.000000
+   Perceived_Fairness    Control - TreatmentB      0.001 0.999907
+   Perceived_Fairness TreatmentA - TreatmentB     -0.490 0.000000
+       Perceived_Care    Control - TreatmentA     -0.167 0.232126
+       Perceived_Care    Control - TreatmentB     -0.384 0.000534
+       Perceived_Care TreatmentA - TreatmentB     -0.217 0.086529
+
+============================================================================================
+5. COHEN'S d FOR KEY CONTRASTS
+============================================================================================
+                   DV Contrast      d
+Behavioral_Intentions      C−A  0.266
+Behavioral_Intentions      B−A  0.388
+Behavioral_Intentions      C−B -0.154
+                Trust      C−A  0.325
+                Trust      B−A  0.155
+                Trust      C−B  0.157
+   Perceived_Fairness      C−A  0.416
+   Perceived_Fairness      B−A  0.422
+   Perceived_Fairness      C−B  0.001
+       Perceived_Care      C−A -0.114
+       Perceived_Care      B−A  0.145
+       Perceived_Care      C−B -0.256
+
+============================================================================================
+6. MANIPULATION + ATTENTION CHECK PASS RATES
+============================================================================================
+ Condition   N Manip_pass_pct Attn_pass_pct
+   Control 424          80.0%        100.0%
+TreatmentA 422          28.9%         91.2%
+TreatmentB 422          16.8%        100.0%
+
+  Manipulation check χ²(2) = 390.31, p = 0.0000
+
+============================================================================================
+7. OLS — Y ~ treatA + treatB  (Control = reference)
+============================================================================================
+                   DV    β_A  SE_A    p_A    β_B  SE_B    p_B     R²    N
+Behavioral_Intentions -0.310 0.083 0.0002  0.182 0.083 0.0280 0.0277 1268
+                Trust -0.349 0.076 0.0000 -0.177 0.076 0.0198 0.0164 1268
+   Perceived_Fairness -0.491 0.080 0.0000 -0.001 0.080 0.9896 0.0381 1268
+       Perceived_Care  0.167 0.102 0.1027  0.384 0.102 0.0002 0.0111 1268
+
+============================================================================================
+8. OLS WITH COVARIATES (female, AI_Usage_Freq, Tech_Attitude)
+============================================================================================
+                   DV    β_A    p_A    β_B    p_B  β_female  p_fem   β_AI   p_AI  β_tech  p_tech     R²  β_synth  p_synth
+Behavioral_Intentions -0.307 0.0002  0.192 0.0199    -0.309 0.0000 -0.040 0.2817   0.017  0.5691 0.0449    0.037   0.8067
+                Trust -0.346 0.0000 -0.176 0.0207    -0.108 0.0846  0.031 0.3675  -0.038  0.1683 0.0211    0.109   0.4297
+   Perceived_Fairness -0.485 0.0000 -0.009 0.9103     0.183 0.0048  0.105 0.0035  -0.141  0.0000 0.0679   -0.021   0.8841
+       Perceived_Care  0.177 0.0823  0.387 0.0002    -0.138 0.1001  0.043 0.3579  -0.112  0.0028 0.0205   -0.012   0.9462
+
+============================================================================================
+9. HETEROGENEITY — Gender × Condition
+============================================================================================
+                   DV  β_A:fem  p_A:fem  β_B:fem  p_B:fem
+Behavioral_Intentions    0.214   0.1969   -0.073   0.6574
+                Trust    0.137   0.3697   -0.013   0.9328
+   Perceived_Fairness   -0.192   0.2311   -0.315   0.0489
+       Perceived_Care   -0.065   0.7524    0.121   0.5555
+
+============================================================================================
+10. ITEM-LEVEL MEANS BY CONDITION
+============================================================================================
+                Scale               Item  Control  TreatmentA  TreatmentB
+Behavioral_Intentions            Reapply     4.42        4.02        4.56
+Behavioral_Intentions          Recommend     3.57        3.35        3.79
+                Trust         Trust_Fair     4.67        4.35        4.44
+                Trust   Trust_Intentions     4.46        3.99        4.21
+                Trust    Trust_Integrity     3.59        3.33        3.53
+   Perceived_Fairness Fair_Communication     4.22        3.62        4.32
+   Perceived_Fairness    Fair_Respectful     4.95        4.38        4.87
+   Perceived_Fairness Fair_Consideration     3.67        3.37        3.65
+       Perceived_Care        Care_Effort     3.83        4.01        4.24
+       Perceived_Care        Care_Values     3.12        3.28        3.48
+
+============================================================================================
+BONUS — pooled OLS with Source FE only (gut check on human vs llm gap)
+============================================================================================
+  Behavioral_Intentions    synth=+0.051 (p=0.7345)  treatA=-0.311 (p=0.0002)  treatB=+0.182 (p=0.0283)  R²=0.0278
+  Trust                    synth=+0.112 (p=0.4148)  treatA=-0.349 (p=0.0000)  treatB=-0.178 (p=0.0195)  R²=0.0169
+  Perceived_Fairness       synth=-0.026 (p=0.8570)  treatA=-0.491 (p=0.0000)  treatB=-0.001 (p=0.9908)  R²=0.0381
+  Perceived_Care           synth=-0.001 (p=0.9954)  treatA=+0.167 (p=0.1029)  treatB=+0.384 (p=0.0002)  R²=0.0111
+
+Wrote results pickle + cleaned CSVs to E:\95-819 AB Testing\Term Project\results

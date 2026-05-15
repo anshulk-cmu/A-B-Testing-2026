@@ -1,0 +1,48 @@
+I need item-level responses for {n} respondents in a survey experiment on
+AI disclosure in rejection letters.
+
+STUDY CONTEXT:
+- Each respondent read a vignette in which they applied for a Data
+  Analyst role at TalentBridge, did a screening call and take-home task,
+  then received a rejection email.
+- The email body is identical across conditions; only the footer changes.
+- Post-vignette, respondents rated 10 items on a 7-point Likert scale
+  (1=Strongly Disagree, 7=Strongly Agree).
+
+THE 10 ITEMS:
+Behavioral Intentions (2 items):
+  - Reapply: "I would consider applying to this company again"
+  - Recommend: "I would recommend this company to a friend"
+Trust (3 items):
+  - Trust_Fair: "I would trust this company to treat candidates fairly"
+  - Trust_Intentions: "I believe this company has good intentions"
+  - Trust_Integrity: "I feel confident this company acts with integrity"
+Perceived Fairness (3 items):
+  - Fair_Communication: "The decision was communicated fairly"
+  - Fair_Respectful: "The rejection was handled respectfully"
+  - Fair_Consideration: "I was given appropriate consideration"
+Perceived Care (2 items):
+  - Care_Effort: "The company put effort into communicating"
+  - Care_Values: "The email made me feel the company values applicants"
+
+Plus 3 tech-attitude items:
+  - Tech_Early_Adopter: "I am usually among the first to try new tech"
+  - Tech_AI_Comfort: "I feel comfortable relying on AI for important tasks"
+  - Tech_AI_Quality: "AI generally improves the quality of work"
+
+FEW-SHOT EXAMPLES:
+{few_shot}
+
+RESPONDENTS TO GENERATE:
+{profiles}
+
+OUTPUT:
+Return a JSON array of exactly {n} objects, one per respondent, in the
+order given. Each object must have exactly these keys:
+  respondent_id, reasoning, Reapply, Recommend, Trust_Fair,
+  Trust_Intentions, Trust_Integrity, Fair_Communication, Fair_Respectful,
+  Fair_Consideration, Care_Effort, Care_Values, Tech_Early_Adopter,
+  Tech_AI_Comfort, Tech_AI_Quality.
+
+All item values are integers 1-7. "reasoning" is a brief string (1-3
+sentences). Do not include any text outside the JSON array.
